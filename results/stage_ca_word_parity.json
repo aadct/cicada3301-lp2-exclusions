@@ -1,0 +1,3201 @@
+{
+  "stage": "stage_ca_word_parity",
+  "status": "COMPLETED",
+  "controls": {
+    "valid": true,
+    "positive_passed": true,
+    "negative_passed": true,
+    "details": {
+      "planted_key": [
+        3,
+        17,
+        9,
+        25,
+        11
+      ],
+      "recovered_key": [
+        3,
+        17,
+        9,
+        25,
+        11
+      ],
+      "key_exact_match": true,
+      "planted_vig_sub_score_per_rune": 0.36151521072916,
+      "planted_odd_rd24_matches": 0,
+      "planted_odd_rd24_total": 193,
+      "null_vig_sub_score_per_rune": -0.5193057479429349,
+      "null_lag5_z_stat": 0.1013592716887408,
+      "null_odd_rd24_matches": 5,
+      "null_odd_rd24_p_binom_le": 0.9388491702071422
+    }
+  },
+  "trials": 420092,
+  "best_score": -0.5839171673701242,
+  "threshold": 0.25,
+  "hits": [],
+  "findings": {
+    "word_count": 2896,
+    "rune_count": 12956,
+    "effects": {
+      "lag5_parity": {
+        "lag": 5,
+        "even_equal": 73,
+        "even_total": 1054,
+        "even_rate": 0.06925996204933586,
+        "odd_equal": 31,
+        "odd_total": 1051,
+        "odd_rate": 0.029495718363463368,
+        "diff_rate": 0.039764243685872495,
+        "z_stat": 4.209206439883455,
+        "p_value": 2.562691634903783e-05,
+        "even_word_count": 1446,
+        "odd_word_count": 1450,
+        "lag_profile_1_to_8": {
+          "1": {
+            "lag": 1,
+            "even_equal": 31,
+            "even_total": 5017,
+            "even_rate": 0.006178991429140921,
+            "odd_equal": 32,
+            "odd_total": 5043,
+            "odd_rate": 0.006345429307951616,
+            "diff_rate": -0.0001664378788106954,
+            "z_stat": -0.10580655552737933,
+            "p_value": 0.915735835431246
+          },
+          "2": {
+            "lag": 2,
+            "even_equal": 126,
+            "even_total": 3614,
+            "even_rate": 0.034864416159380185,
+            "odd_equal": 126,
+            "odd_total": 3633,
+            "odd_rate": 0.03468208092485549,
+            "diff_rate": 0.00018233523452469702,
+            "z_stat": 0.0423625772578045,
+            "p_value": 0.9662096605749948
+          },
+          "3": {
+            "lag": 3,
+            "even_equal": 97,
+            "even_total": 2435,
+            "even_rate": 0.03983572895277208,
+            "odd_equal": 84,
+            "odd_total": 2447,
+            "odd_rate": 0.0343277482631794,
+            "diff_rate": 0.005507980689592677,
+            "z_stat": 1.0184116317673848,
+            "p_value": 0.3084823767057719
+          },
+          "4": {
+            "lag": 4,
+            "even_equal": 70,
+            "even_total": 1603,
+            "even_rate": 0.043668122270742356,
+            "odd_equal": 61,
+            "odd_total": 1634,
+            "odd_rate": 0.03733170134638923,
+            "diff_rate": 0.006336420924353124,
+            "z_stat": 0.9146854755336621,
+            "p_value": 0.36035677149725553
+          },
+          "5": {
+            "lag": 5,
+            "even_equal": 73,
+            "even_total": 1054,
+            "even_rate": 0.06925996204933586,
+            "odd_equal": 31,
+            "odd_total": 1051,
+            "odd_rate": 0.029495718363463368,
+            "diff_rate": 0.039764243685872495,
+            "z_stat": 4.209206439883455,
+            "p_value": 2.562691634903783e-05
+          },
+          "6": {
+            "lag": 6,
+            "even_equal": 17,
+            "even_total": 658,
+            "even_rate": 0.025835866261398176,
+            "odd_equal": 15,
+            "odd_total": 632,
+            "odd_rate": 0.023734177215189875,
+            "diff_rate": 0.0021016890462083014,
+            "z_stat": 0.24261603009154814,
+            "p_value": 0.8083028619725625
+          },
+          "7": {
+            "lag": 7,
+            "even_equal": 15,
+            "even_total": 384,
+            "even_rate": 0.0390625,
+            "odd_equal": 15,
+            "odd_total": 347,
+            "odd_rate": 0.043227665706051875,
+            "diff_rate": -0.004165165706051875,
+            "z_stat": -0.28346646359920386,
+            "p_value": 0.7768192859724016
+          },
+          "8": {
+            "lag": 8,
+            "even_equal": 5,
+            "even_total": 208,
+            "even_rate": 0.02403846153846154,
+            "odd_equal": 5,
+            "odd_total": 180,
+            "odd_rate": 0.027777777777777776,
+            "diff_rate": -0.0037393162393162364,
+            "z_stat": -0.2318088852717142,
+            "p_value": 0.8166864555674709
+          }
+        }
+      },
+      "first_rune_avoidance": {
+        "within_segment": {
+          "rd_le_24": {
+            "matches": 2,
+            "total": 541,
+            "expected": 18.655172413793103,
+            "rate": 0.0036968576709796672,
+            "p_binom_le": 1.1759325348824788e-06
+          },
+          "dw_le_5": {
+            "matches": 2,
+            "total": 522,
+            "expected": 18.0,
+            "rate": 0.0038314176245210726,
+            "p_binom_le": 2.1403892667974973e-06
+          },
+          "rd_eq_25": {
+            "matches": 1,
+            "total": 29,
+            "expected": 1.0,
+            "rate": 0.034482758620689655
+          },
+          "rd_25_to_30": {
+            "matches": 7,
+            "total": 163,
+            "expected": 5.620689655172414,
+            "rate": 0.04294478527607362
+          },
+          "rd_25_to_40": {
+            "matches": 15,
+            "total": 383,
+            "expected": 13.206896551724137,
+            "rate": 0.0391644908616188
+          },
+          "rd_profile_1_to_40": [
+            {
+              "rd": 1,
+              "matches": 0,
+              "total": 0,
+              "expected": 0.0
+            },
+            {
+              "rd": 2,
+              "matches": 0,
+              "total": 11,
+              "expected": 0.3793103448275862
+            },
+            {
+              "rd": 3,
+              "matches": 0,
+              "total": 58,
+              "expected": 2.0
+            },
+            {
+              "rd": 4,
+              "matches": 0,
+              "total": 20,
+              "expected": 0.6896551724137931
+            },
+            {
+              "rd": 5,
+              "matches": 0,
+              "total": 22,
+              "expected": 0.7586206896551724
+            },
+            {
+              "rd": 6,
+              "matches": 0,
+              "total": 25,
+              "expected": 0.8620689655172413
+            },
+            {
+              "rd": 7,
+              "matches": 0,
+              "total": 20,
+              "expected": 0.6896551724137931
+            },
+            {
+              "rd": 8,
+              "matches": 1,
+              "total": 23,
+              "expected": 0.7931034482758621
+            },
+            {
+              "rd": 9,
+              "matches": 1,
+              "total": 33,
+              "expected": 1.1379310344827587
+            },
+            {
+              "rd": 10,
+              "matches": 0,
+              "total": 24,
+              "expected": 0.8275862068965517
+            },
+            {
+              "rd": 11,
+              "matches": 0,
+              "total": 21,
+              "expected": 0.7241379310344828
+            },
+            {
+              "rd": 12,
+              "matches": 0,
+              "total": 20,
+              "expected": 0.6896551724137931
+            },
+            {
+              "rd": 13,
+              "matches": 0,
+              "total": 17,
+              "expected": 0.5862068965517241
+            },
+            {
+              "rd": 14,
+              "matches": 0,
+              "total": 21,
+              "expected": 0.7241379310344828
+            },
+            {
+              "rd": 15,
+              "matches": 0,
+              "total": 24,
+              "expected": 0.8275862068965517
+            },
+            {
+              "rd": 16,
+              "matches": 0,
+              "total": 19,
+              "expected": 0.6551724137931034
+            },
+            {
+              "rd": 17,
+              "matches": 0,
+              "total": 27,
+              "expected": 0.9310344827586207
+            },
+            {
+              "rd": 18,
+              "matches": 0,
+              "total": 20,
+              "expected": 0.6896551724137931
+            },
+            {
+              "rd": 19,
+              "matches": 0,
+              "total": 25,
+              "expected": 0.8620689655172413
+            },
+            {
+              "rd": 20,
+              "matches": 0,
+              "total": 20,
+              "expected": 0.6896551724137931
+            },
+            {
+              "rd": 21,
+              "matches": 0,
+              "total": 24,
+              "expected": 0.8275862068965517
+            },
+            {
+              "rd": 22,
+              "matches": 0,
+              "total": 16,
+              "expected": 0.5517241379310345
+            },
+            {
+              "rd": 23,
+              "matches": 0,
+              "total": 30,
+              "expected": 1.0344827586206897
+            },
+            {
+              "rd": 24,
+              "matches": 0,
+              "total": 21,
+              "expected": 0.7241379310344828
+            },
+            {
+              "rd": 25,
+              "matches": 1,
+              "total": 29,
+              "expected": 1.0
+            },
+            {
+              "rd": 26,
+              "matches": 1,
+              "total": 29,
+              "expected": 1.0
+            },
+            {
+              "rd": 27,
+              "matches": 2,
+              "total": 23,
+              "expected": 0.7931034482758621
+            },
+            {
+              "rd": 28,
+              "matches": 1,
+              "total": 23,
+              "expected": 0.7931034482758621
+            },
+            {
+              "rd": 29,
+              "matches": 2,
+              "total": 35,
+              "expected": 1.206896551724138
+            },
+            {
+              "rd": 30,
+              "matches": 0,
+              "total": 24,
+              "expected": 0.8275862068965517
+            },
+            {
+              "rd": 31,
+              "matches": 1,
+              "total": 29,
+              "expected": 1.0
+            },
+            {
+              "rd": 32,
+              "matches": 2,
+              "total": 35,
+              "expected": 1.206896551724138
+            },
+            {
+              "rd": 33,
+              "matches": 0,
+              "total": 17,
+              "expected": 0.5862068965517241
+            },
+            {
+              "rd": 34,
+              "matches": 0,
+              "total": 14,
+              "expected": 0.48275862068965514
+            },
+            {
+              "rd": 35,
+              "matches": 1,
+              "total": 19,
+              "expected": 0.6551724137931034
+            },
+            {
+              "rd": 36,
+              "matches": 1,
+              "total": 23,
+              "expected": 0.7931034482758621
+            },
+            {
+              "rd": 37,
+              "matches": 0,
+              "total": 16,
+              "expected": 0.5517241379310345
+            },
+            {
+              "rd": 38,
+              "matches": 1,
+              "total": 21,
+              "expected": 0.7241379310344828
+            },
+            {
+              "rd": 39,
+              "matches": 1,
+              "total": 25,
+              "expected": 0.8620689655172413
+            },
+            {
+              "rd": 40,
+              "matches": 1,
+              "total": 21,
+              "expected": 0.7241379310344828
+            }
+          ],
+          "cliff_p_value": 8.151962110134234e-05,
+          "rate_ratio_in_vs_out": 0.09439309919901416,
+          "empirical_first_rune_collision_rate": 0.035219976218787155
+        },
+        "full_lp2": {
+          "rd_le_24": {
+            "matches": 2,
+            "total": 548,
+            "expected": 18.896551724137932,
+            "rate": 0.0036496350364963502,
+            "p_binom_le": 9.425535844970693e-07
+          },
+          "dw_le_5": {
+            "matches": 2,
+            "total": 529,
+            "expected": 18.241379310344826,
+            "rate": 0.003780718336483932,
+            "p_binom_le": 1.7170337525983846e-06
+          },
+          "rd_eq_25": {
+            "matches": 1,
+            "total": 31,
+            "expected": 1.0689655172413792,
+            "rate": 0.03225806451612903
+          },
+          "rd_25_to_30": {
+            "matches": 8,
+            "total": 169,
+            "expected": 5.827586206896552,
+            "rate": 0.047337278106508875
+          },
+          "rd_25_to_40": {
+            "matches": 16,
+            "total": 399,
+            "expected": 13.758620689655173,
+            "rate": 0.040100250626566414
+          },
+          "rd_profile_1_to_40": [
+            {
+              "rd": 1,
+              "matches": 0,
+              "total": 0,
+              "expected": 0.0
+            },
+            {
+              "rd": 2,
+              "matches": 0,
+              "total": 11,
+              "expected": 0.3793103448275862
+            },
+            {
+              "rd": 3,
+              "matches": 0,
+              "total": 58,
+              "expected": 2.0
+            },
+            {
+              "rd": 4,
+              "matches": 0,
+              "total": 20,
+              "expected": 0.6896551724137931
+            },
+            {
+              "rd": 5,
+              "matches": 0,
+              "total": 22,
+              "expected": 0.7586206896551724
+            },
+            {
+              "rd": 6,
+              "matches": 0,
+              "total": 25,
+              "expected": 0.8620689655172413
+            },
+            {
+              "rd": 7,
+              "matches": 0,
+              "total": 20,
+              "expected": 0.6896551724137931
+            },
+            {
+              "rd": 8,
+              "matches": 1,
+              "total": 23,
+              "expected": 0.7931034482758621
+            },
+            {
+              "rd": 9,
+              "matches": 1,
+              "total": 33,
+              "expected": 1.1379310344827587
+            },
+            {
+              "rd": 10,
+              "matches": 0,
+              "total": 24,
+              "expected": 0.8275862068965517
+            },
+            {
+              "rd": 11,
+              "matches": 0,
+              "total": 22,
+              "expected": 0.7586206896551724
+            },
+            {
+              "rd": 12,
+              "matches": 0,
+              "total": 21,
+              "expected": 0.7241379310344828
+            },
+            {
+              "rd": 13,
+              "matches": 0,
+              "total": 17,
+              "expected": 0.5862068965517241
+            },
+            {
+              "rd": 14,
+              "matches": 0,
+              "total": 22,
+              "expected": 0.7586206896551724
+            },
+            {
+              "rd": 15,
+              "matches": 0,
+              "total": 24,
+              "expected": 0.8275862068965517
+            },
+            {
+              "rd": 16,
+              "matches": 0,
+              "total": 20,
+              "expected": 0.6896551724137931
+            },
+            {
+              "rd": 17,
+              "matches": 0,
+              "total": 28,
+              "expected": 0.9655172413793103
+            },
+            {
+              "rd": 18,
+              "matches": 0,
+              "total": 20,
+              "expected": 0.6896551724137931
+            },
+            {
+              "rd": 19,
+              "matches": 0,
+              "total": 25,
+              "expected": 0.8620689655172413
+            },
+            {
+              "rd": 20,
+              "matches": 0,
+              "total": 22,
+              "expected": 0.7586206896551724
+            },
+            {
+              "rd": 21,
+              "matches": 0,
+              "total": 24,
+              "expected": 0.8275862068965517
+            },
+            {
+              "rd": 22,
+              "matches": 0,
+              "total": 16,
+              "expected": 0.5517241379310345
+            },
+            {
+              "rd": 23,
+              "matches": 0,
+              "total": 30,
+              "expected": 1.0344827586206897
+            },
+            {
+              "rd": 24,
+              "matches": 0,
+              "total": 21,
+              "expected": 0.7241379310344828
+            },
+            {
+              "rd": 25,
+              "matches": 1,
+              "total": 31,
+              "expected": 1.0689655172413792
+            },
+            {
+              "rd": 26,
+              "matches": 1,
+              "total": 29,
+              "expected": 1.0
+            },
+            {
+              "rd": 27,
+              "matches": 2,
+              "total": 24,
+              "expected": 0.8275862068965517
+            },
+            {
+              "rd": 28,
+              "matches": 1,
+              "total": 24,
+              "expected": 0.8275862068965517
+            },
+            {
+              "rd": 29,
+              "matches": 2,
+              "total": 35,
+              "expected": 1.206896551724138
+            },
+            {
+              "rd": 30,
+              "matches": 1,
+              "total": 26,
+              "expected": 0.896551724137931
+            },
+            {
+              "rd": 31,
+              "matches": 1,
+              "total": 31,
+              "expected": 1.0689655172413792
+            },
+            {
+              "rd": 32,
+              "matches": 2,
+              "total": 37,
+              "expected": 1.2758620689655171
+            },
+            {
+              "rd": 33,
+              "matches": 0,
+              "total": 19,
+              "expected": 0.6551724137931034
+            },
+            {
+              "rd": 34,
+              "matches": 0,
+              "total": 15,
+              "expected": 0.5172413793103449
+            },
+            {
+              "rd": 35,
+              "matches": 1,
+              "total": 19,
+              "expected": 0.6551724137931034
+            },
+            {
+              "rd": 36,
+              "matches": 1,
+              "total": 24,
+              "expected": 0.8275862068965517
+            },
+            {
+              "rd": 37,
+              "matches": 0,
+              "total": 16,
+              "expected": 0.5517241379310345
+            },
+            {
+              "rd": 38,
+              "matches": 1,
+              "total": 22,
+              "expected": 0.7586206896551724
+            },
+            {
+              "rd": 39,
+              "matches": 1,
+              "total": 25,
+              "expected": 0.8620689655172413
+            },
+            {
+              "rd": 40,
+              "matches": 1,
+              "total": 22,
+              "expected": 0.7586206896551724
+            }
+          ],
+          "cliff_p_value": 4.749456779556557e-05,
+          "rate_ratio_in_vs_out": 0.09101277372262774,
+          "empirical_first_rune_collision_rate": 0.035219976218787155
+        },
+        "even_contrast": {
+          "rd_le_24": {
+            "matches": 24,
+            "total": 549,
+            "expected": 18.93103448275862,
+            "rate": 0.04371584699453552,
+            "p_binom_le": 0.9001363884823149
+          },
+          "dw_le_5": {
+            "matches": 24,
+            "total": 539,
+            "expected": 18.586206896551722,
+            "rate": 0.04452690166975881,
+            "p_binom_le": 0.9143010647110748
+          },
+          "rd_eq_25": {
+            "matches": 1,
+            "total": 24,
+            "expected": 0.8275862068965517,
+            "rate": 0.041666666666666664
+          },
+          "rd_25_to_30": {
+            "matches": 6,
+            "total": 144,
+            "expected": 4.9655172413793105,
+            "rate": 0.041666666666666664
+          },
+          "rd_25_to_40": {
+            "matches": 12,
+            "total": 371,
+            "expected": 12.793103448275861,
+            "rate": 0.03234501347708895
+          },
+          "rd_profile_1_to_40": [
+            {
+              "rd": 1,
+              "matches": 0,
+              "total": 0,
+              "expected": 0.0
+            },
+            {
+              "rd": 2,
+              "matches": 2,
+              "total": 19,
+              "expected": 0.6551724137931034
+            },
+            {
+              "rd": 3,
+              "matches": 2,
+              "total": 48,
+              "expected": 1.6551724137931034
+            },
+            {
+              "rd": 4,
+              "matches": 1,
+              "total": 29,
+              "expected": 1.0
+            },
+            {
+              "rd": 5,
+              "matches": 0,
+              "total": 20,
+              "expected": 0.6896551724137931
+            },
+            {
+              "rd": 6,
+              "matches": 2,
+              "total": 20,
+              "expected": 0.6896551724137931
+            },
+            {
+              "rd": 7,
+              "matches": 0,
+              "total": 16,
+              "expected": 0.5517241379310345
+            },
+            {
+              "rd": 8,
+              "matches": 2,
+              "total": 23,
+              "expected": 0.7931034482758621
+            },
+            {
+              "rd": 9,
+              "matches": 0,
+              "total": 26,
+              "expected": 0.896551724137931
+            },
+            {
+              "rd": 10,
+              "matches": 1,
+              "total": 23,
+              "expected": 0.7931034482758621
+            },
+            {
+              "rd": 11,
+              "matches": 2,
+              "total": 19,
+              "expected": 0.6551724137931034
+            },
+            {
+              "rd": 12,
+              "matches": 0,
+              "total": 26,
+              "expected": 0.896551724137931
+            },
+            {
+              "rd": 13,
+              "matches": 0,
+              "total": 32,
+              "expected": 1.103448275862069
+            },
+            {
+              "rd": 14,
+              "matches": 1,
+              "total": 20,
+              "expected": 0.6896551724137931
+            },
+            {
+              "rd": 15,
+              "matches": 2,
+              "total": 21,
+              "expected": 0.7241379310344828
+            },
+            {
+              "rd": 16,
+              "matches": 2,
+              "total": 26,
+              "expected": 0.896551724137931
+            },
+            {
+              "rd": 17,
+              "matches": 0,
+              "total": 17,
+              "expected": 0.5862068965517241
+            },
+            {
+              "rd": 18,
+              "matches": 1,
+              "total": 17,
+              "expected": 0.5862068965517241
+            },
+            {
+              "rd": 19,
+              "matches": 1,
+              "total": 28,
+              "expected": 0.9655172413793103
+            },
+            {
+              "rd": 20,
+              "matches": 3,
+              "total": 24,
+              "expected": 0.8275862068965517
+            },
+            {
+              "rd": 21,
+              "matches": 2,
+              "total": 26,
+              "expected": 0.896551724137931
+            },
+            {
+              "rd": 22,
+              "matches": 0,
+              "total": 23,
+              "expected": 0.7931034482758621
+            },
+            {
+              "rd": 23,
+              "matches": 0,
+              "total": 24,
+              "expected": 0.8275862068965517
+            },
+            {
+              "rd": 24,
+              "matches": 0,
+              "total": 22,
+              "expected": 0.7586206896551724
+            },
+            {
+              "rd": 25,
+              "matches": 1,
+              "total": 24,
+              "expected": 0.8275862068965517
+            },
+            {
+              "rd": 26,
+              "matches": 1,
+              "total": 25,
+              "expected": 0.8620689655172413
+            },
+            {
+              "rd": 27,
+              "matches": 2,
+              "total": 27,
+              "expected": 0.9310344827586207
+            },
+            {
+              "rd": 28,
+              "matches": 1,
+              "total": 24,
+              "expected": 0.8275862068965517
+            },
+            {
+              "rd": 29,
+              "matches": 1,
+              "total": 22,
+              "expected": 0.7586206896551724
+            },
+            {
+              "rd": 30,
+              "matches": 0,
+              "total": 22,
+              "expected": 0.7586206896551724
+            },
+            {
+              "rd": 31,
+              "matches": 1,
+              "total": 25,
+              "expected": 0.8620689655172413
+            },
+            {
+              "rd": 32,
+              "matches": 1,
+              "total": 25,
+              "expected": 0.8620689655172413
+            },
+            {
+              "rd": 33,
+              "matches": 0,
+              "total": 5,
+              "expected": 0.1724137931034483
+            },
+            {
+              "rd": 34,
+              "matches": 0,
+              "total": 24,
+              "expected": 0.8275862068965517
+            },
+            {
+              "rd": 35,
+              "matches": 0,
+              "total": 26,
+              "expected": 0.896551724137931
+            },
+            {
+              "rd": 36,
+              "matches": 1,
+              "total": 23,
+              "expected": 0.7931034482758621
+            },
+            {
+              "rd": 37,
+              "matches": 1,
+              "total": 32,
+              "expected": 1.103448275862069
+            },
+            {
+              "rd": 38,
+              "matches": 2,
+              "total": 22,
+              "expected": 0.7586206896551724
+            },
+            {
+              "rd": 39,
+              "matches": 0,
+              "total": 23,
+              "expected": 0.7931034482758621
+            },
+            {
+              "rd": 40,
+              "matches": 0,
+              "total": 22,
+              "expected": 0.7586206896551724
+            }
+          ],
+          "cliff_p_value": 0.8524632179820489,
+          "rate_ratio_in_vs_out": 1.3515482695810563,
+          "empirical_first_rune_collision_rate": 0.03507744930929793
+        }
+      }
+    },
+    "strict_nulls": {
+      "n_perms": 10000,
+      "seed": 3301,
+      "space_shift": {
+        "shift_minus1": {
+          "delta": -1,
+          "word_count": 2896,
+          "lag5_even_equal": 43,
+          "lag5_even_total": 1098,
+          "lag5_even_rate": 0.039162112932604735,
+          "lag5_odd_equal": 49,
+          "lag5_odd_total": 1006,
+          "lag5_odd_rate": 0.048707753479125246,
+          "lag5_diff_rate": -0.00954564054652051,
+          "lag5_z_stat": -1.0695970654137161,
+          "lag5_p_value": 0.2848007166741018,
+          "first_rune_rd_le_24": {
+            "matches": 20,
+            "total": 541,
+            "expected": 18.655172413793103,
+            "rate": 0.036968576709796676,
+            "p_binom_le": 0.6787480713435917
+          },
+          "first_rune_dw_le_5": {
+            "matches": 18,
+            "total": 523,
+            "expected": 18.03448275862069,
+            "rate": 0.03441682600382409,
+            "p_binom_le": 0.5589699877808046
+          }
+        },
+        "shift_plus1": {
+          "delta": 1,
+          "word_count": 2896,
+          "lag5_even_equal": 42,
+          "lag5_even_total": 1041,
+          "lag5_even_rate": 0.040345821325648415,
+          "lag5_odd_equal": 57,
+          "lag5_odd_total": 1065,
+          "lag5_odd_rate": 0.05352112676056338,
+          "lag5_diff_rate": -0.013175305434914963,
+          "lag5_z_stat": -1.4282320037786436,
+          "lag5_p_value": 0.15322509180806074,
+          "first_rune_rd_le_24": {
+            "matches": 15,
+            "total": 498,
+            "expected": 17.17241379310345,
+            "rate": 0.030120481927710843,
+            "p_binom_le": 0.35259618144093596
+          },
+          "first_rune_dw_le_5": {
+            "matches": 14,
+            "total": 499,
+            "expected": 17.20689655172414,
+            "rate": 0.028056112224448898,
+            "p_binom_le": 0.2602537054037102
+          }
+        },
+        "sweep_pm3": {
+          "-3": {
+            "delta": -3,
+            "word_count": 2896,
+            "lag5_even_equal": 35,
+            "lag5_even_total": 1074,
+            "lag5_even_rate": 0.032588454376163874,
+            "lag5_odd_equal": 43,
+            "lag5_odd_total": 1029,
+            "lag5_odd_rate": 0.04178814382896016,
+            "lag5_diff_rate": -0.009199689452796284,
+            "lag5_z_stat": -1.1159450669225797,
+            "lag5_p_value": 0.2644456493347569,
+            "first_rune_rd_le_24": {
+              "matches": 19,
+              "total": 541,
+              "expected": 18.655172413793103,
+              "rate": 0.03512014787430684,
+              "p_binom_le": 0.5925600327402868
+            },
+            "first_rune_dw_le_5": {
+              "matches": 19,
+              "total": 524,
+              "expected": 18.06896551724138,
+              "rate": 0.03625954198473282,
+              "p_binom_le": 0.6462653211732204
+            }
+          },
+          "-2": {
+            "delta": -2,
+            "word_count": 2896,
+            "lag5_even_equal": 28,
+            "lag5_even_total": 998,
+            "lag5_even_rate": 0.028056112224448898,
+            "lag5_odd_equal": 47,
+            "lag5_odd_total": 1105,
+            "lag5_odd_rate": 0.04253393665158371,
+            "lag5_diff_rate": -0.014477824427134814,
+            "lag5_z_stat": -1.7877415937607106,
+            "lag5_p_value": 0.073817707804761,
+            "first_rune_rd_le_24": {
+              "matches": 28,
+              "total": 534,
+              "expected": 18.413793103448274,
+              "rate": 0.052434456928838954,
+              "p_binom_le": 0.9878703131557359
+            },
+            "first_rune_dw_le_5": {
+              "matches": 25,
+              "total": 503,
+              "expected": 17.344827586206897,
+              "rate": 0.04970178926441352,
+              "p_binom_le": 0.9713750877778013
+            }
+          },
+          "-1": {
+            "delta": -1,
+            "word_count": 2896,
+            "lag5_even_equal": 43,
+            "lag5_even_total": 1098,
+            "lag5_even_rate": 0.039162112932604735,
+            "lag5_odd_equal": 49,
+            "lag5_odd_total": 1006,
+            "lag5_odd_rate": 0.048707753479125246,
+            "lag5_diff_rate": -0.00954564054652051,
+            "lag5_z_stat": -1.0695970654137161,
+            "lag5_p_value": 0.2848007166741018,
+            "first_rune_rd_le_24": {
+              "matches": 20,
+              "total": 541,
+              "expected": 18.655172413793103,
+              "rate": 0.036968576709796676,
+              "p_binom_le": 0.6787480713435917
+            },
+            "first_rune_dw_le_5": {
+              "matches": 18,
+              "total": 523,
+              "expected": 18.03448275862069,
+              "rate": 0.03441682600382409,
+              "p_binom_le": 0.5589699877808046
+            }
+          },
+          "1": {
+            "delta": 1,
+            "word_count": 2896,
+            "lag5_even_equal": 42,
+            "lag5_even_total": 1041,
+            "lag5_even_rate": 0.040345821325648415,
+            "lag5_odd_equal": 57,
+            "lag5_odd_total": 1065,
+            "lag5_odd_rate": 0.05352112676056338,
+            "lag5_diff_rate": -0.013175305434914963,
+            "lag5_z_stat": -1.4282320037786436,
+            "lag5_p_value": 0.15322509180806074,
+            "first_rune_rd_le_24": {
+              "matches": 15,
+              "total": 498,
+              "expected": 17.17241379310345,
+              "rate": 0.030120481927710843,
+              "p_binom_le": 0.35259618144093596
+            },
+            "first_rune_dw_le_5": {
+              "matches": 14,
+              "total": 499,
+              "expected": 17.20689655172414,
+              "rate": 0.028056112224448898,
+              "p_binom_le": 0.2602537054037102
+            }
+          },
+          "2": {
+            "delta": 2,
+            "word_count": 2896,
+            "lag5_even_equal": 44,
+            "lag5_even_total": 1024,
+            "lag5_even_rate": 0.04296875,
+            "lag5_odd_equal": 47,
+            "lag5_odd_total": 1083,
+            "lag5_odd_rate": 0.04339796860572484,
+            "lag5_diff_rate": -0.0004292186057248404,
+            "lag5_z_stat": -0.0484405486963807,
+            "lag5_p_value": 0.9613651440318618,
+            "first_rune_rd_le_24": {
+              "matches": 18,
+              "total": 557,
+              "expected": 19.20689655172414,
+              "rate": 0.03231597845601436,
+              "p_binom_le": 0.448826872289139
+            },
+            "first_rune_dw_le_5": {
+              "matches": 18,
+              "total": 550,
+              "expected": 18.96551724137931,
+              "rate": 0.03272727272727273,
+              "p_binom_le": 0.47107896258547155
+            }
+          },
+          "3": {
+            "delta": 3,
+            "word_count": 2895,
+            "lag5_even_equal": 38,
+            "lag5_even_total": 984,
+            "lag5_even_rate": 0.03861788617886179,
+            "lag5_odd_equal": 42,
+            "lag5_odd_total": 1124,
+            "lag5_odd_rate": 0.037366548042704624,
+            "lag5_diff_rate": 0.0012513381361571665,
+            "lag5_z_stat": 0.15000706703377684,
+            "lag5_p_value": 0.8807590396649586,
+            "first_rune_rd_le_24": {
+              "matches": 17,
+              "total": 587,
+              "expected": 20.241379310344826,
+              "rate": 0.028960817717206135,
+              "p_binom_le": 0.2748597442119717
+            },
+            "first_rune_dw_le_5": {
+              "matches": 17,
+              "total": 557,
+              "expected": 19.20689655172414,
+              "rate": 0.03052064631956912,
+              "p_binom_le": 0.35741919142060413
+            }
+          }
+        }
+      },
+      "within_word_shuffle": {
+        "lag5_parity": {
+          "obs_stat": 0.039764243685872495,
+          "ge_count": 0,
+          "n_perms": 10000,
+          "p_value": 9.999000099990002e-05,
+          "null_mean": 0.006632134932485009,
+          "null_std": 0.0069640821180236906,
+          "null_q95": 0.01796982904146588,
+          "null_q99": 0.022710818466915937,
+          "null_max": 0.03219577631856892,
+          "abs_ge_count": 0,
+          "p_two_sided": 9.999000099990002e-05
+        },
+        "first_rune_avoidance": {
+          "rd_le_24": {
+            "obs_matches": 2,
+            "obs_total": 541,
+            "obs_rate": 0.0036968576709796672,
+            "le_count": 0,
+            "n_perms": 10000,
+            "p_value": 9.999000099990002e-05,
+            "null_mean_rate": 0.034066543438077634,
+            "null_std_rate": 0.007382130480492425,
+            "null_q01_rate": 0.018484288354898338,
+            "null_q05_rate": 0.022181146025878003
+          },
+          "dw_le_5": {
+            "obs_matches": 2,
+            "obs_total": 522,
+            "obs_rate": 0.0038314176245210726,
+            "le_count": 0,
+            "n_perms": 10000,
+            "p_value": 9.999000099990002e-05,
+            "null_mean_rate": 0.03242892720306513,
+            "null_std_rate": 0.007387163354950938,
+            "null_q01_rate": 0.017241379310344827,
+            "null_q05_rate": 0.0210727969348659
+          }
+        }
+      },
+      "within_word_shuffle_antidoublet": {
+        "lag5_parity": {
+          "obs_stat": 0.039764243685872495,
+          "ge_count": 0,
+          "n_perms": 10000,
+          "p_value": 9.999000099990002e-05,
+          "null_mean": 0.007866879650175037,
+          "null_std": 0.00785366567484392,
+          "null_q95": 0.020794463391691654,
+          "null_q99": 0.02648695468488491,
+          "null_max": 0.037880251391554445,
+          "abs_ge_count": 0,
+          "p_two_sided": 9.999000099990002e-05
+        },
+        "first_rune_avoidance": {
+          "rd_le_24": {
+            "obs_matches": 2,
+            "obs_total": 541,
+            "obs_rate": 0.0036968576709796672,
+            "le_count": 0,
+            "n_perms": 10000,
+            "p_value": 9.999000099990002e-05,
+            "null_mean_rate": 0.034332162661737525,
+            "null_std_rate": 0.0074683772616393205,
+            "null_q01_rate": 0.018484288354898338,
+            "null_q05_rate": 0.022181146025878003
+          },
+          "dw_le_5": {
+            "obs_matches": 2,
+            "obs_total": 522,
+            "obs_rate": 0.0038314176245210726,
+            "le_count": 0,
+            "n_perms": 10000,
+            "p_value": 9.999000099990002e-05,
+            "null_mean_rate": 0.03279750957854406,
+            "null_std_rate": 0.007485894877763905,
+            "null_q01_rate": 0.017241379310344827,
+            "null_q05_rate": 0.0210727969348659
+          }
+        }
+      },
+      "alphabet_relabel": {
+        "lag5_parity": {
+          "obs_stat": 0.039764243685872495,
+          "ge_count": 0,
+          "n_perms": 10000,
+          "p_value": 9.999000099990002e-05,
+          "null_mean": -0.00010229645358433482,
+          "null_std": 0.009996359296804026,
+          "null_q95": 0.016275796919092835,
+          "null_q99": 0.023215845878757132,
+          "null_max": 0.03869256127431013,
+          "abs_ge_count": 0,
+          "p_two_sided": 9.999000099990002e-05
+        },
+        "first_rune_avoidance": {
+          "rd_le_24": {
+            "obs_matches": 2,
+            "obs_total": 541,
+            "obs_rate": 0.0036968576709796672,
+            "le_count": 0,
+            "n_perms": 10000,
+            "p_value": 9.999000099990002e-05,
+            "null_mean_rate": 0.0297996303142329,
+            "null_std_rate": 0.0066382052810214885,
+            "null_q01_rate": 0.014787430683918669,
+            "null_q05_rate": 0.018484288354898338
+          },
+          "dw_le_5": {
+            "obs_matches": 2,
+            "obs_total": 522,
+            "obs_rate": 0.0038314176245210726,
+            "le_count": 0,
+            "n_perms": 10000,
+            "p_value": 9.999000099990002e-05,
+            "null_mean_rate": 0.031380268199233716,
+            "null_std_rate": 0.0069916075171714285,
+            "null_q01_rate": 0.01532567049808429,
+            "null_q05_rate": 0.0210727969348659
+          }
+        }
+      },
+      "word_order_shuffle": {
+        "lag5_parity": {
+          "invariant_under_word_order": true,
+          "obs_diff_rate": 0.039764243685872495
+        },
+        "first_rune_avoidance": {
+          "rd_le_24": {
+            "obs_matches": 2,
+            "obs_total": 541,
+            "obs_rate": 0.0036968576709796672,
+            "le_count": 0,
+            "n_perms": 10000,
+            "p_value": 9.999000099990002e-05,
+            "null_mean_rate": 0.03566654343807763,
+            "null_std_rate": 0.008035165144467749,
+            "null_q01_rate": 0.018484288354898338,
+            "null_q05_rate": 0.022181146025878003
+          },
+          "dw_le_5": {
+            "obs_matches": 2,
+            "obs_total": 522,
+            "obs_rate": 0.0038314176245210726,
+            "le_count": 0,
+            "n_perms": 10000,
+            "p_value": 9.999000099990002e-05,
+            "null_mean_rate": 0.034811111111111105,
+            "null_std_rate": 0.008104879731905426,
+            "null_q01_rate": 0.017241379310344827,
+            "null_q05_rate": 0.022988505747126436
+          }
+        },
+        "first_rune_shuffle_within_len_parity": {
+          "rd_le_24": {
+            "obs_matches": 2,
+            "obs_total": 541,
+            "obs_rate": 0.0036968576709796672,
+            "le_count": 0,
+            "n_perms": 10000,
+            "p_value": 9.999000099990002e-05,
+            "null_mean_rate": 0.03457948243992606,
+            "null_std_rate": 0.007907807502136415,
+            "null_q01_rate": 0.018484288354898338,
+            "null_q05_rate": 0.022181146025878003
+          },
+          "dw_le_5": {
+            "obs_matches": 2,
+            "obs_total": 522,
+            "obs_rate": 0.0038314176245210726,
+            "le_count": 0,
+            "n_perms": 10000,
+            "p_value": 9.999000099990002e-05,
+            "null_mean_rate": 0.03461743295019157,
+            "null_std_rate": 0.008104004833563471,
+            "null_q01_rate": 0.017241379310344827,
+            "null_q05_rate": 0.0210727969348659
+          }
+        }
+      },
+      "look_elsewhere_lags_1_8_mod_2_29": {
+        "obs_max_z": 5.027904566999373,
+        "obs_lag5_mod2_z": 2.9784785824085116,
+        "obs_argmax": {
+          "lag": 5,
+          "mod": 20,
+          "residue": 4,
+          "eq": 20,
+          "total": 142,
+          "expected": 7.015676959619952,
+          "abs_z": 5.027904566999373
+        },
+        "valid_cells": 1536,
+        "within_word_shuffle": {
+          "obs_stat": 5.027904566999373,
+          "ge_count": 99,
+          "n_perms": 10000,
+          "p_value": 0.009999000099990002,
+          "null_mean": 3.7135790894570695,
+          "null_std": 0.44765535764433034,
+          "null_q95": 4.553083893347391,
+          "null_q99": 5.01993480647954,
+          "null_max": 6.353679619666042,
+          "lag5_mod2_ge_count": 9840,
+          "lag5_mod2_corrected_p": 0.984001599840016
+        },
+        "alphabet_relabel": {
+          "obs_stat": 5.027904566999373,
+          "ge_count": 107,
+          "n_perms": 10000,
+          "p_value": 0.010798920107989201,
+          "null_mean": 3.6895245017943576,
+          "null_std": 0.4610591809653084,
+          "null_q95": 4.53478245150091,
+          "null_q99": 5.043765090299476,
+          "null_max": 6.54752471404243,
+          "lag5_mod2_ge_count": 9727,
+          "lag5_mod2_corrected_p": 0.9727027297270273
+        }
+      }
+    },
+    "correlations": {
+      "by_section": {
+        "7": {
+          "word_count": 158,
+          "rune_count": 729,
+          "even_words": 71,
+          "odd_words": 87,
+          "lag5_even_equal": 4,
+          "lag5_even_total": 55,
+          "lag5_even_rate": 0.07272727272727272,
+          "lag5_odd_equal": 3,
+          "lag5_odd_total": 80,
+          "lag5_odd_rate": 0.0375,
+          "lag5_diff_rate": 0.035227272727272725,
+          "lag5_z_stat": 0.9070228735267095,
+          "lag5_p_value": 0.36439470148197783,
+          "first_rune_odd_rd24": {
+            "matches": 0,
+            "total": 36,
+            "expected": 1.2413793103448276,
+            "rate": 0.0,
+            "p_binom_le": 0.28272304129336356
+          },
+          "first_rune_odd_dw5": {
+            "matches": 0,
+            "total": 37,
+            "expected": 1.2758620689655171,
+            "rate": 0.0,
+            "p_binom_le": 0.2729739709039372
+          },
+          "in_word_doublets": 2,
+          "in_word_adj_pairs": 571,
+          "in_word_doublet_rate": 0.0035026269702276708,
+          "in_word_affine_lag6_matches": 6,
+          "in_word_affine_lag6_total": 79,
+          "stream_affine_lag6_matches": 31,
+          "stream_affine_lag6_total": 723,
+          "stream_affine_lag6_expected": 24.93103448275862
+        },
+        "8": {
+          "word_count": 255,
+          "rune_count": 1145,
+          "even_words": 126,
+          "odd_words": 129,
+          "lag5_even_equal": 4,
+          "lag5_even_total": 94,
+          "lag5_even_rate": 0.0425531914893617,
+          "lag5_odd_equal": 1,
+          "lag5_odd_total": 89,
+          "lag5_odd_rate": 0.011235955056179775,
+          "lag5_diff_rate": 0.031317236433181926,
+          "lag5_z_stat": 1.2988915836573458,
+          "lag5_p_value": 0.19398113842448994,
+          "first_rune_odd_rd24": {
+            "matches": 0,
+            "total": 56,
+            "expected": 1.9310344827586206,
+            "rate": 0.0,
+            "p_binom_le": 0.14013992244775428
+          },
+          "first_rune_odd_dw5": {
+            "matches": 0,
+            "total": 52,
+            "expected": 1.793103448275862,
+            "rate": 0.0,
+            "p_binom_le": 0.1612581744728272
+          },
+          "in_word_doublets": 4,
+          "in_word_adj_pairs": 890,
+          "in_word_doublet_rate": 0.0044943820224719105,
+          "in_word_affine_lag6_matches": 6,
+          "in_word_affine_lag6_total": 106,
+          "stream_affine_lag6_matches": 42,
+          "stream_affine_lag6_total": 1139,
+          "stream_affine_lag6_expected": 39.275862068965516
+        },
+        "9": {
+          "word_count": 383,
+          "rune_count": 1729,
+          "even_words": 207,
+          "odd_words": 176,
+          "lag5_even_equal": 13,
+          "lag5_even_total": 166,
+          "lag5_even_rate": 0.0783132530120482,
+          "lag5_odd_equal": 5,
+          "lag5_odd_total": 125,
+          "lag5_odd_rate": 0.04,
+          "lag5_diff_rate": 0.038313253012048194,
+          "lag5_z_stat": 1.3430339666843676,
+          "lag5_p_value": 0.17926097553703713,
+          "first_rune_odd_rd24": {
+            "matches": 0,
+            "total": 65,
+            "expected": 2.2413793103448274,
+            "rate": 0.0,
+            "p_binom_le": 0.10218853518076498
+          },
+          "first_rune_odd_dw5": {
+            "matches": 0,
+            "total": 56,
+            "expected": 1.9310344827586206,
+            "rate": 0.0,
+            "p_binom_le": 0.14013992244775428
+          },
+          "in_word_doublets": 7,
+          "in_word_adj_pairs": 1346,
+          "in_word_doublet_rate": 0.005200594353640416,
+          "in_word_affine_lag6_matches": 10,
+          "in_word_affine_lag6_total": 184,
+          "stream_affine_lag6_matches": 58,
+          "stream_affine_lag6_total": 1723,
+          "stream_affine_lag6_expected": 59.41379310344828
+        },
+        "10": {
+          "word_count": 2,
+          "rune_count": 9,
+          "even_words": 2,
+          "odd_words": 0,
+          "lag5_even_equal": 0,
+          "lag5_even_total": 0,
+          "lag5_even_rate": 0.0,
+          "lag5_odd_equal": 0,
+          "lag5_odd_total": 0,
+          "lag5_odd_rate": 0.0,
+          "lag5_diff_rate": 0.0,
+          "lag5_z_stat": 0.0,
+          "lag5_p_value": 1.0,
+          "first_rune_odd_rd24": {
+            "matches": 0,
+            "total": 0,
+            "expected": 0.0,
+            "rate": 0.0,
+            "p_binom_le": 1.0
+          },
+          "first_rune_odd_dw5": {
+            "matches": 0,
+            "total": 0,
+            "expected": 0.0,
+            "rate": 0.0,
+            "p_binom_le": 1.0
+          },
+          "in_word_doublets": 0,
+          "in_word_adj_pairs": 7,
+          "in_word_doublet_rate": 0.0,
+          "in_word_affine_lag6_matches": 0,
+          "in_word_affine_lag6_total": 0,
+          "stream_affine_lag6_matches": 1,
+          "stream_affine_lag6_total": 3,
+          "stream_affine_lag6_expected": 0.10344827586206896
+        },
+        "11": {
+          "word_count": 435,
+          "rune_count": 1894,
+          "even_words": 208,
+          "odd_words": 227,
+          "lag5_even_equal": 13,
+          "lag5_even_total": 142,
+          "lag5_even_rate": 0.09154929577464789,
+          "lag5_odd_equal": 5,
+          "lag5_odd_total": 153,
+          "lag5_odd_rate": 0.032679738562091505,
+          "lag5_diff_rate": 0.058869557212556385,
+          "lag5_z_stat": 2.1106466256852574,
+          "lag5_p_value": 0.034802696860647346,
+          "first_rune_odd_rd24": {
+            "matches": 0,
+            "total": 101,
+            "expected": 3.4827586206896552,
+            "rate": 0.0,
+            "p_binom_le": 0.02889105345161975
+          },
+          "first_rune_odd_dw5": {
+            "matches": 0,
+            "total": 99,
+            "expected": 3.413793103448276,
+            "rate": 0.0,
+            "p_binom_le": 0.030991550960219653
+          },
+          "in_word_doublets": 10,
+          "in_word_adj_pairs": 1459,
+          "in_word_doublet_rate": 0.006854009595613434,
+          "in_word_affine_lag6_matches": 13,
+          "in_word_affine_lag6_total": 178,
+          "stream_affine_lag6_matches": 79,
+          "stream_affine_lag6_total": 1888,
+          "stream_affine_lag6_expected": 65.10344827586206
+        },
+        "12": {
+          "word_count": 224,
+          "rune_count": 1021,
+          "even_words": 109,
+          "odd_words": 115,
+          "lag5_even_equal": 4,
+          "lag5_even_total": 81,
+          "lag5_even_rate": 0.04938271604938271,
+          "lag5_odd_equal": 4,
+          "lag5_odd_total": 87,
+          "lag5_odd_rate": 0.04597701149425287,
+          "lag5_diff_rate": 0.0034057045551298404,
+          "lag5_z_stat": 0.10357591104431084,
+          "lag5_p_value": 0.917505905025709,
+          "first_rune_odd_rd24": {
+            "matches": 1,
+            "total": 40,
+            "expected": 1.3793103448275863,
+            "rate": 0.025,
+            "p_binom_le": 0.5966947532424671
+          },
+          "first_rune_odd_dw5": {
+            "matches": 1,
+            "total": 36,
+            "expected": 1.2413793103448276,
+            "rate": 0.027777777777777776,
+            "p_binom_le": 0.6462240943848305
+          },
+          "in_word_doublets": 9,
+          "in_word_adj_pairs": 797,
+          "in_word_doublet_rate": 0.011292346298619825,
+          "in_word_affine_lag6_matches": 5,
+          "in_word_affine_lag6_total": 100,
+          "stream_affine_lag6_matches": 40,
+          "stream_affine_lag6_total": 1015,
+          "stream_affine_lag6_expected": 35.0
+        },
+        "13": {
+          "word_count": 349,
+          "rune_count": 1524,
+          "even_words": 176,
+          "odd_words": 173,
+          "lag5_even_equal": 8,
+          "lag5_even_total": 106,
+          "lag5_even_rate": 0.07547169811320754,
+          "lag5_odd_equal": 1,
+          "lag5_odd_total": 135,
+          "lag5_odd_rate": 0.007407407407407408,
+          "lag5_diff_rate": 0.06806429070580014,
+          "lag5_z_stat": 2.7661925932407603,
+          "lag5_p_value": 0.005671502862850547,
+          "first_rune_odd_rd24": {
+            "matches": 0,
+            "total": 70,
+            "expected": 2.413793103448276,
+            "rate": 0.0,
+            "p_binom_le": 0.08574372385681135
+          },
+          "first_rune_odd_dw5": {
+            "matches": 0,
+            "total": 65,
+            "expected": 2.2413793103448274,
+            "rate": 0.0,
+            "p_binom_le": 0.10218853518076498
+          },
+          "in_word_doublets": 8,
+          "in_word_adj_pairs": 1175,
+          "in_word_doublet_rate": 0.006808510638297872,
+          "in_word_affine_lag6_matches": 11,
+          "in_word_affine_lag6_total": 152,
+          "stream_affine_lag6_matches": 44,
+          "stream_affine_lag6_total": 1518,
+          "stream_affine_lag6_expected": 52.3448275862069
+        },
+        "14": {
+          "word_count": 355,
+          "rune_count": 1589,
+          "even_words": 177,
+          "odd_words": 178,
+          "lag5_even_equal": 9,
+          "lag5_even_total": 134,
+          "lag5_even_rate": 0.06716417910447761,
+          "lag5_odd_equal": 4,
+          "lag5_odd_total": 116,
+          "lag5_odd_rate": 0.034482758620689655,
+          "lag5_diff_rate": 0.03268142048378796,
+          "lag5_z_stat": 1.1606638915214924,
+          "lag5_p_value": 0.24577861153881364,
+          "first_rune_odd_rd24": {
+            "matches": 0,
+            "total": 49,
+            "expected": 1.6896551724137931,
+            "rate": 0.0,
+            "p_binom_le": 0.1791602413091191
+          },
+          "first_rune_odd_dw5": {
+            "matches": 0,
+            "total": 51,
+            "expected": 1.7586206896551724,
+            "rate": 0.0,
+            "p_binom_le": 0.16701739498971388
+          },
+          "in_word_doublets": 8,
+          "in_word_adj_pairs": 1234,
+          "in_word_doublet_rate": 0.006482982171799027,
+          "in_word_affine_lag6_matches": 9,
+          "in_word_affine_lag6_total": 154,
+          "stream_affine_lag6_matches": 70,
+          "stream_affine_lag6_total": 1583,
+          "stream_affine_lag6_expected": 54.58620689655172
+        },
+        "15": {
+          "word_count": 735,
+          "rune_count": 3316,
+          "even_words": 370,
+          "odd_words": 365,
+          "lag5_even_equal": 18,
+          "lag5_even_total": 276,
+          "lag5_even_rate": 0.06521739130434782,
+          "lag5_odd_equal": 8,
+          "lag5_odd_total": 266,
+          "lag5_odd_rate": 0.03007518796992481,
+          "lag5_diff_rate": 0.035142203334423014,
+          "lag5_z_stat": 1.9138701330056367,
+          "lag5_p_value": 0.055636751486185784,
+          "first_rune_odd_rd24": {
+            "matches": 1,
+            "total": 124,
+            "expected": 4.275862068965517,
+            "rate": 0.008064516129032258,
+            "p_binom_le": 0.06997287262819608
+          },
+          "first_rune_odd_dw5": {
+            "matches": 1,
+            "total": 126,
+            "expected": 4.344827586206897,
+            "rate": 0.007936507936507936,
+            "p_binom_le": 0.06608865346421237
+          },
+          "in_word_doublets": 15,
+          "in_word_adj_pairs": 2581,
+          "in_word_doublet_rate": 0.00581170089112747,
+          "in_word_affine_lag6_matches": 20,
+          "in_word_affine_lag6_total": 337,
+          "stream_affine_lag6_matches": 116,
+          "stream_affine_lag6_total": 3310,
+          "stream_affine_lag6_expected": 114.13793103448276
+        }
+      },
+      "red_ink": {
+        "red_pages": {
+          "word_count": 990,
+          "rune_count": 4533,
+          "even_words": 494,
+          "odd_words": 496,
+          "lag5_even_equal": 26,
+          "lag5_even_total": 411,
+          "lag5_even_rate": 0.06326034063260341,
+          "lag5_odd_equal": 7,
+          "lag5_odd_total": 345,
+          "lag5_odd_rate": 0.020289855072463767,
+          "lag5_diff_rate": 0.042970485560139646,
+          "lag5_z_stat": 2.8802852395726295,
+          "lag5_p_value": 0.003973155331350159,
+          "first_rune_odd_rd24": {
+            "matches": 1,
+            "total": 166,
+            "expected": 5.724137931034483,
+            "rate": 0.006024096385542169,
+            "p_binom_le": 0.02045545999349171
+          },
+          "first_rune_odd_dw5": {
+            "matches": 1,
+            "total": 172,
+            "expected": 5.931034482758621,
+            "rate": 0.005813953488372093,
+            "p_binom_le": 0.01708432075233139
+          },
+          "in_word_doublets": 21,
+          "in_word_adj_pairs": 3543,
+          "in_word_doublet_rate": 0.0059271803556308214,
+          "in_word_affine_lag6_matches": 26,
+          "in_word_affine_lag6_total": 458
+        },
+        "non_red_pages": {
+          "word_count": 1906,
+          "rune_count": 8423,
+          "even_words": 952,
+          "odd_words": 954,
+          "lag5_even_equal": 47,
+          "lag5_even_total": 643,
+          "lag5_even_rate": 0.07309486780715396,
+          "lag5_odd_equal": 24,
+          "lag5_odd_total": 706,
+          "lag5_odd_rate": 0.0339943342776204,
+          "lag5_diff_rate": 0.03910053352953356,
+          "lag5_z_stat": 3.212194942414198,
+          "lag5_p_value": 0.0013172495946292143,
+          "first_rune_odd_rd24": {
+            "matches": 1,
+            "total": 360,
+            "expected": 12.413793103448276,
+            "rate": 0.002777777777777778,
+            "p_binom_le": 4.521533301705162e-05
+          },
+          "first_rune_odd_dw5": {
+            "matches": 1,
+            "total": 344,
+            "expected": 11.862068965517242,
+            "rate": 0.0029069767441860465,
+            "p_binom_le": 7.600399365406843e-05
+          },
+          "in_word_doublets": 42,
+          "in_word_adj_pairs": 6517,
+          "in_word_doublet_rate": 0.00644468313641246,
+          "in_word_affine_lag6_matches": 54,
+          "in_word_affine_lag6_total": 832
+        },
+        "even_lag5_red_vs_nonred_z": -0.613344187292245,
+        "even_lag5_red_vs_nonred_p": 0.5396487818470943,
+        "odd_lag5_red_vs_nonred_z": -1.2330902377362287,
+        "odd_lag5_red_vs_nonred_p": 0.2175420992561877
+      },
+      "line_boundaries": {
+        "wrapping_words": {
+          "word_count": 420,
+          "rune_count": 2549,
+          "even_words": 220,
+          "odd_words": 200,
+          "lag5_even_equal": 31,
+          "lag5_even_total": 370,
+          "lag5_even_rate": 0.08378378378378379,
+          "lag5_odd_equal": 11,
+          "lag5_odd_total": 307,
+          "lag5_odd_rate": 0.035830618892508145,
+          "lag5_diff_rate": 0.04795316489127564,
+          "lag5_z_stat": 2.574958013739927,
+          "lag5_p_value": 0.010025225546470548,
+          "first_rune_odd_rd24": {
+            "matches": 0,
+            "total": 6,
+            "expected": 0.20689655172413793,
+            "rate": 0.0,
+            "p_binom_le": 0.810140233220614
+          },
+          "first_rune_odd_dw5": {
+            "matches": 3,
+            "total": 57,
+            "expected": 1.9655172413793103,
+            "rate": 0.05263157894736842,
+            "p_binom_le": 0.8665548652834839
+          },
+          "in_word_doublets": 18,
+          "in_word_adj_pairs": 2129,
+          "in_word_doublet_rate": 0.008454673555659934,
+          "in_word_affine_lag6_matches": 27,
+          "in_word_affine_lag6_total": 440
+        },
+        "non_wrapping_words": {
+          "word_count": 2476,
+          "rune_count": 10407,
+          "even_words": 1226,
+          "odd_words": 1250,
+          "lag5_even_equal": 42,
+          "lag5_even_total": 684,
+          "lag5_even_rate": 0.06140350877192982,
+          "lag5_odd_equal": 20,
+          "lag5_odd_total": 744,
+          "lag5_odd_rate": 0.026881720430107527,
+          "lag5_diff_rate": 0.03452178834182229,
+          "lag5_z_stat": 3.1977956944021693,
+          "lag5_p_value": 0.0013848235419546644,
+          "first_rune_odd_rd24": {
+            "matches": 0,
+            "total": 435,
+            "expected": 15.0,
+            "rate": 0.0,
+            "p_binom_le": 2.347548361241325e-07
+          },
+          "first_rune_odd_dw5": {
+            "matches": 2,
+            "total": 492,
+            "expected": 16.96551724137931,
+            "rate": 0.0040650406504065045,
+            "p_binom_le": 5.483600616817526e-06
+          },
+          "in_word_doublets": 45,
+          "in_word_adj_pairs": 7931,
+          "in_word_doublet_rate": 0.005673937712772664,
+          "in_word_affine_lag6_matches": 53,
+          "in_word_affine_lag6_total": 850
+        },
+        "odd_first_rune_rd24_same_line": {
+          "matches": 1,
+          "total": 235,
+          "expected": 8.10344827586207
+        },
+        "odd_first_rune_rd24_diff_line": {
+          "matches": 1,
+          "total": 306,
+          "expected": 10.551724137931034
+        },
+        "odd_first_rune_rd24_same_page": {
+          "matches": 2,
+          "total": 509,
+          "expected": 17.551724137931036
+        },
+        "odd_first_rune_rd24_diff_page": {
+          "matches": 0,
+          "total": 32,
+          "expected": 1.103448275862069
+        }
+      },
+      "t7_region": {
+        "span": [
+          2739,
+          4388
+        ],
+        "inside_t7": {
+          "word_count": 379,
+          "rune_count": 1654,
+          "even_words": 182,
+          "odd_words": 197,
+          "lag5_even_equal": 11,
+          "lag5_even_total": 127,
+          "lag5_even_rate": 0.08661417322834646,
+          "lag5_odd_equal": 5,
+          "lag5_odd_total": 121,
+          "lag5_odd_rate": 0.04132231404958678,
+          "lag5_diff_rate": 0.04529185917875968,
+          "lag5_z_stat": 1.4512310125587602,
+          "lag5_p_value": 0.14671554394026853,
+          "first_rune_odd_rd24": {
+            "matches": 0,
+            "total": 89,
+            "expected": 3.0689655172413794,
+            "rate": 0.0,
+            "p_binom_le": 0.044019284226567576
+          },
+          "first_rune_odd_dw5": {
+            "matches": 0,
+            "total": 80,
+            "expected": 2.7586206896551726,
+            "rate": 0.0,
+            "p_binom_le": 0.060367428369577036
+          },
+          "in_word_doublets": 4,
+          "in_word_adj_pairs": 1275,
+          "in_word_doublet_rate": 0.003137254901960784,
+          "in_word_affine_lag6_matches": 12,
+          "in_word_affine_lag6_total": 150
+        },
+        "outside_t7": {
+          "word_count": 2517,
+          "rune_count": 11302,
+          "even_words": 1264,
+          "odd_words": 1253,
+          "lag5_even_equal": 62,
+          "lag5_even_total": 927,
+          "lag5_even_rate": 0.0668824163969795,
+          "lag5_odd_equal": 26,
+          "lag5_odd_total": 930,
+          "lag5_odd_rate": 0.02795698924731183,
+          "lag5_diff_rate": 0.03892542714966768,
+          "lag5_z_stat": 3.947439001343697,
+          "lag5_p_value": 7.89916349301991e-05,
+          "first_rune_odd_rd24": {
+            "matches": 2,
+            "total": 450,
+            "expected": 15.517241379310345,
+            "rate": 0.0044444444444444444,
+            "p_binom_le": 2.023760786009897e-05
+          },
+          "first_rune_odd_dw5": {
+            "matches": 2,
+            "total": 439,
+            "expected": 15.137931034482758,
+            "rate": 0.004555808656036446,
+            "p_binom_le": 2.8420313350115707e-05
+          },
+          "in_word_doublets": 59,
+          "in_word_adj_pairs": 8785,
+          "in_word_doublet_rate": 0.006715993170176437,
+          "in_word_affine_lag6_matches": 68,
+          "in_word_affine_lag6_total": 1140
+        }
+      },
+      "lags_3_5_6": {
+        "in_word_by_parity": {
+          "3": {
+            "lag": 3,
+            "even_equal": 97,
+            "even_total": 2435,
+            "even_rate": 0.03983572895277208,
+            "odd_equal": 84,
+            "odd_total": 2447,
+            "odd_rate": 0.0343277482631794,
+            "diff_rate": 0.005507980689592677,
+            "z_stat": 1.0184116317673848,
+            "p_value": 0.3084823767057719
+          },
+          "5": {
+            "lag": 5,
+            "even_equal": 73,
+            "even_total": 1054,
+            "even_rate": 0.06925996204933586,
+            "odd_equal": 31,
+            "odd_total": 1051,
+            "odd_rate": 0.029495718363463368,
+            "diff_rate": 0.039764243685872495,
+            "z_stat": 4.209206439883455,
+            "p_value": 2.562691634903783e-05
+          },
+          "6": {
+            "lag": 6,
+            "even_equal": 17,
+            "even_total": 658,
+            "even_rate": 0.025835866261398176,
+            "odd_equal": 15,
+            "odd_total": 632,
+            "odd_rate": 0.023734177215189875,
+            "diff_rate": 0.0021016890462083014,
+            "z_stat": 0.24261603009154814,
+            "p_value": 0.8083028619725625
+          }
+        },
+        "global_stream_equality": {
+          "3": {
+            "matches": 439,
+            "total": 12953,
+            "expected": 446.6551724137931
+          },
+          "5": {
+            "matches": 479,
+            "total": 12951,
+            "expected": 446.58620689655174
+          },
+          "6": {
+            "matches": 455,
+            "total": 12950,
+            "expected": 446.55172413793105
+          }
+        },
+        "affine_lag6_rule_24_minus_2c": {
+          "global_matches": 482,
+          "global_total": 12950,
+          "global_expected": 446.55172413793105,
+          "global_z_stat": 1.7071796089806597,
+          "src_in_even_word": {
+            "matches": 248,
+            "total": 6463,
+            "expected": 222.86206896551724
+          },
+          "src_in_odd_word": {
+            "matches": 234,
+            "total": 6487,
+            "expected": 223.68965517241378
+          }
+        },
+        "best_affine_fits": {
+          "3": {
+            "lag": 3,
+            "total": 12953,
+            "best_a": 27,
+            "best_b": 24,
+            "matches": 502,
+            "expected": 446.6551724137931,
+            "z_stat": 2.6650836092734003,
+            "p_single": 0.00769691838492273,
+            "p_bonf_841": 1.0
+          },
+          "5": {
+            "lag": 5,
+            "total": 12951,
+            "best_a": 8,
+            "best_b": 23,
+            "matches": 519,
+            "expected": 446.58620689655174,
+            "z_stat": 3.4872945203377186,
+            "p_single": 0.00048793370409858924,
+            "p_bonf_841": 0.41035224514691354
+          },
+          "6": {
+            "lag": 6,
+            "total": 12950,
+            "best_a": 20,
+            "best_b": 12,
+            "matches": 506,
+            "expected": 446.55172413793105,
+            "z_stat": 2.86301327420492,
+            "p_single": 0.0041963298268920405,
+            "p_bonf_841": 1.0
+          }
+        }
+      }
+    },
+    "attacks": {
+      "even_period5": {
+        "vigenere": {
+          "variant": "sub",
+          "pos_mode": "even_stream",
+          "key": [
+            25,
+            27,
+            15,
+            0,
+            16
+          ],
+          "key_runes": "ᚫᛡᛋᚠᛏ",
+          "best_score": -4048.279596548714,
+          "score_per_rune": -0.6263777806821467,
+          "n_runes": 6463,
+          "english_match_fraction": 0.075,
+          "preview_latin": "MIOOMDFX THAIIA BNS PLNGBHMAYICC JIGDG EAOE BX ICIA NGNG EOIHIAGSL HAE LIIIA IAU LSNG ERJ THCIAIAMX MFPL EAGS AEHRJBWOEY OENGA U XXNBHEA FRJXUAE OTOED EAOAETEAEOWNG UYH WAEH RRC IAYRR LEAEORSOE NGTIA ",
+          "all_variants": [
+            {
+              "variant": "sub",
+              "pos_mode": "in_word",
+              "key": [
+                19,
+                5,
+                8,
+                24,
+                8
+              ],
+              "key_runes": "ᛗᚳᚻᚪᚻ",
+              "best_score": -4331.575970087656,
+              "score_per_rune": -0.67021135232673,
+              "n_runes": 6463,
+              "english_match_fraction": 0.175,
+              "preview_latin": "AEOIHIAFOENG EOGIAU PRD MPEAOETAEBRSPJ MLIASD WO IAAE TIAC THLD LLFMDDU EW YOBO ANG EAAEP SAU IAFGEANI FJUD AUD THUJTAEPSR OOEO N INBEIAA ISEABHG FWEOX NXPMGOEEN NWF RTIA FEAP RMJN BMTHAWM SEADO WNTHN"
+            },
+            {
+              "variant": "sub",
+              "pos_mode": "even_stream",
+              "key": [
+                25,
+                27,
+                15,
+                0,
+                16
+              ],
+              "key_runes": "ᚫᛡᛋᚠᛏ",
+              "best_score": -4048.279596548714,
+              "score_per_rune": -0.6263777806821467,
+              "n_runes": 6463,
+              "english_match_fraction": 0.075,
+              "preview_latin": "MIOOMDFX THAIIA BNS PLNGBHMAYICC JIGDG EAOE BX ICIA NGNG EOIHIAGSL HAE LIIIA IAU LSNG ERJ THCIAIAMX MFPL EAGS AEHRJBWOEY OENGA U XXNBHEA FRJXUAE OTOED EAOAETEAEOWNG UYH WAEH RRC IAYRR LEAEORSOE NGTIA "
+            },
+            {
+              "variant": "sub",
+              "pos_mode": "global_pos",
+              "key": [
+                9,
+                8,
+                25,
+                6,
+                24
+              ],
+              "key_runes": "ᚾᚻᚫᚷᚪ",
+              "best_score": -4245.47070848438,
+              "score_per_rune": -0.6568885515216433,
+              "n_runes": 6463,
+              "english_match_fraction": 0.175,
+              "preview_latin": "GFOEYJIMR AETYB DUG ODIANEANIAOTHAEA XTIAXAE LP HOE IYE EOBG RUEAGGWJ THB WFFNG MB ICS ILU HYEBOEL JLOD GIAE SJIOHYAEO TPJ L RHURIAE DAEIARLM DGAEF OEAEOGEGEAH MREO BYY AAP IAEAA EAEARAGU EANOEM LMUH "
+            },
+            {
+              "variant": "add",
+              "pos_mode": "in_word",
+              "key": [
+                10,
+                24,
+                21,
+                5,
+                21
+              ],
+              "key_runes": "ᛁᚪᛝᚳᛝ",
+              "best_score": -4331.575970087656,
+              "score_per_rune": -0.67021135232673,
+              "n_runes": 6463,
+              "english_match_fraction": 0.175,
+              "preview_latin": "AEOIHIAFOENG EOGIAU PRD MPEAOETAEBRSPJ MLIASD WO IAAE TIAC THLD LLFMDDU EW YOBO ANG EAAEP SAU IAFGEANI FJUD AUD THUJTAEPSR OOEO N INBEIAA ISEABHG FWEOX NXPMGOEEN NWF RTIA FEAP RMJN BMTHAWM SEADO WNTHN"
+            },
+            {
+              "variant": "add",
+              "pos_mode": "even_stream",
+              "key": [
+                4,
+                2,
+                14,
+                0,
+                13
+              ],
+              "key_runes": "ᚱᚦᛉᚠᛈ",
+              "best_score": -4048.279596548714,
+              "score_per_rune": -0.6263777806821467,
+              "n_runes": 6463,
+              "english_match_fraction": 0.075,
+              "preview_latin": "MIOOMDFX THAIIA BNS PLNGBHMAYICC JIGDG EAOE BX ICIA NGNG EOIHIAGSL HAE LIIIA IAU LSNG ERJ THCIAIAMX MFPL EAGS AEHRJBWOEY OENGA U XXNBHEA FRJXUAE OTOED EAOAETEAEOWNG UYH WAEH RRC IAYRR LEAEORSOE NGTIA "
+            },
+            {
+              "variant": "add",
+              "pos_mode": "global_pos",
+              "key": [
+                20,
+                21,
+                4,
+                23,
+                5
+              ],
+              "key_runes": "ᛚᛝᚱᛞᚳ",
+              "best_score": -4245.47070848438,
+              "score_per_rune": -0.6568885515216433,
+              "n_runes": 6463,
+              "english_match_fraction": 0.175,
+              "preview_latin": "GFOEYJIMR AETYB DUG ODIANEANIAOTHAEA XTIAXAE LP HOE IYE EOBG RUEAGGWJ THB WFFNG MB ICS ILU HYEBOEL JLOD GIAE SJIOHYAEO TPJ L RHURIAE DAEIARLM DGAEF OEAEOGEGEAH MREO BYY AAP IAEAA EAEARAGU EANOEM LMUH "
+            },
+            {
+              "variant": "beau",
+              "pos_mode": "in_word",
+              "key": [
+                8,
+                23,
+                3,
+                28,
+                0
+              ],
+              "key_runes": "ᚻᛞᚩᛠᚠ",
+              "best_score": -4309.490290654568,
+              "score_per_rune": -0.6667941034588531,
+              "n_runes": 6463,
+              "english_match_fraction": 0.2,
+              "preview_latin": "OESXAEDEAEO GEOYO CXU EACAEJCOEULEHW EAIAYEIA JS LOE THLM TIAU IAIAAXIAAB FJ NGSWU DY MOEJ ODD LEECEOH EWDI DBU TBPBAECOL SSEO N HNWSDD HOAETPEO EJEOM NRJXSAEFS NJA XTHY EMJ XEAPA UEAOENXEA OMUU JNOEE"
+            },
+            {
+              "variant": "beau",
+              "pos_mode": "even_stream",
+              "key": [
+                1,
+                23,
+                1,
+                24,
+                13
+              ],
+              "key_runes": "ᚢᛞᚢᚪᛈ",
+              "best_score": -4110.0576401585795,
+              "score_per_rune": -0.6359365062909762,
+              "n_runes": 6463,
+              "english_match_fraction": 0.2,
+              "preview_latin": "SSEONGWJAEU OETHAIA IASJ NGCDWESUEXNGF XCEOEA YOE WEO ALB OBEA PCTEAEAIA TU XSCY EAR CFO HUX PMEAWGU CYNGC TEJ NBJPNIAOE THCI A UIBBBT AOEDJXEA DEONG AEDNNTEOMP AET MNB JLNG WEAJL GGPJNR AEMEAY TTPX T"
+            },
+            {
+              "variant": "beau",
+              "pos_mode": "global_pos",
+              "key": [
+                21,
+                27,
+                10,
+                0,
+                5
+              ],
+              "key_runes": "ᛝᛡᛁᚠᚳ",
+              "best_score": -4174.835314319361,
+              "score_per_rune": -0.6459593554571191,
+              "n_runes": 6463,
+              "english_match_fraction": 0.175,
+              "preview_latin": "GMNGYEATHFI IADSTH EEH LTXISXEONBEEA AEAENGFIA OY RY RYNG FTHH MNPPHTEA NGOE CMXTH LA NNH FNGE ROEAEGBNG HDLT PRIA HEATHTGYXN WYU EA ISNHNGAE FXXSDR LBXEO USFPAEBJR OESTH GPS SBG TCSB LSMSGE AUMF OLJJ"
+            }
+          ]
+        },
+        "affine": {
+          "pos_mode": "global_pos",
+          "multipliers": [
+            9,
+            7,
+            16,
+            21,
+            18
+          ],
+          "shifts": [
+            7,
+            21,
+            1,
+            20,
+            12
+          ],
+          "best_score": -3773.856652713113,
+          "score_per_rune": -0.5839171673701242,
+          "n_runes": 6463,
+          "english_match_fraction": 0.125,
+          "preview_latin": "YMEAAERRWU RWOOE CYR GBEOAHTTHEAREEO FFCTR SJ SEA IAEX OEOER IAIANGOROR XAE GMAW ON THBY SWY SIAOEIEAW NAEGB OIR YRRJWAEAEA EJP X UAIAHCOE LAEOEAED SJAU EAGOEOOEJLS IAEP IPO GXD NGTHGX EOHIAGYY NYAEW ",
+          "all_pos_modes": [
+            {
+              "pos_mode": "in_word",
+              "multipliers": [
+                11,
+                8,
+                9,
+                22,
+                2
+              ],
+              "shifts": [
+                21,
+                14,
+                5,
+                25,
+                26
+              ],
+              "best_score": -4060.369406009719,
+              "score_per_rune": -0.6282483995063777,
+              "n_runes": 6463,
+              "english_match_fraction": 0.15,
+              "preview_latin": "EOLOERNIAIAC XSUA AEEAD RPIOETEOTYPIO RJUPU BL COE FNG LJD SJMXUMR OED DLIAI UM TOEL EXEA CAESNTHNG IAYEAS URD LRTHGCAEFY THLJ I NGIIANGNU NGFIEAFG IADJL INGLXAEHAP IDM PHU IABL POTHY JOHHIAR EBDI BIH"
+            },
+            {
+              "pos_mode": "even_stream",
+              "multipliers": [
+                16,
+                13,
+                15,
+                1,
+                8
+              ],
+              "shifts": [
+                0,
+                8,
+                8,
+                0,
+                27
+              ],
+              "best_score": -3950.2474011522086,
+              "score_per_rune": -0.6112095623011309,
+              "n_runes": 6463,
+              "english_match_fraction": 0.175,
+              "preview_latin": "HAEBOBXJH THEANX ANX EAIYBTHRXINGT NGGLO IAEO BG NEF NGAO OEGHDOOJ HW AAEGIA DI IDNG NFN THCDLYH MIEAI SGX BEAOJUMWX OERU A HXACEAS FPAEMTAE CEWIA EACBTSEOHJ AXH HBEA ORNG LUOR AEWOEOSEO OETHNIA ONGOE"
+            },
+            {
+              "pos_mode": "global_pos",
+              "multipliers": [
+                9,
+                7,
+                16,
+                21,
+                18
+              ],
+              "shifts": [
+                7,
+                21,
+                1,
+                20,
+                12
+              ],
+              "best_score": -3773.856652713113,
+              "score_per_rune": -0.5839171673701242,
+              "n_runes": 6463,
+              "english_match_fraction": 0.125,
+              "preview_latin": "YMEAAERRWU RWOOE CYR GBEOAHTTHEAREEO FFCTR SJ SEA IAEX OEOER IAIANGOROR XAE GMAW ON THBY SWY SIAOEIEAW NAEGB OIR YRRJWAEAEA EJP X UAIAHCOE LAEOEAED SJAU EAGOEOOEJLS IAEP IPO GXD NGTHGX EOHIAGYY NYAEW "
+            }
+          ]
+        },
+        "quagmire_sa": {
+          "pos_mode": "in_word",
+          "sa_restarts": 32,
+          "sa_steps": 10000,
+          "shifts": [
+            2,
+            16,
+            19,
+            15,
+            20
+          ],
+          "alphabet_perm": [
+            20,
+            12,
+            26,
+            24,
+            4,
+            9,
+            11,
+            27,
+            18,
+            7,
+            3,
+            14,
+            13,
+            28,
+            5,
+            21,
+            8,
+            22,
+            17,
+            25,
+            2,
+            23,
+            19,
+            0,
+            6,
+            1,
+            10,
+            16,
+            15
+          ],
+          "best_score": -5566.324392494508,
+          "score_per_rune": -0.8612601566601437,
+          "n_runes": 6463,
+          "english_match_fraction": 0.1,
+          "preview_latin": "MTHIANLDFU AIANGS OELW CUHWSMODBOI CXNGBG HTH LAE NHN NGXW UXEAMGYA TY GTHJU OD SAER WRB LOESXTHE DNGBTH OAW NGAGEAPOESD BTHEO P EEJPLO ESHIABEA DYEONG PNRMXJPO PYEA IAWNG DBR IAMGE AEMPIUC WBWU HEPOE"
+        },
+        "adjacent_shared_key": {
+          "slot_wise_lag5_echo": {
+            "0": {
+              "even_equal": 30,
+              "even_total": 427,
+              "even_rate": 0.0702576112412178,
+              "odd_equal": 8,
+              "odd_total": 445,
+              "odd_rate": 0.017977528089887642,
+              "z_stat": 3.7801900225422034,
+              "p_value": 0.00015670871155580156
+            },
+            "1": {
+              "even_equal": 21,
+              "even_total": 290,
+              "even_rate": 0.07241379310344828,
+              "odd_equal": 9,
+              "odd_total": 294,
+              "odd_rate": 0.030612244897959183,
+              "z_stat": 2.2879996044573256,
+              "p_value": 0.022137544153576195
+            },
+            "2": {
+              "even_equal": 11,
+              "even_total": 182,
+              "even_rate": 0.06043956043956044,
+              "odd_equal": 7,
+              "odd_total": 168,
+              "odd_rate": 0.041666666666666664,
+              "z_stat": 0.7944202123082945,
+              "p_value": 0.426950841217065
+            },
+            "3": {
+              "even_equal": 8,
+              "even_total": 98,
+              "even_rate": 0.08163265306122448,
+              "odd_equal": 3,
+              "odd_total": 92,
+              "odd_rate": 0.03260869565217391,
+              "z_stat": 1.4460032205955176,
+              "p_value": 0.14817629850183106
+            },
+            "4": {
+              "even_equal": 3,
+              "even_total": 57,
+              "even_rate": 0.05263157894736842,
+              "odd_equal": 4,
+              "odd_total": 52,
+              "odd_rate": 0.07692307692307693,
+              "z_stat": -0.5167226988411712,
+              "p_value": 0.6053497483259932
+            }
+          },
+          "consecutive_even_same_pos": {
+            "same_pos_equal": 126,
+            "same_pos_total": 3323,
+            "same_pos_rate": 0.037917544387601566,
+            "same_pos_expected": 114.58620689655173,
+            "same_pos_z_stat": 1.0851350899540342,
+            "best_diff_shift": 6,
+            "best_diff_count": 139,
+            "best_diff_ratio": 1.213060487511285
+          },
+          "all_adj_even_same_pos": {
+            "same_pos_equal": 168,
+            "same_pos_total": 4433,
+            "same_pos_rate": 0.03789758628468306,
+            "same_pos_expected": 152.86206896551724,
+            "same_pos_z_stat": 1.2460533551735604,
+            "best_diff_shift": 6,
+            "best_diff_count": 187,
+            "best_diff_ratio": 1.2233250620347396
+          },
+          "consecutive_odd_same_pos": {
+            "same_pos_equal": 112,
+            "same_pos_total": 3286,
+            "same_pos_rate": 0.03408399269628728,
+            "same_pos_expected": 113.3103448275862,
+            "same_pos_z_stat": -0.12527684324433194,
+            "best_diff_shift": 5,
+            "best_diff_count": 128,
+            "best_diff_ratio": 1.1296409007912356
+          },
+          "per_segment_even_period5_score_per_rune": {
+            "7": -0.3232480297587484,
+            "8": -0.4233612426102796,
+            "9": -0.4952379826538521,
+            "11": -0.5070996041145294,
+            "12": -0.428304847236137,
+            "13": -0.48112949924954934,
+            "14": -0.4886088259926582,
+            "15": -0.5879439373044228
+          }
+        }
+      },
+      "odd_rejection": {
+        "model_fit": {
+          "h0_null_ll": -153.39277565438022,
+          "best_rd_threshold": 24,
+          "best_rd_delta_ll": 11.373847918574228,
+          "rd_step_sweep": [
+            {
+              "W": 10,
+              "in_matches": 2,
+              "in_total": 236,
+              "out_matches": 31,
+              "out_total": 1048,
+              "delta_ll": 2.182784748308393
+            },
+            {
+              "W": 11,
+              "in_matches": 2,
+              "in_total": 257,
+              "out_matches": 31,
+              "out_total": 1027,
+              "delta_ll": 2.6486575094974114
+            },
+            {
+              "W": 12,
+              "in_matches": 2,
+              "in_total": 277,
+              "out_matches": 31,
+              "out_total": 1007,
+              "delta_ll": 3.1173513705399785
+            },
+            {
+              "W": 13,
+              "in_matches": 2,
+              "in_total": 294,
+              "out_matches": 31,
+              "out_total": 990,
+              "delta_ll": 3.5339791351735528
+            },
+            {
+              "W": 14,
+              "in_matches": 2,
+              "in_total": 315,
+              "out_matches": 31,
+              "out_total": 969,
+              "delta_ll": 4.070934009219485
+            },
+            {
+              "W": 15,
+              "in_matches": 2,
+              "in_total": 339,
+              "out_matches": 31,
+              "out_total": 945,
+              "delta_ll": 4.713970308819057
+            },
+            {
+              "W": 16,
+              "in_matches": 2,
+              "in_total": 358,
+              "out_matches": 31,
+              "out_total": 926,
+              "delta_ll": 5.24489098004517
+            },
+            {
+              "W": 17,
+              "in_matches": 2,
+              "in_total": 385,
+              "out_matches": 31,
+              "out_total": 899,
+              "delta_ll": 6.032350845127496
+            },
+            {
+              "W": 18,
+              "in_matches": 2,
+              "in_total": 405,
+              "out_matches": 31,
+              "out_total": 879,
+              "delta_ll": 6.640699727167743
+            },
+            {
+              "W": 19,
+              "in_matches": 2,
+              "in_total": 430,
+              "out_matches": 31,
+              "out_total": 854,
+              "delta_ll": 7.4314749896669525
+            },
+            {
+              "W": 20,
+              "in_matches": 2,
+              "in_total": 450,
+              "out_matches": 31,
+              "out_total": 834,
+              "delta_ll": 8.088806964543352
+            },
+            {
+              "W": 21,
+              "in_matches": 2,
+              "in_total": 474,
+              "out_matches": 31,
+              "out_total": 810,
+              "delta_ll": 8.907348190916025
+            },
+            {
+              "W": 22,
+              "in_matches": 2,
+              "in_total": 490,
+              "out_matches": 31,
+              "out_total": 794,
+              "delta_ll": 9.471559409400953
+            },
+            {
+              "W": 23,
+              "in_matches": 2,
+              "in_total": 520,
+              "out_matches": 31,
+              "out_total": 764,
+              "delta_ll": 10.570875385399773
+            },
+            {
+              "W": 24,
+              "in_matches": 2,
+              "in_total": 541,
+              "out_matches": 31,
+              "out_total": 743,
+              "delta_ll": 11.373847918574228
+            },
+            {
+              "W": 25,
+              "in_matches": 3,
+              "in_total": 570,
+              "out_matches": 30,
+              "out_total": 714,
+              "delta_ll": 10.208314054946271
+            },
+            {
+              "W": 26,
+              "in_matches": 4,
+              "in_total": 599,
+              "out_matches": 29,
+              "out_total": 685,
+              "delta_ll": 9.291444534661139
+            },
+            {
+              "W": 27,
+              "in_matches": 6,
+              "in_total": 622,
+              "out_matches": 27,
+              "out_total": 662,
+              "delta_ll": 6.748395971303722
+            },
+            {
+              "W": 28,
+              "in_matches": 7,
+              "in_total": 645,
+              "out_matches": 26,
+              "out_total": 639,
+              "delta_ll": 6.0567865086814265
+            },
+            {
+              "W": 29,
+              "in_matches": 9,
+              "in_total": 680,
+              "out_matches": 24,
+              "out_total": 604,
+              "delta_ll": 4.599561431893278
+            },
+            {
+              "W": 30,
+              "in_matches": 9,
+              "in_total": 704,
+              "out_matches": 24,
+              "out_total": 580,
+              "delta_ll": 5.278730260879655
+            },
+            {
+              "W": 31,
+              "in_matches": 10,
+              "in_total": 733,
+              "out_matches": 23,
+              "out_total": 551,
+              "delta_ll": 4.9490196422125905
+            },
+            {
+              "W": 32,
+              "in_matches": 12,
+              "in_total": 768,
+              "out_matches": 21,
+              "out_total": 516,
+              "delta_ll": 3.7803934613581873
+            },
+            {
+              "W": 33,
+              "in_matches": 12,
+              "in_total": 785,
+              "out_matches": 21,
+              "out_total": 499,
+              "delta_ll": 4.2341010938227726
+            },
+            {
+              "W": 34,
+              "in_matches": 12,
+              "in_total": 799,
+              "out_matches": 21,
+              "out_total": 485,
+              "delta_ll": 4.631082609574094
+            },
+            {
+              "W": 35,
+              "in_matches": 13,
+              "in_total": 818,
+              "out_matches": 20,
+              "out_total": 466,
+              "delta_ll": 4.118151851754078
+            },
+            {
+              "W": 36,
+              "in_matches": 14,
+              "in_total": 841,
+              "out_matches": 19,
+              "out_total": 443,
+              "delta_ll": 3.752392508854598
+            },
+            {
+              "W": 37,
+              "in_matches": 14,
+              "in_total": 857,
+              "out_matches": 19,
+              "out_total": 427,
+              "delta_ll": 4.2010017386983804
+            },
+            {
+              "W": 38,
+              "in_matches": 15,
+              "in_total": 878,
+              "out_matches": 18,
+              "out_total": 406,
+              "delta_ll": 3.795078481936798
+            },
+            {
+              "W": 39,
+              "in_matches": 16,
+              "in_total": 903,
+              "out_matches": 17,
+              "out_total": 381,
+              "delta_ll": 3.5273015287321527
+            },
+            {
+              "W": 40,
+              "in_matches": 17,
+              "in_total": 924,
+              "out_matches": 16,
+              "out_total": 360,
+              "delta_ll": 3.171348931078114
+            }
+          ],
+          "best_dw_threshold": 5,
+          "best_dw_delta_ll": 10.646138142911838,
+          "dw_step_sweep": [
+            {
+              "D": 1,
+              "in_matches": 0,
+              "in_total": 110,
+              "out_matches": 33,
+              "out_total": 1174,
+              "delta_ll": 2.996055919841382
+            },
+            {
+              "D": 2,
+              "in_matches": 2,
+              "in_total": 210,
+              "out_matches": 31,
+              "out_total": 1074,
+              "delta_ll": 1.6462696236491183
+            },
+            {
+              "D": 3,
+              "in_matches": 2,
+              "in_total": 323,
+              "out_matches": 31,
+              "out_total": 961,
+              "delta_ll": 4.281831574896131
+            },
+            {
+              "D": 4,
+              "in_matches": 2,
+              "in_total": 413,
+              "out_matches": 31,
+              "out_total": 871,
+              "delta_ll": 6.8900559244374335
+            },
+            {
+              "D": 5,
+              "in_matches": 2,
+              "in_total": 522,
+              "out_matches": 31,
+              "out_total": 762,
+              "delta_ll": 10.646138142911838
+            },
+            {
+              "D": 6,
+              "in_matches": 6,
+              "in_total": 625,
+              "out_matches": 27,
+              "out_total": 659,
+              "delta_ll": 6.844598422041116
+            },
+            {
+              "D": 7,
+              "in_matches": 12,
+              "in_total": 727,
+              "out_matches": 21,
+              "out_total": 557,
+              "delta_ll": 2.8061671978276763
+            },
+            {
+              "D": 8,
+              "in_matches": 15,
+              "in_total": 840,
+              "out_matches": 18,
+              "out_total": 444,
+              "delta_ll": 2.818980686618289
+            },
+            {
+              "D": 9,
+              "in_matches": 17,
+              "in_total": 954,
+              "out_matches": 16,
+              "out_total": 330,
+              "delta_ll": 4.04873655812662
+            },
+            {
+              "D": 10,
+              "in_matches": 21,
+              "in_total": 1041,
+              "out_matches": 12,
+              "out_total": 243,
+              "delta_ll": 2.837763018509605
+            },
+            {
+              "D": 11,
+              "in_matches": 26,
+              "in_total": 1144,
+              "out_matches": 7,
+              "out_total": 140,
+              "delta_ll": 1.5094297288700886
+            },
+            {
+              "D": 12,
+              "in_matches": 32,
+              "in_total": 1251,
+              "out_matches": 1,
+              "out_total": 33,
+              "delta_ll": 0.013579148733043667
+            }
+          ],
+          "joint_rd_dw": {
+            "rd_le_24_and_dw_le_5": {
+              "matches": 2,
+              "total": 483,
+              "expected": 16.655172413793103
+            },
+            "rd_le_24_and_dw_gt_5": {
+              "matches": 0,
+              "total": 58,
+              "expected": 2.0
+            },
+            "rd_gt_24_and_dw_le_5": {
+              "matches": 0,
+              "total": 39,
+              "expected": 1.3448275862068966
+            },
+            "rd_gt_24_and_dw_gt_5": {
+              "matches": 31,
+              "total": 704,
+              "expected": 24.275862068965516
+            }
+          },
+          "parity_pair_contrast_rd24": {
+            "0_0": {
+              "matches": 24,
+              "total": 549,
+              "expected": 18.93103448275862,
+              "rate": 0.04371584699453552,
+              "p_binom_le": 0.9001363884823149
+            },
+            "1_1": {
+              "matches": 2,
+              "total": 541,
+              "expected": 18.655172413793103,
+              "rate": 0.0036968576709796672,
+              "p_binom_le": 1.1759325348824788e-06
+            },
+            "0_1": {
+              "matches": 13,
+              "total": 558,
+              "expected": 19.24137931034483,
+              "rate": 0.023297491039426525,
+              "p_binom_le": 0.08581344432291794
+            },
+            "1_0": {
+              "matches": 24,
+              "total": 520,
+              "expected": 17.93103448275862,
+              "rate": 0.046153846153846156,
+              "p_binom_le": 0.9373726299575538
+            }
+          },
+          "by_word_length_rd24": {
+            "1": {
+              "matches": 0,
+              "total": 2,
+              "expected": 0.06896551724137931
+            },
+            "2": {
+              "matches": 0,
+              "total": 80,
+              "expected": 2.7586206896551726
+            },
+            "3": {
+              "matches": 1,
+              "total": 253,
+              "expected": 8.724137931034482
+            },
+            "4": {
+              "matches": 1,
+              "total": 91,
+              "expected": 3.1379310344827585
+            },
+            "5": {
+              "matches": 0,
+              "total": 42,
+              "expected": 1.4482758620689655
+            },
+            "6": {
+              "matches": 0,
+              "total": 26,
+              "expected": 0.896551724137931
+            },
+            "7": {
+              "matches": 0,
+              "total": 28,
+              "expected": 0.9655172413793104
+            },
+            "8": {
+              "matches": 0,
+              "total": 15,
+              "expected": 0.5172413793103449
+            },
+            "9": {
+              "matches": 0,
+              "total": 3,
+              "expected": 0.10344827586206896
+            },
+            "11": {
+              "matches": 0,
+              "total": 1,
+              "expected": 0.034482758620689655
+            }
+          }
+        },
+        "inversion_sweep": {
+          "diff_mod29_rd24": [
+            {
+              "diff": 0,
+              "count": 2,
+              "expected": 18.655172413793103,
+              "z_stat": -3.9243658022784293
+            },
+            {
+              "diff": 1,
+              "count": 18,
+              "expected": 18.655172413793103,
+              "z_stat": -0.1543746381848657
+            },
+            {
+              "diff": 2,
+              "count": 20,
+              "expected": 18.655172413793103,
+              "z_stat": 0.3168742573268298
+            },
+            {
+              "diff": 3,
+              "count": 19,
+              "expected": 18.655172413793103,
+              "z_stat": 0.08124980957098203
+            },
+            {
+              "diff": 4,
+              "count": 20,
+              "expected": 18.655172413793103,
+              "z_stat": 0.3168742573268298
+            },
+            {
+              "diff": 5,
+              "count": 19,
+              "expected": 18.655172413793103,
+              "z_stat": 0.08124980957098203
+            },
+            {
+              "diff": 6,
+              "count": 21,
+              "expected": 18.655172413793103,
+              "z_stat": 0.5524987050826775
+            },
+            {
+              "diff": 7,
+              "count": 18,
+              "expected": 18.655172413793103,
+              "z_stat": -0.1543746381848657
+            },
+            {
+              "diff": 8,
+              "count": 28,
+              "expected": 18.655172413793103,
+              "z_stat": 2.2018698393736114
+            },
+            {
+              "diff": 9,
+              "count": 16,
+              "expected": 18.655172413793103,
+              "z_stat": -0.6256235336965611
+            },
+            {
+              "diff": 10,
+              "count": 17,
+              "expected": 18.655172413793103,
+              "z_stat": -0.3899990859407134
+            },
+            {
+              "diff": 11,
+              "count": 24,
+              "expected": 18.655172413793103,
+              "z_stat": 1.2593720483502207
+            },
+            {
+              "diff": 12,
+              "count": 18,
+              "expected": 18.655172413793103,
+              "z_stat": -0.1543746381848657
+            },
+            {
+              "diff": 13,
+              "count": 19,
+              "expected": 18.655172413793103,
+              "z_stat": 0.08124980957098203
+            },
+            {
+              "diff": 14,
+              "count": 20,
+              "expected": 18.655172413793103,
+              "z_stat": 0.3168742573268298
+            },
+            {
+              "diff": 15,
+              "count": 16,
+              "expected": 18.655172413793103,
+              "z_stat": -0.6256235336965611
+            },
+            {
+              "diff": 16,
+              "count": 16,
+              "expected": 18.655172413793103,
+              "z_stat": -0.6256235336965611
+            },
+            {
+              "diff": 17,
+              "count": 16,
+              "expected": 18.655172413793103,
+              "z_stat": -0.6256235336965611
+            },
+            {
+              "diff": 18,
+              "count": 20,
+              "expected": 18.655172413793103,
+              "z_stat": 0.3168742573268298
+            },
+            {
+              "diff": 19,
+              "count": 19,
+              "expected": 18.655172413793103,
+              "z_stat": 0.08124980957098203
+            },
+            {
+              "diff": 20,
+              "count": 18,
+              "expected": 18.655172413793103,
+              "z_stat": -0.1543746381848657
+            },
+            {
+              "diff": 21,
+              "count": 18,
+              "expected": 18.655172413793103,
+              "z_stat": -0.1543746381848657
+            },
+            {
+              "diff": 22,
+              "count": 20,
+              "expected": 18.655172413793103,
+              "z_stat": 0.3168742573268298
+            },
+            {
+              "diff": 23,
+              "count": 18,
+              "expected": 18.655172413793103,
+              "z_stat": -0.1543746381848657
+            },
+            {
+              "diff": 24,
+              "count": 24,
+              "expected": 18.655172413793103,
+              "z_stat": 1.2593720483502207
+            },
+            {
+              "diff": 25,
+              "count": 16,
+              "expected": 18.655172413793103,
+              "z_stat": -0.6256235336965611
+            },
+            {
+              "diff": 26,
+              "count": 15,
+              "expected": 18.655172413793103,
+              "z_stat": -0.8612479814524089
+            },
+            {
+              "diff": 27,
+              "count": 23,
+              "expected": 18.655172413793103,
+              "z_stat": 1.0237476005943729
+            },
+            {
+              "diff": 28,
+              "count": 23,
+              "expected": 18.655172413793103,
+              "z_stat": 1.0237476005943729
+            }
+          ],
+          "max_excess_diff": 8,
+          "max_excess_count": 28,
+          "min_deficit_diff": 0,
+          "min_deficit_count": 2,
+          "odd_tail_period5_vigenere": {
+            "key": [
+              19,
+              21,
+              22,
+              20,
+              27
+            ],
+            "key_runes": "ᛗᛝᛟᛚᛡ",
+            "n_tail_runes": 5043,
+            "best_score": -3299.0069258628578,
+            "score_per_rune": -0.6541754760782982,
+            "english_score": {
+              "word_count": 40,
+              "matched_words": 3,
+              "match_fraction": 0.075,
+              "matched_chars": 6,
+              "total_chars": 227,
+              "char_fraction": 0.02643171806167401,
+              "matched_list": [
+                "CD",
+                "EP",
+                "AE"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "verdict": "STRUCTURAL_ANOMALY_CONFIRMED_NO_DECRYPT_HIT"
+  },
+  "elapsed_sec": 7.208002411061898
+}

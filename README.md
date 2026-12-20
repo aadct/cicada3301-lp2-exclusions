@@ -2,13 +2,28 @@
 
 An **AI-assisted, reproducible cryptanalysis exclusion pipeline** targeting the remaining **12,956 unsolved runes** of Cicada 3301's *Liber Primus* (LP2).
 
-> **Headline result:** **`EXCLUSIONS_ONLY`** — **0 verified decryptions, 0 unresolved anomalies** across **300,089,269 evaluated hypotheses** (`1,346,026` Round 1 + `298,743,243` Round 2) in **13 stages** (`1,735.69 s` cumulative CPU compute). All stages pass positive (planted-signal) and synthetic null controls.
+> **Headline result:** **`EXCLUSIONS_ONLY`** — **0 verified decryptions** across **10,876,399,300 evaluated hypotheses** (`1,346,026` Round 1 + `298,743,243` Round 2 + `10,576,310,031` Round 3) in **19 stages** (`5,753.75 s` cumulative CPU compute). All 19 stages pass positive (planted-signal) and synthetic null controls.
+>
+> **Confirmed structural anomaly (no decryption):** Stage `CA` (`stage_ca_word_parity`) independently confirms the `Hemiize/cicada3301` word-parity anomaly across `10,000`-permutation strict nulls (`lag=5` in-word echo: even `73/1054 = 6.93%` vs odd `31/1051 = 2.95%`, `p < 1e-4`; odd equal-length 1st-rune avoidance `rd <= 24`: `2/541` vs `18.66` exp, cliff at `rd = 25`, `p < 1e-4`).
 
 This repository **does not claim LP2 is "unsolvable"**. It publishes calibrated, reproducible negative results with explicit detection-power caveats so other researchers and agents can avoid duplicating these exact sweeps.
 
 ---
 
 ## Summary of Results
+
+### Round 3 — Word-Parity Anomaly, Upgraded C26, Multilingual C23, Community Targets & `560.13` (`results/round3_summary.json`)
+
+| Code | Stage | Scope | Trials | Best / Threshold | Hits | Elapsed (s) | Key Result |
+|---|---|---|---:|---:|---:|---:|---|
+| **CA** | `stage_ca_word_parity` | Independent replication & 10k-perm nulls of `Hemiize/cicada3301` word-parity `lag=5` echo & 1st-rune avoidance + 5-alphabet attacks | 420,092 | `-0.5839 / 0.25` | 0 | 7.21 | **`STRUCTURAL_ANOMALY_CONFIRMED_NO_DECRYPT_HIT`**: even `73/1054` vs odd `31/1051` ($z=4.21$), `rd<=24`: `2/541` (exp `18.66`), all 10k-perm nulls `0/10,000` ($p < 10^{-4}$); space shift `±1` destroys effect |
+| **CB** | `stage_cb_c26_upgraded` | 3-state banded Smith-Waterman / Pair-HMM + symmetric anti-doublet Joint Pair-LM5 forward beam (strictly OOS) | 703,500 | `5.672 / 6.9772` | 0 | 2,918.46 | **Recall tripled vs R2:** `keyskip 0.15 → 0.50 (10/20)`, `v_delete 0.20 → 0.60 (12/20)`, `none/rel1/rev = 1.0` at `FPR=0.05`. `target_080_met=false`; `claims=0` |
+| **CC** | `stage_cc_c23_multilang` | Blind C23 beam decoder across 6 disjoint corpora (`LATIN`, `OLD_ENGLISH`, `KJV`, `GERMAN`, `FRENCH`, `ABJAD`) × `{v_delete, v_silent}` | 708 | `2.7912 / 4.0` | 0 | 40.46 | All 6×2 controls passed (`min_lcs=0.3846`, `min_margin=6.1218`); best LP2 `LATIN/v_delete/add/seg7` |
+| **CD** | `stage_cd_comm_targets` | `S2-010` seed `1288211095` (full LP2, 8 registers, drift), 15 enlarged dropcap initials (`#64`), affine `lag-6` rule (`§92`) | 198,193 | `5.3583 / 5.5` | 0 | 55.54 | `1288211095` noise (`best_z=3.006`); 15 initials (`13/13` LP2 matched, `0` hits); `lag-6`: `482/12,950` ($z=1.71$, 10k-perm $p=0.0882$) |
+| **CE** | `stage_ce_t7_at` | T7 5-class generator MC (`50,000` runs) + drift-tolerant `Stage AT` (`ε=0.03`, `v_delete`, `v_silent`, all 8 LP2 sections) | 124,880 | `-80.3509 / 25.0` | 0 | 10.82 | T7: best AIC `M1_state_reset`, best joint tail `p` `M2_two_mode_slip`; `AT_drift` (`74,880` trials) `0` hits |
+| **CF** | `stage_cf_ext_pads` | `DATA/560.13` (`118,818,811 B`, SHA-256 verified): compositions (`Atbash`/`Beaufort`/`rev`/`NOT`), `F-interrupters`, `V-DELETE`, `C17` (`V-PRODUCT`/`PREFIX`/`INTERVAL`) | 10,574,862,658 | `3.7580 / 18.0` | 0 | 985.56 | All 6 modes passed planted/null controls; `0` hits |
+| **Round 3 Total** | | | **10,576,310,031** | | **0** | **4,018.06** | **`EXCLUSIONS_ONLY` (`all_controls_valid=true`)** |
+| **Combined Total** | **R1 + R2 + R3** | **19 stages** | **10,876,399,300** | | **0** | **5,753.75** | **`EXCLUSIONS_ONLY` (`0` decrypts, `1` confirmed structural anomaly: `CA`)** |
 
 ### Round 1 — Backlog Stages `AL–AT` & LP1 Hint Transforms (`results/final_summary.json`)
 
@@ -34,7 +49,7 @@ This repository **does not claim LP2 is "unsolvable"**. It publishes calibrated,
 | **D6** | `stage_bf_t7_sessions` | T7 doublet stats, C5b changepoint detector, C22 boundary alignment, per-session keys (`30,588`) | 34,238 | `-980.5185 / 30.0` | 0 | 6.73 | `86` doublets, gaps `[400, 712, 537]`, `r1 = 0.38`; C5b `log_bf = -0.3755` (`null_p = 0.1329`) |
 | **D7** | `stage_bg_classical_tails` | Stages `V` (`431` hex + `210,568` A–Z), `W`, `Z`, `AA`, `AK` (`1,203,400`) | 1,416,969 | `6.3966 / 10.0` | 0 | 59.17 | `W best = -14.288`; `Z best_z = 0.4066`; `AA max_z = 1.3067`; `AK fires = 0` |
 | **Round 2 Total** | | | **298,743,243** | | **0** | **1,165.75** | **`EXCLUSIONS_ONLY` (`all_controls_valid=true`)** |
-| **Grand Total** | **R1 + R2** | **13 stages** | **300,089,269** | | **0** | **1,735.69** | **`EXCLUSIONS_ONLY`** |
+| **R1+R2 Subtotal** | **R1 + R2** | **13 stages** | **300,089,269** | | **0** | **1,735.69** | **`EXCLUSIONS_ONLY`** |
 
 *\*Note: `stage_be_physical_stego_c4`'s `best_score = 0.774` is the held-out LP1 CV rune-recognition accuracy (`387/500`), not an LP2 decryption score.*
 
@@ -50,8 +65,9 @@ These negatives are **powered exclusions of the tested parameterizations only**,
 4. **OutGuess passworded sweep scope (`D5`):** Covered `210` passwords across `12` scans (`2,520` calls) plus `40` passwords on `scan_10` embedded JPEGs (`2,659` total calls incl. controls), not all `75` scans or large wordlists.
 5. **Stage AT drift-free boundary:** `seg7[:400]` and `seg15[:400]` were tested with `starts=(0,)` (in-step, no skip/drift tolerance).
 6. **C23 (`stage_bd`) language dependence:** The blind running-key beam decoder relies on English runeglish n-gram models trained on `self_reliance.txt` + `liber_al_vel_legis.txt` (plus `emerson_essays.txt` held out for disjoint control: `acc_keyskip = 0.6083`).
-7. **Compute vs. engineering scope:** Total CPU compute was `1,735.69 s` (~29 min) on 4 vCPU. The value of this repo lies in the calibrated, tested, reproducible codebase and negative-result ledger.
-8. **AI disclosure:** Pipeline design, implementation, C++ engines, contract tests, and judge verification were built using an **AI-assisted autonomous engineering workflow** (Gemini-family planner/worker/verifier agents directed by `@aadct`). All JSON results in `results/` are verbatim outputs from the verified run (only local absolute path prefixes were stripped to relative paths for publication).
+7. **Compute vs. engineering scope:** Total CPU compute across R1 + R2 + R3 was `5,753.75 s` (~96 min) on 4 vCPU. The value of this repo lies in the calibrated, tested, reproducible codebase and negative-result ledger.
+8. **Round 3 `CB` (`C26`) recall ceiling & `CA` (`Hemiize`) caveat:** The upgraded 3-state banded SW / Pair-HMM raised strictly OOS detection recall from `0.15 / 0.20` (Round 2) to **`0.50` (`keyskip`) / `0.60` (`v_delete`)** at `FPR = 0.05` (`target_080_met = false`, limited by Stage 1/2a 2-gram funnel filtering weak-bigram planted lags). A borderline `lag = 4130` candidate seen during Attempt 1 vanished under the stricter Attempt 2 engine (`best = 5.672 < 6.9772`, `claims = 0`). Stage `CA` confirms the `Hemiize` word-parity structure under `10,000`-permutation nulls (`p < 1e-4`), though project-wide multiple-testing / look-elsewhere context still applies and no plaintext key was recovered.
+9. **AI disclosure:** Pipeline design, implementation, C++ engines, contract tests, and judge verification were built using an **AI-assisted autonomous engineering workflow** (Gemini-family planner/worker/verifier agents directed by `@aadct`). All JSON results in `results/` are verbatim outputs from the verified runs (only local absolute path prefixes were stripped to relative paths for publication).
 
 ---
 
@@ -60,6 +76,7 @@ These negatives are **powered exclusions of the tested parameterizations only**,
 ### Requirements
 - Linux/macOS with `g++` (C++17 + OpenMP), `python3` (3.10+; tested on 3.14), `numpy` (no `pytest` or `scipy` required).
 - Optional: `outguess` binary at `tools_bin/outguess` (for `stage_ao_ap` and `stage_be` tests).
+- Optional (for Round 3 `stage_cf` and `stage_cc`): `DATA/560.13` (`118,818,811 B`, SHA-256 `db79072ce580efa54acf5f31f3ef0eb00aef867871a051d04e27ee5e7fbc112f`) placed at `data_round3/560.13`, and public-domain Gutenberg corpora in `data_round3/corpora/`.
 
 ### Setup & Verification
 
@@ -67,15 +84,17 @@ These negatives are **powered exclusions of the tested parameterizations only**,
 # 1. Fetch pinned upstream corpus (NOT redistributed here due to missing upstream LICENSE)
 ./scripts/fetch_upstream.sh
 
-# 2. Build all 6 C++/OpenMP shared libraries (-O3 -std=c++17 -Wall -Wextra -Werror -fopenmp)
+# 2. Build all 12 C++/OpenMP shared libraries (-O3 -std=c++17 -Wall -Wextra -Werror -fopenmp)
 make
 
-# 3. Run Round 2 (36/36) and Round 1 contract test suites
+# 3. Run Round 3, Round 2 (36/36), and Round 1 (25/25) contract test suites
+make test-r3
 make test-r2
 make test-r1
 
-# 4. Deterministically rebuild and verify Round 2 grand ledger JSON
+# 4. Deterministically rebuild and verify grand ledger JSONs
 python3 -m lp2_attack.run_round2 --report-only --output /tmp/round2_summary_check.json
+python3 -m lp2_attack.run_round3 --report-only --output /tmp/round3_summary_check.json
 ```
 
 ---
@@ -83,10 +102,11 @@ python3 -m lp2_attack.run_round2 --report-only --output /tmp/round2_summary_chec
 ## Repository Layout
 
 ```text
-lp2_attack/     Python modules and 6 C++/OpenMP engines (stage_al, ba, bb, bc, bd, bg)
-results/        Verbatim JSON reports for Round 1 (6 stages + summary) and Round 2 (7 stages + summary)
-tests/round1/   Contract test suite for Round 1 (AL–AT)
-tests/round2/   Contract test suite for Round 2 (36 tests across contract_t1..t9)
+lp2_attack/     Python modules and 12 C++/OpenMP engines (R1: al; R2: ba–bd, bg; R3: ca–cf)
+results/        Verbatim JSON reports for R1 (6+summary), R2 (7+summary), and R3 (6+summary)
+tests/round1/   Contract test suite for Round 1 (AL–AT, 25 tests)
+tests/round2/   Contract test suite for Round 2 (D1–D7, 36 tests)
+tests/round3/   Contract test suite for Round 3 (CA–CF, 30 tests)
 scripts/        fetch_upstream.sh (pins Wulfic/Cicada3301-Liber_Primus@521cb08a)
 Makefile        Build and test targets
 ```
@@ -96,5 +116,6 @@ Makefile        Build and test targets
 ## References & Attribution
 
 - Corpus reference: [Wulfic/Cicada3301-Liber_Primus](https://github.com/Wulfic/Cicada3301-Liber_Primus) @ `521cb08a689d2159cf54e3c569fd59588601f875` (no upstream license — fetched separately, not redistributed).
-- Community negative-result ledger: [Dukotah/cicada3301](https://github.com/Dukotah/cicada3301) (`docs/CROSS-LEDGER.md`, `liber-primus/LEDGER.json`).
+- Community negative-result ledger: [Dukotah/cicada3301](https://github.com/Dukotah/cicada3301) (`docs/CROSS-LEDGER.md`, `liber-primus/LEDGER.json`, submission [Issue #68](https://github.com/Dukotah/cicada3301/issues/68)).
+- Word-parity anomaly lead: [Hemiize/cicada3301](https://github.com/Hemiize/cicada3301).
 - License for code/tests/reports in this repository: **MIT** ([LICENSE](LICENSE)).

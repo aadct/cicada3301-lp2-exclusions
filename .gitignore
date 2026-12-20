@@ -6,6 +6,10 @@ upstream/
 tools_bin
 tools_bin/
 
+# External Round 3 data (560.13 118.8 MB pad, downloaded Gutenberg corpora)
+data_round3
+data_round3/
+
 # Compiled C++/OpenMP shared libraries (rebuild with `make`)
 lp2_attack/*.so
 

@@ -21,3 +21,7 @@ echo "Note: Wulfic/Cicada3301-Liber_Primus has no LICENSE, so it is NOT redistri
 echo
 echo "Optional (required for OutGuess tests in stage_ao_ap / stage_be):"
 echo "  Install 'outguess' and place or symlink it at: ${ROOT_DIR}/tools_bin/outguess"
+echo
+echo "Optional (required for Round 3 external pad tests in stage_cf):"
+echo "  Download DATA/560.13 (118,818,811 B, sha256 db79072ce580efa54acf5f31f3ef0eb00aef867871a051d04e27ee5e7fbc112f)"
+echo "  to: ${ROOT_DIR}/data_round3/560.13"

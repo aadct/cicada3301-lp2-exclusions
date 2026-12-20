@@ -1,0 +1,456 @@
+{
+  "generated_at_utc": "2026-12-20T17:02:34.734016+00:00",
+  "stage_order": [
+    "stage_ca_word_parity",
+    "stage_cb_c26_upgraded",
+    "stage_cc_c23_multilang",
+    "stage_cd_comm_targets",
+    "stage_ce_t7_at",
+    "stage_cf_ext_pads"
+  ],
+  "stages": {
+    "stage_ca_word_parity": {
+      "stage": "stage_ca_word_parity",
+      "code": "CA",
+      "name": "Word-Parity Lag-5 Echo, 1st-Rune Avoidance & Parity-Gated Attacks",
+      "status": "COMPLETED",
+      "controls_valid": true,
+      "positive_passed": true,
+      "negative_passed": true,
+      "trials": 420092,
+      "best_score": -0.5839171673701242,
+      "threshold": 0.25,
+      "hits_reported": 0,
+      "verified_hits_count": 0,
+      "elapsed_sec": 7.208,
+      "report_path": "results/stage_ca_word_parity.json",
+      "highlight": "lag5 even=73/1054 vs odd=31/1051 (z=4.21); 1st-rune rd<=24=2/541 (exp 18.66); n_perms=10000; verdict=STRUCTURAL_ANOMALY_CONFIRMED_NO_DECRYPT_HIT"
+    },
+    "stage_cb_c26_upgraded": {
+      "stage": "stage_cb_c26_upgraded",
+      "code": "CB",
+      "name": "Upgraded C26 3-State Banded SW / Pair-HMM Depth Scanner",
+      "status": "COMPLETED",
+      "controls_valid": true,
+      "positive_passed": true,
+      "negative_passed": true,
+      "trials": 703500,
+      "best_score": 5.672,
+      "threshold": 6.9772,
+      "hits_reported": 0,
+      "verified_hits_count": 0,
+      "elapsed_sec": 2918.464,
+      "report_path": "results/stage_cb_c26_upgraded.json",
+      "highlight": "keyskip_recall=0.5 (R2=0.15), v_delete_recall=0.6 (R2=0.2), none=1.0, rel1=1.0, rev=1.0, target_080_met=False, claims=0"
+    },
+    "stage_cc_c23_multilang": {
+      "stage": "stage_cc_c23_multilang",
+      "code": "CC",
+      "name": "Multilingual C23 Blind Running-Key Beam Decoder",
+      "status": "COMPLETED",
+      "controls_valid": true,
+      "positive_passed": true,
+      "negative_passed": true,
+      "trials": 708,
+      "best_score": 2.7912,
+      "threshold": 4.0,
+      "hits_reported": 0,
+      "verified_hits_count": 0,
+      "elapsed_sec": 40.4595,
+      "report_path": "results/stage_cc_c23_multilang.json",
+      "highlight": "languages=6 (LATIN,OLD_ENGLISH,KJV,GERMAN,FRENCH,ABJAD); best_z=2.7912 (LATIN/v_delete/add/seg7)"
+    },
+    "stage_cd_comm_targets": {
+      "stage": "stage_cd_comm_targets",
+      "code": "CD",
+      "name": "Community Targets (Seed 1288211095, Enlarged Initials, Affine Lag-6)",
+      "status": "COMPLETED",
+      "controls_valid": true,
+      "positive_passed": true,
+      "negative_passed": true,
+      "trials": 198193,
+      "best_score": 5.358322782122931,
+      "threshold": 5.5,
+      "hits_reported": 0,
+      "verified_hits_count": 0,
+      "elapsed_sec": 55.5443,
+      "report_path": "results/stage_cd_comm_targets.json",
+      "highlight": "seed_1288211095 best_z=3.006; enlarged_initials=15 (lp2_matched=13); lag6=482/12950 (z=1.71)"
+    },
+    "stage_ce_t7_at": {
+      "stage": "stage_ce_t7_at",
+      "code": "CE",
+      "name": "T7 Generator Models & Stage AT Drift-Tolerant Sweep",
+      "status": "COMPLETED",
+      "controls_valid": true,
+      "positive_passed": true,
+      "negative_passed": true,
+      "trials": 124880,
+      "best_score": -80.35089919643738,
+      "threshold": 25.0,
+      "hits_reported": 0,
+      "verified_hits_count": 0,
+      "elapsed_sec": 10.8248,
+      "report_path": "results/stage_ce_t7_at.json",
+      "highlight": "T7 obs=86 doublets, gaps=[400, 712, 537], r1=0.38; best_model=M0_flat_iid (aic=M1_state_reset, tail_p=M2_two_mode_slip); AT_drift eps=0.03 trials=74880"
+    },
+    "stage_cf_ext_pads": {
+      "stage": "stage_cf_ext_pads",
+      "code": "CF",
+      "name": "External Pad DATA/560.13 Uncovered Modes & C17 Families",
+      "status": "COMPLETED",
+      "controls_valid": true,
+      "positive_passed": true,
+      "negative_passed": true,
+      "trials": 10574862658,
+      "best_score": 3.7580379304361204,
+      "threshold": 18.0,
+      "hits_reported": 0,
+      "verified_hits_count": 0,
+      "elapsed_sec": 985.561,
+      "report_path": "results/stage_cf_ext_pads.json",
+      "highlight": "560.13 verified=True size=118818811; modes=6; trials=10574862658; best_score=3.758"
+    }
+  },
+  "all_controls_valid": true,
+  "round1_summary": {
+    "round": 1,
+    "available": true,
+    "source_path": "results/final_summary.json",
+    "generated_at_utc": "2026-12-20T09:23:32.265149+00:00",
+    "stage_order": [
+      "stage_al_lfsr",
+      "stage_am_an_stats",
+      "stage_ao_ap_artifacts",
+      "stage_as_grid_hash",
+      "stage_aq_ar_streams",
+      "stage_at_hints_prng"
+    ],
+    "stage_count": 6,
+    "all_controls_valid": true,
+    "total_trials": 1346026,
+    "total_elapsed_sec": 569.942,
+    "verified_hits_count": 0,
+    "anomalies_count": 0,
+    "overall_verdict": "EXCLUSIONS_ONLY"
+  },
+  "round2_summary": {
+    "round": 2,
+    "available": true,
+    "source_path": "results/round2_summary.json",
+    "generated_at_utc": "2026-12-20T09:03:27.971826+00:00",
+    "stage_order": [
+      "stage_ba_alt_filters",
+      "stage_bb_transposition_registers",
+      "stage_bc_nonlinear_prng",
+      "stage_bd_blind_rk_depth",
+      "stage_be_physical_stego_c4",
+      "stage_bf_t7_sessions",
+      "stage_bg_classical_tails"
+    ],
+    "stage_count": 7,
+    "all_controls_valid": true,
+    "total_trials": 298743243,
+    "total_elapsed_sec": 1165.7527,
+    "verified_hits_count": 0,
+    "anomalies_count": 0,
+    "overall_verdict": "EXCLUSIONS_ONLY",
+    "combined_round1_round2_trials": 300089269
+  },
+  "round3_total_trials": 10576310031,
+  "combined_round1_round2_round3_trials": 10876399300,
+  "total_elapsed_sec": 4018.0616,
+  "verified_hits": [],
+  "anomalies": [],
+  "notable_findings": {
+    "word_parity_ca": {
+      "verdict": "STRUCTURAL_ANOMALY_CONFIRMED_NO_DECRYPT_HIT",
+      "word_count": 2896,
+      "rune_count": 12956,
+      "n_perms": 10000,
+      "lag5_parity": {
+        "even_equal": 73,
+        "even_total": 1054,
+        "even_rate": 0.06925996204933586,
+        "odd_equal": 31,
+        "odd_total": 1051,
+        "odd_rate": 0.029495718363463368,
+        "z_stat": 4.209206439883455,
+        "p_value": 2.562691634903783e-05
+      },
+      "first_rune_rd_le_24": {
+        "matches": 2,
+        "total": 541,
+        "expected": 18.655172413793103,
+        "rate": 0.0036968576709796672,
+        "p_binom_le": 1.1759325348824788e-06
+      },
+      "first_rune_dw_le_5": {
+        "matches": 2,
+        "total": 522,
+        "expected": 18.0,
+        "rate": 0.0038314176245210726,
+        "p_binom_le": 2.1403892667974973e-06
+      }
+    },
+    "c26_upgraded_cb": {
+      "n_null_books": 20,
+      "n_pos_keyskip": 20,
+      "n_pos_v_delete": 20,
+      "keyskip_recall": 0.5,
+      "v_delete_recall": 0.6,
+      "rel1_recall": 1.0,
+      "rev_recall": 1.0,
+      "none_recall": 1.0,
+      "fpr_keyskip": 0.05,
+      "fpr_v_delete": 0.05,
+      "fpr_none": 0.05,
+      "round2_baseline_keyskip_recall": 0.15,
+      "round2_baseline_v_delete_recall": 0.2,
+      "target_recall_080_met": false,
+      "honest_max_recall_summary": "Target recall >= 0.80 NOT met at FPR <= 0.05 on 12,956-rune books (strictly OOS LM5: keyskip=0.500 [10/20, localized_top10=10/20], v_delete=0.600 [12/20, localized_top10=13/20], Round 2 baseline was 0.15 / 0.20; Attempt 1 was 0.15 / 0.10; none=1.000, rel1=1.000, rev=1.000). Using symmetric anti-doublet logsumexp Joint Pair-LM5 Forward Beam (bw=1024, half=9, alpha=2.0 hierarchical backoff strictly OOS on emerson_essays[100000:] + liber_al), oracle-lag recall at +4.5 sigma reaches 0.60 (6/10 KS) and 0.80 (8/10 VD, peak +20.5 sigma); end-to-end recall is limited primarily by the Stage 1/2a 2-gram funnel filtering weak-bigram planted lags before Stage 2b sees them.",
+      "total_claims": 0
+    },
+    "c23_multilang_cc": {
+      "languages": [
+        "LATIN",
+        "OLD_ENGLISH",
+        "KJV",
+        "GERMAN",
+        "FRENCH",
+        "ABJAD"
+      ],
+      "best_config": {
+        "z_score": 2.7912,
+        "language": "LATIN",
+        "mode": "v_delete",
+        "sign": "add",
+        "segment": 7
+      },
+      "corpora_runes": {
+        "LATIN": {
+          "train_runes": 383060,
+          "holdout_runes": 95531
+        },
+        "OLD_ENGLISH": {
+          "train_runes": 68364,
+          "holdout_runes": 17096
+        },
+        "KJV": {
+          "train_runes": 2393164,
+          "holdout_runes": 599683
+        },
+        "GERMAN": {
+          "train_runes": 118888,
+          "holdout_runes": 29701
+        },
+        "FRENCH": {
+          "train_runes": 532759,
+          "holdout_runes": 132654
+        },
+        "ABJAD": {
+          "train_runes": 189669,
+          "holdout_runes": 48744
+        }
+      }
+    },
+    "community_targets_cd": {
+      "seed_1288211095": {
+        "seed": 1288211095,
+        "best_z": 3.0060576651823596,
+        "n_null_seeds": 32,
+        "trials": 4986
+      },
+      "enlarged_initials": {
+        "scan_verified_pages": [
+          0,
+          3,
+          3,
+          6,
+          8,
+          15,
+          23,
+          27,
+          33,
+          33,
+          39,
+          40,
+          54,
+          56,
+          57
+        ],
+        "lp2_positions_matched": 13,
+        "runes": "ᛋᛚᛈᚪᛉᛚᚢᛗᛞᛝᛡᚠᚪᚫᛈ"
+      },
+      "rule_lag6_global": {
+        "matches": 482,
+        "total": 12950,
+        "expected": 446.55172413793105,
+        "rate": 0.03722007722007722,
+        "z": 1.7071796089806597,
+        "p_binom_upper": 0.04389433693061132,
+        "p_binom_two_sided": 0.08778867386122265,
+        "perm_mean": 446.4309,
+        "perm_std": 20.809327908483652,
+        "perm_z": 1.709286342952912,
+        "perm_p_upper": 0.04739526047395261,
+        "perm_p_two_sided": 0.08819118088191182,
+        "n_perms": 10000
+      }
+    },
+    "t7_and_at_drift_ce": {
+      "t7_observed": {
+        "stream_len": 12956,
+        "adjacent_pairs": 12955,
+        "doublets": 86,
+        "doublet_rate": 0.00663836356619066,
+        "implied_keep_prob": 0.19251254341952914,
+        "gaps": [
+          400,
+          712,
+          537
+        ],
+        "span": [
+          2739,
+          4388
+        ],
+        "top3_min": 400,
+        "top3_sum": 1649,
+        "max_gap": 712,
+        "mean_gap": 150.78823529411764,
+        "std_gap": 143.2919176697269,
+        "cv_gap": 0.9502857924574227,
+        "r1": 0.38001968924100954,
+        "r1_centered": 0.3795163066454937,
+        "n_gaps": 85,
+        "f_rune_freq": 0.03535041679530719
+      },
+      "best_t7_model": "M0_flat_iid",
+      "best_t7_model_by_aic": "M1_state_reset",
+      "best_t7_model_by_joint_tail_p": "M2_two_mode_slip",
+      "stage_at_drift": {
+        "epsilon": 0.03,
+        "sections_tested": [
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "modes_tested": [
+          "keyskip_eps003",
+          "v_delete",
+          "v_silent"
+        ],
+        "n_seeds": 26,
+        "total_trials": 74880,
+        "best_by_mode": {
+          "keyskip_eps003": {
+            "score": -85.60999045447721,
+            "threshold": 25.0,
+            "section": 13,
+            "cipher_mode": "sub",
+            "end_drift": 20,
+            "candidate": {
+              "family": "hash",
+              "seed": "str_WISDOM",
+              "algo": "sha256",
+              "hash_mode": "counter",
+              "mapping": "mod"
+            }
+          },
+          "v_delete": {
+            "score": -88.30303885474399,
+            "threshold": 25.0,
+            "section": 13,
+            "cipher_mode": "sub",
+            "end_drift": 20,
+            "candidate": {
+              "family": "hash",
+              "seed": "str_WISDOM",
+              "algo": "sha256",
+              "hash_mode": "counter",
+              "mapping": "mod"
+            }
+          },
+          "v_silent": {
+            "score": -80.35089919643738,
+            "threshold": 25.0,
+            "section": 12,
+            "cipher_mode": "sub",
+            "end_drift": 111,
+            "candidate": {
+              "family": "hash",
+              "seed": "folly_hint",
+              "algo": "sha256",
+              "hash_mode": "counter",
+              "mapping": "rejection"
+            }
+          }
+        }
+      }
+    },
+    "ext_pad_560_13_cf": {
+      "pad_info": {
+        "available": true,
+        "path": "data_round3/560.13",
+        "size": 118818811,
+        "sha256": "db79072ce580efa54acf5f31f3ef0eb00aef867871a051d04e27ee5e7fbc112f",
+        "sha256_verified": true,
+        "downloaded": false,
+        "source_url": "https://archive.org/download/https-www.dropbox.com-s-r7sgeb5dtmzj14s-3301/3301.iso"
+      },
+      "modes_covered": [
+        "compositions_atbash_beaufort_rev_not",
+        "f_interrupters",
+        "v_delete",
+        "c17_v_product",
+        "c17_v_prefix",
+        "c17_v_interval"
+      ],
+      "modes": {
+        "compositions_atbash_beaufort_rev_not": {
+          "trials": 7604396288,
+          "best_score": -43.01032294915011,
+          "threshold": 33.6,
+          "hits_count": 0
+        },
+        "f_interrupters": {
+          "trials": 1901099072,
+          "best_score": -33.97114927217468,
+          "threshold": 33.6,
+          "hits_count": 0
+        },
+        "v_delete": {
+          "trials": 712912056,
+          "best_score": -32.495738278274445,
+          "threshold": 33.6,
+          "hits_count": 0
+        },
+        "c17_v_product": {
+          "trials": 118818406,
+          "best_score": 3.7580379304361204,
+          "threshold": 18.0,
+          "hits_count": 0
+        },
+        "c17_v_prefix": {
+          "trials": 118818418,
+          "best_score": -3.753072570909171,
+          "threshold": 18.0,
+          "hits_count": 0
+        },
+        "c17_v_interval": {
+          "trials": 118818418,
+          "best_score": -1.8753437174545782,
+          "threshold": 18.0,
+          "hits_count": 0
+        }
+      }
+    }
+  },
+  "overall_verdict": "EXCLUSIONS_ONLY",
+  "executive_summary": "Liber Primus LP2 Round 3 pipeline completed across 6 stages (CA-CF) totaling 10,576,310,031 Round 3 trials (10,876,399,300 combined R1+R2+R3 trials: R1=1,346,026, R2=298,743,243, R3=10,576,310,031; 4018.06s cumulative Round 3 stage compute); all 6 Round 3 stages passed positive and synthetic null controls. Overall verdict: EXCLUSIONS_ONLY. All 6 Round 3 stages (CA-CF) completed with 0 verified decrypt hits and 0 unresolved anomalies."
+}
