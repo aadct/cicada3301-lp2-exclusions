@@ -25,6 +25,20 @@ This repository **does not claim LP2 is "unsolvable"**. It publishes calibrated,
 | **Round 3 Total** | | | **10,576,310,031** | | **0** | **4,018.06** | **`EXCLUSIONS_ONLY` (`all_controls_valid=true`)** |
 | **Combined Total** | **R1 + R2 + R3** | **19 stages** | **10,876,399,300** | | **0** | **5,753.75** | **`EXCLUSIONS_ONLY` (`0` decrypts, `1` confirmed structural anomaly: `CA`)** |
 
+### Stage CA Deep Audit — Red-Team Follow-Up (`results/stage_ca_deep_audit.json`)
+
+Standalone read-only audit (`python3 -m lp2_attack.stage_ca_deep_audit`, `15.75 s`, deterministic seed `20261220`, `5/5` tests in `tests/round3/test_ca_deep_audit.py`):
+
+| Finding | Exact Result | Significance / Control |
+|---|---|---|
+| **Exact `0..28` alphabet lock-in** | Identity `(1, 0)` (and parity-equivalent Atbash `(28, 28)`) ranks **`1/812`** affine maps `f(r)=(ar+b) mod 29` on `lag=5` (`z=+4.21`), `0→0 dw=2..5` (`+4.90`), `1→1 eq dw=1..5` (`−3.83`), and combined `S = 56.41` vs runner-up `(1, 2)` `S = 17.90` (**`3.15×` cliff**) | Flipping the parity of **any single rune (`29/29`)** decreases `S` (median drops `−46%` to `30.48`, min `20.13` at `r=27`, max `52.68` at `r=16`) |
+| **`0→0` `w1[0]==w2[0]` attraction (`dw_all=2..5`)** | `141/2,733 = 5.16%` (`z=+4.90`, `L≥2`, **`8/8` segments**); drops at `dw=1` (`2.63%`) and `dw≥6` (`3.50%–3.83%`), persists at `rd>24` (`5.14%`). Excl. `w[1940..1948]`: **`135/2,703 = 4.99%` (`z=+4.41`)** | `10,000`-perm look-elsewhere across `1,728` cells: **`p=0.0071`** (`0→0` 432 cells: `p=0.0003`); `1→1 eq_len dw=1..5` (`2/520 = 0.38%`): **`p=0.0024`** |
+| **Residual `cnt_odd(w) mod 4` sharing** | Cross-refs `Hemiize` `agm_sumclass_sharing.txt`. Controlling for binomial truncation (`a[q]%2 == b[q]%2`, excl. `pg 35`): `minL≥4` gives **`zd=+3.32`**; **even excl. `\|dcodd\|==0`**, `dw=1..6` gives **`9.12% vs 6.89%` (`zd=+2.21`)** | Zero-truncation `M0` null (`100` trials, `minL≥4`): `mean zd = +0.03 ± 0.92`; `dw=7..12` control excl. `\|dcodd\|==0`: **`zd=−0.96`** |
+| **`M4a` residual #1: `k=5, 0→0, d=+2`** | `(w[i][0]−w[i−5][0]) mod 29 == +2`: **`47/691 = 6.80%`** (`z=+4.83`, `7/8` segments, `#1` of `4,872` affine recurrences; `\|dcodd\|` `0: 9.06%`, `4: 9.18%` vs `2: 4.18%`) | `10,000`-perm across `1,160` cells: **`p=0.0096`**; `M4a` sim (`30` runs): **`z=+5.79`** |
+| **`M4a` residual #2: directional `w1[0]==w2[5]`** | `42/785 = 5.35%` (`z=+2.92`; `37/686 = 5.39%` when `w2[0]≠w2[5], w1[0]`; `5/39 = 12.82%` when `w2[0]==w1[0]`; reverse `w1[5]==w2[0]`: `24/779 = 3.08%`) | `M4a` sim (`30` runs): **`z=+2.59`** |
+| **Page 35 / scan 52 burst (`w[1940..1948]`)** | **Visually verified on `52.jpg`** (not OCR): even-sum prefix cluster `IAELSNGJJIA / IR / RTEA / IAELM / IRGTEA / IRG` (`1/1,000` MC in 10-word window) | Explains `0→0` bigram continuation (`16/279 → 11/267, z=+0.60` excl. burst); does **not** explain `0→0 dw=2..5` (`z=+4.41`) |
+| **Retracted / excluded leads** | `sum(r)%20==4` (`1,496/10,000` even-only perms, **`p=0.1497`**), `0→0` bigram continuation (`z=+0.60` excl. `pg 35`), `r=16` (`χ²=29.4, df=28`), flat/word running sums & off-diag bigram `χ²` (`IoC=0.0344–0.0346`), `L≥4` exact dup words (`0`), `Q1..Q4` non-stationarity (all 4 effects present in all 4 quarters) | **`STRUCTURAL_SYSTEM_REFINED_NO_DECRYPT_HIT`** — not a fixed cipher; no key recovered |
+
 ### Round 1 — Backlog Stages `AL–AT` & LP1 Hint Transforms (`results/final_summary.json`)
 
 | Stage | Scope | Trials | Best / Threshold | Hits | Elapsed (s) | Key Result |
@@ -95,6 +109,10 @@ make test-r1
 # 4. Deterministically rebuild and verify grand ledger JSONs
 python3 -m lp2_attack.run_round2 --report-only --output /tmp/round2_summary_check.json
 python3 -m lp2_attack.run_round3 --report-only --output /tmp/round3_summary_check.json
+
+# 5. Reproduce Stage CA Deep Audit (no C++ rebuild needed; ~16s)
+python3 -m lp2_attack.stage_ca_deep_audit
+python3 -m unittest tests/round3/test_ca_deep_audit.py -v
 ```
 
 ---
@@ -103,10 +121,10 @@ python3 -m lp2_attack.run_round3 --report-only --output /tmp/round3_summary_chec
 
 ```text
 lp2_attack/     Python modules and 12 C++/OpenMP engines (R1: al; R2: ba–bd, bg; R3: ca–cf)
-results/        Verbatim JSON reports for R1 (6+summary), R2 (7+summary), and R3 (6+summary)
+results/        Verbatim JSON reports for R1 (6+summary), R2 (7+summary), R3 (6+summary), and CA deep audit
 tests/round1/   Contract test suite for Round 1 (AL–AT, 25 tests)
 tests/round2/   Contract test suite for Round 2 (D1–D7, 36 tests)
-tests/round3/   Contract test suite for Round 3 (CA–CF, 30 tests)
+tests/round3/   Contract test suite for Round 3 (CA–CF + CA deep audit, 35 tests)
 scripts/        fetch_upstream.sh (pins Wulfic/Cicada3301-Liber_Primus@521cb08a)
 Makefile        Build and test targets
 ```
