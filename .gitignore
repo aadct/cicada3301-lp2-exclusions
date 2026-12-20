@@ -1,0 +1,20 @@
+# Upstream corpus (not redistributed — see scripts/fetch_upstream.sh)
+upstream
+upstream/
+
+# External binaries (e.g., outguess)
+tools_bin
+tools_bin/
+
+# Compiled C++/OpenMP shared libraries (rebuild with `make`)
+lp2_attack/*.so
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS / editor noise
+.DS_Store
+*.tmp
+*.swp

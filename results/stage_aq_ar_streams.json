@@ -1,0 +1,727 @@
+{
+  "stage": "stage_aq_ar_streams",
+  "status": "COMPLETED",
+  "controls": {
+    "valid": true,
+    "positive_passed": true,
+    "negative_passed": true,
+    "details": {
+      "lag1_vectors_ok": true,
+      "square_16_ok": true,
+      "vec_vs_fastdetect_max_diff": 0.0,
+      "aq_positive_scores": {
+        "diff_fwd_fastdetect": 289.731,
+        "diff_fwd_vec": 289.731,
+        "sum_fwd_fastdetect": 310.416,
+        "sum_fwd_vec": 310.416,
+        "diff_bwd_fastdetect": 277.1077
+      },
+      "ar_positive_raw_log_lr": 315.5364,
+      "ar_positive_diff_log_lr": 300.1903,
+      "null_aq_max_log_lr": -88.5702,
+      "null_ar_max_log_lr": -80.341,
+      "gibberish_rejected": true,
+      "true_unspaced_accepted": true
+    }
+  },
+  "trials": 344520,
+  "best_score": -40.0005,
+  "threshold": 30.0,
+  "hits": [],
+  "findings": {
+    "quick_mode": false,
+    "stage_aq": {
+      "stream_count": 62,
+      "stream_names": [
+        "I_primes",
+        "I_word_sums",
+        "I_plaintext_values",
+        "R_PS131 pairs@0",
+        "R_PS131 pairs@1",
+        "R_PS131 triples@0",
+        "R_PS131 triples@1",
+        "R_PS131 triples@2",
+        "R_PS132 pairs@0",
+        "R_PS132 pairs@1",
+        "R_PS132 triples@0",
+        "R_PS132 triples@1",
+        "R_PS132 triples@2",
+        "R_RSA-n-2014 pairs@0",
+        "R_RSA-n-2014 pairs@1",
+        "R_RSA-n-2014 triples@0",
+        "R_RSA-n-2014 triples@1",
+        "R_RSA-n-2014 triples@2",
+        "R_cookie-167",
+        "R_cookie-761",
+        "R_AN-END-hash",
+        "R_page_00-hex",
+        "R_onion-2-hex",
+        "R_hint",
+        "R_hint-reversed",
+        "R_page_17.bin",
+        "R_page_21.bin",
+        "R_page_43.bin",
+        "AG_pi",
+        "AG_e",
+        "AG_phi",
+        "AG_sqrt2",
+        "AG_sqrt3",
+        "AG_ln2",
+        "AG_sqrt3301",
+        "AG_copeland-erdos",
+        "AG_champernowne",
+        "AG_prime-totients",
+        "AH_totient raw",
+        "AH_totient chain",
+        "AH_sigma raw",
+        "AH_sigma chain",
+        "AH_totient-sum raw",
+        "AH_totient-sum chain",
+        "AH_prime-gaps raw",
+        "AH_prime-gaps chain",
+        "AH_totient-of-totient raw",
+        "AH_totient-of-totient chain",
+        "AH_n-times-totient raw",
+        "AH_n-times-totient chain",
+        "ext_mobius",
+        "ext_omega_distinct",
+        "ext_bigomega",
+        "ext_tau_divisors",
+        "ext_carmichael_lambda",
+        "ext_jordan_j2",
+        "ext_fibonacci",
+        "ext_lucas",
+        "ext_catalan",
+        "ext_prime_totient_chain",
+        "ext_p_plus_1",
+        "ext_prime_squared"
+      ],
+      "ops": [
+        "diff",
+        "sum"
+      ],
+      "directions": [
+        "forward",
+        "backward"
+      ],
+      "targets": [
+        "seg_7",
+        "seg_8",
+        "seg_9",
+        "seg_11",
+        "seg_12",
+        "seg_13",
+        "seg_14",
+        "seg_15",
+        "lp2_all"
+      ],
+      "trials": 194184,
+      "best_log_lr": -40.0005,
+      "best_candidate": {
+        "stream": "AH_totient-of-totient chain",
+        "target": "seg_14",
+        "op": "sum",
+        "direction": "backward",
+        "mode": "beaufort",
+        "shift": 20,
+        "best_score": -40.0005,
+        "runes_used": 512,
+        "early_stopped": true,
+        "starts_count": 256,
+        "trials": 87,
+        "fastdetect_log_lr": -175.225
+      },
+      "top_candidates": [
+        {
+          "stream": "AH_totient-of-totient chain",
+          "target": "seg_14",
+          "op": "sum",
+          "direction": "backward",
+          "mode": "beaufort",
+          "shift": 20,
+          "best_score": -40.0005,
+          "runes_used": 512,
+          "early_stopped": true,
+          "starts_count": 256,
+          "trials": 87,
+          "fastdetect_log_lr": -175.225
+        },
+        {
+          "stream": "AH_totient chain",
+          "target": "seg_8",
+          "op": "sum",
+          "direction": "backward",
+          "mode": "beaufort",
+          "shift": 28,
+          "best_score": -40.0016,
+          "runes_used": 448,
+          "early_stopped": true,
+          "starts_count": 256,
+          "trials": 87,
+          "fastdetect_log_lr": -125.9239
+        },
+        {
+          "stream": "AH_totient-sum raw",
+          "target": "seg_8",
+          "op": "sum",
+          "direction": "backward",
+          "mode": "beaufort",
+          "shift": 28,
+          "best_score": -40.0016,
+          "runes_used": 448,
+          "early_stopped": true,
+          "starts_count": 256,
+          "trials": 87,
+          "fastdetect_log_lr": -125.9239
+        },
+        {
+          "stream": "R_RSA-n-2014 triples@2",
+          "target": "seg_8",
+          "op": "diff",
+          "direction": "forward",
+          "mode": "sub",
+          "shift": 28,
+          "best_score": -40.0062,
+          "runes_used": 448,
+          "early_stopped": true,
+          "starts_count": 42,
+          "trials": 87
+        },
+        {
+          "stream": "R_cookie-167",
+          "target": "seg_13",
+          "op": "sum",
+          "direction": "forward",
+          "mode": "sub",
+          "shift": 7,
+          "best_score": -40.0121,
+          "runes_used": 416,
+          "early_stopped": true,
+          "starts_count": 32,
+          "trials": 87
+        },
+        {
+          "stream": "R_onion-2-hex",
+          "target": "seg_12",
+          "op": "diff",
+          "direction": "backward",
+          "mode": "sub",
+          "shift": 8,
+          "best_score": -40.0129,
+          "runes_used": 480,
+          "early_stopped": true,
+          "starts_count": 256,
+          "trials": 87
+        },
+        {
+          "stream": "ext_prime_totient_chain",
+          "target": "seg_13",
+          "op": "sum",
+          "direction": "forward",
+          "mode": "add",
+          "shift": 16,
+          "best_score": -40.0131,
+          "runes_used": 480,
+          "early_stopped": true,
+          "starts_count": 256,
+          "trials": 87
+        },
+        {
+          "stream": "R_RSA-n-2014 pairs@1",
+          "target": "seg_14",
+          "op": "diff",
+          "direction": "backward",
+          "mode": "add",
+          "shift": 9,
+          "best_score": -40.0201,
+          "runes_used": 512,
+          "early_stopped": true,
+          "starts_count": 64,
+          "trials": 87
+        },
+        {
+          "stream": "AG_ln2",
+          "target": "seg_8",
+          "op": "diff",
+          "direction": "forward",
+          "mode": "sub",
+          "shift": 23,
+          "best_score": -40.0231,
+          "runes_used": 512,
+          "early_stopped": true,
+          "starts_count": 256,
+          "trials": 87
+        },
+        {
+          "stream": "R_RSA-n-2014 triples@0",
+          "target": "seg_14",
+          "op": "diff",
+          "direction": "backward",
+          "mode": "beaufort",
+          "shift": 9,
+          "best_score": -40.0245,
+          "runes_used": 448,
+          "early_stopped": true,
+          "starts_count": 43,
+          "trials": 87
+        }
+      ],
+      "hits": []
+    },
+    "stage_ar": {
+      "square_16_expected": [
+        3299,
+        3298,
+        3296,
+        3294,
+        3288,
+        3278,
+        3258,
+        3222,
+        3152,
+        3038,
+        2838,
+        2472,
+        1820,
+        708,
+        1206,
+        4516
+      ],
+      "square_16_observed": [
+        3299,
+        3298,
+        3296,
+        3294,
+        3288,
+        3278,
+        3258,
+        3222,
+        3152,
+        3038,
+        2838,
+        2472,
+        1820,
+        708,
+        1206,
+        4516
+      ],
+      "square_16_verified": true,
+      "moduli_tested": 48,
+      "high_period_moduli_count": 30,
+      "moduli_details": [
+        {
+          "modulus": 16,
+          "pisano_period": 24,
+          "is_high_period": false
+        },
+        {
+          "modulus": 29,
+          "pisano_period": 14,
+          "is_high_period": false
+        },
+        {
+          "modulus": 32,
+          "pisano_period": 48,
+          "is_high_period": false
+        },
+        {
+          "modulus": 55,
+          "pisano_period": 20,
+          "is_high_period": false
+        },
+        {
+          "modulus": 89,
+          "pisano_period": 44,
+          "is_high_period": false
+        },
+        {
+          "modulus": 144,
+          "pisano_period": 24,
+          "is_high_period": false
+        },
+        {
+          "modulus": 233,
+          "pisano_period": 52,
+          "is_high_period": false
+        },
+        {
+          "modulus": 256,
+          "pisano_period": 384,
+          "is_high_period": false
+        },
+        {
+          "modulus": 377,
+          "pisano_period": 28,
+          "is_high_period": false
+        },
+        {
+          "modulus": 610,
+          "pisano_period": 60,
+          "is_high_period": false
+        },
+        {
+          "modulus": 761,
+          "pisano_period": 380,
+          "is_high_period": false
+        },
+        {
+          "modulus": 987,
+          "pisano_period": 32,
+          "is_high_period": false
+        },
+        {
+          "modulus": 1033,
+          "pisano_period": 2068,
+          "is_high_period": false
+        },
+        {
+          "modulus": 1729,
+          "pisano_period": 1008,
+          "is_high_period": false
+        },
+        {
+          "modulus": 3301,
+          "pisano_period": 1650,
+          "is_high_period": false
+        },
+        {
+          "modulus": 4516,
+          "pisano_period": 1128,
+          "is_high_period": false
+        },
+        {
+          "modulus": 7817,
+          "pisano_period": 5212,
+          "is_high_period": false
+        },
+        {
+          "modulus": 12956,
+          "pisano_period": 1560,
+          "is_high_period": false
+        },
+        {
+          "modulus": 5903,
+          "pisano_period": 11808,
+          "is_high_period": true
+        },
+        {
+          "modulus": 5923,
+          "pisano_period": 11848,
+          "is_high_period": true
+        },
+        {
+          "modulus": 5927,
+          "pisano_period": 11856,
+          "is_high_period": true
+        },
+        {
+          "modulus": 5953,
+          "pisano_period": 11908,
+          "is_high_period": true
+        },
+        {
+          "modulus": 5987,
+          "pisano_period": 11976,
+          "is_high_period": true
+        },
+        {
+          "modulus": 6007,
+          "pisano_period": 12016,
+          "is_high_period": true
+        },
+        {
+          "modulus": 6197,
+          "pisano_period": 12396,
+          "is_high_period": true
+        },
+        {
+          "modulus": 6250,
+          "pisano_period": 37500,
+          "is_high_period": true
+        },
+        {
+          "modulus": 6257,
+          "pisano_period": 12516,
+          "is_high_period": true
+        },
+        {
+          "modulus": 8192,
+          "pisano_period": 12288,
+          "is_high_period": true
+        },
+        {
+          "modulus": 9973,
+          "pisano_period": 19948,
+          "is_high_period": true
+        },
+        {
+          "modulus": 10000,
+          "pisano_period": 15000,
+          "is_high_period": true
+        },
+        {
+          "modulus": 10007,
+          "pisano_period": 20016,
+          "is_high_period": true
+        },
+        {
+          "modulus": 12007,
+          "pisano_period": 24016,
+          "is_high_period": true
+        },
+        {
+          "modulus": 12500,
+          "pisano_period": 37500,
+          "is_high_period": true
+        },
+        {
+          "modulus": 13001,
+          "pisano_period": 13000,
+          "is_high_period": true
+        },
+        {
+          "modulus": 15013,
+          "pisano_period": 30028,
+          "is_high_period": true
+        },
+        {
+          "modulus": 16384,
+          "pisano_period": 24576,
+          "is_high_period": true
+        },
+        {
+          "modulus": 19997,
+          "pisano_period": 39996,
+          "is_high_period": true
+        },
+        {
+          "modulus": 20000,
+          "pisano_period": 30000,
+          "is_high_period": true
+        },
+        {
+          "modulus": 20011,
+          "pisano_period": 20010,
+          "is_high_period": true
+        },
+        {
+          "modulus": 23107,
+          "pisano_period": 13200,
+          "is_high_period": true
+        },
+        {
+          "modulus": 25000,
+          "pisano_period": 37500,
+          "is_high_period": true
+        },
+        {
+          "modulus": 29989,
+          "pisano_period": 29988,
+          "is_high_period": true
+        },
+        {
+          "modulus": 30011,
+          "pisano_period": 30010,
+          "is_high_period": true
+        },
+        {
+          "modulus": 32768,
+          "pisano_period": 49152,
+          "is_high_period": true
+        },
+        {
+          "modulus": 42913,
+          "pisano_period": 23100,
+          "is_high_period": true
+        },
+        {
+          "modulus": 50021,
+          "pisano_period": 50020,
+          "is_high_period": true
+        },
+        {
+          "modulus": 50023,
+          "pisano_period": 100048,
+          "is_high_period": true
+        },
+        {
+          "modulus": 60013,
+          "pisano_period": 120028,
+          "is_high_period": true
+        }
+      ],
+      "variants": [
+        "signed",
+        "unsigned"
+      ],
+      "cipher_forms": [
+        "raw",
+        "lag1_diff"
+      ],
+      "targets": [
+        "seg_7",
+        "seg_8",
+        "seg_9",
+        "seg_11",
+        "seg_12",
+        "seg_13",
+        "seg_14",
+        "seg_15",
+        "lp2_all"
+      ],
+      "trials": 150336,
+      "best_log_lr": -40.0013,
+      "best_candidate": {
+        "modulus": 16,
+        "signed": true,
+        "variant": "lag1_diff",
+        "target": "seg_12",
+        "mode": "sub",
+        "shift": 26,
+        "best_score": -40.0013,
+        "runes_used": 416,
+        "early_stopped": true,
+        "starts_count": 256,
+        "trials": 87,
+        "fastdetect_log_lr": -144.9254
+      },
+      "top_candidates": [
+        {
+          "modulus": 16,
+          "signed": true,
+          "variant": "lag1_diff",
+          "target": "seg_12",
+          "mode": "sub",
+          "shift": 26,
+          "best_score": -40.0013,
+          "runes_used": 416,
+          "early_stopped": true,
+          "starts_count": 256,
+          "trials": 87,
+          "fastdetect_log_lr": -144.9254
+        },
+        {
+          "modulus": 16,
+          "signed": false,
+          "variant": "lag1_diff",
+          "target": "seg_12",
+          "mode": "sub",
+          "shift": 26,
+          "best_score": -40.0013,
+          "runes_used": 416,
+          "early_stopped": true,
+          "starts_count": 256,
+          "trials": 87,
+          "fastdetect_log_lr": -144.9254
+        },
+        {
+          "modulus": 12956,
+          "signed": false,
+          "variant": "raw",
+          "target": "seg_8",
+          "mode": "add",
+          "shift": 13,
+          "best_score": -40.0018,
+          "runes_used": 480,
+          "early_stopped": true,
+          "starts_count": 256,
+          "trials": 87,
+          "fastdetect_log_lr": -127.9534
+        },
+        {
+          "modulus": 5953,
+          "signed": true,
+          "variant": "lag1_diff",
+          "target": "seg_8",
+          "mode": "sub",
+          "shift": 21,
+          "best_score": -40.0042,
+          "runes_used": 512,
+          "early_stopped": true,
+          "starts_count": 256,
+          "trials": 87
+        },
+        {
+          "modulus": 29989,
+          "signed": false,
+          "variant": "raw",
+          "target": "seg_11",
+          "mode": "beaufort",
+          "shift": 20,
+          "best_score": -40.0095,
+          "runes_used": 544,
+          "early_stopped": true,
+          "starts_count": 256,
+          "trials": 87
+        },
+        {
+          "modulus": 10000,
+          "signed": false,
+          "variant": "lag1_diff",
+          "target": "seg_11",
+          "mode": "add",
+          "shift": 8,
+          "best_score": -40.0099,
+          "runes_used": 512,
+          "early_stopped": true,
+          "starts_count": 256,
+          "trials": 87
+        },
+        {
+          "modulus": 9973,
+          "signed": false,
+          "variant": "lag1_diff",
+          "target": "seg_13",
+          "mode": "add",
+          "shift": 2,
+          "best_score": -40.0104,
+          "runes_used": 512,
+          "early_stopped": true,
+          "starts_count": 256,
+          "trials": 87
+        },
+        {
+          "modulus": 1729,
+          "signed": false,
+          "variant": "raw",
+          "target": "seg_15",
+          "mode": "sub",
+          "shift": 25,
+          "best_score": -40.0132,
+          "runes_used": 480,
+          "early_stopped": true,
+          "starts_count": 256,
+          "trials": 87
+        },
+        {
+          "modulus": 42913,
+          "signed": true,
+          "variant": "raw",
+          "target": "seg_7",
+          "mode": "beaufort",
+          "shift": 13,
+          "best_score": -40.0145,
+          "runes_used": 512,
+          "early_stopped": true,
+          "starts_count": 256,
+          "trials": 87
+        },
+        {
+          "modulus": 42913,
+          "signed": true,
+          "variant": "raw",
+          "target": "lp2_all",
+          "mode": "beaufort",
+          "shift": 13,
+          "best_score": -40.0145,
+          "runes_used": 512,
+          "early_stopped": true,
+          "starts_count": 256,
+          "trials": 87
+        }
+      ],
+      "hits": []
+    }
+  },
+  "elapsed_sec": 136.263
+}

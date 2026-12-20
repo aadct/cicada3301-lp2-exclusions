@@ -1,0 +1,688 @@
+{
+  "stage": "stage_ao_ap_artifacts",
+  "status": "COMPLETED",
+  "controls": {
+    "valid": true,
+    "positive_passed": true,
+    "negative_passed": true,
+    "details": {
+      "overlay_controls": {
+        "positive_passed": true,
+        "negative_passed": true,
+        "planted_red_fraction": 0.09377,
+        "planted_dots": 1,
+        "blank_red_fraction": 0.0,
+        "blank_dots": 0
+      },
+      "live_scan_32_40_50_ok": true,
+      "m5_controls": {
+        "positive_z": 13.617,
+        "positive_passed": true,
+        "negative_z": -0.471,
+        "negative_passed": true
+      },
+      "subsection_ak_controls": {
+        "positive_passed": true,
+        "positive_l7_z": 175.773,
+        "negative_passed": true,
+        "negative_max_z": 1.855
+      },
+      "outguess_roundtrip_control": true,
+      "outguess_negative_control": true
+    }
+  },
+  "trials": 193,
+  "best_score": 2.914,
+  "threshold": 5.0,
+  "hits": [],
+  "findings": {
+    "overlay_scan_count": 75,
+    "scan_overlay_path": "results/scan_overlay.json",
+    "red_scans": [
+      "01",
+      "03",
+      "04",
+      "05",
+      "06",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "16",
+      "17",
+      "20",
+      "23",
+      "24",
+      "25",
+      "32",
+      "40",
+      "44",
+      "50",
+      "56",
+      "57",
+      "70",
+      "71",
+      "73",
+      "74"
+    ],
+    "dot_scans": {
+      "01": 2,
+      "06": 1,
+      "07": 1,
+      "08": 1,
+      "09": 1,
+      "24": 5,
+      "40": 5,
+      "50": 3,
+      "56": 3,
+      "73": 5
+    },
+    "trailing_byte_scans": {
+      "05": 72700
+    },
+    "alternate_scan_diffs": {
+      "diff_count": 48,
+      "enhanced_count": 6,
+      "enhanced_files": [
+        "enhanced_1_3nCTfwU.jpg",
+        "enhanced_2_Pbmgq1g.jpg",
+        "enhanced_3_G31FqR4.jpg",
+        "enhanced_4_xWvsRIb.jpg",
+        "enhanced_5_qiTiN21.jpg",
+        "enhanced_6_TgIsAOv.jpg"
+      ]
+    },
+    "m5_alignment": {
+      "total_adjacent_pairs": 12947,
+      "total_doublet_survivors": 86,
+      "red_marked_scans": {
+        "scans": [
+          17,
+          20,
+          23,
+          24,
+          25,
+          32,
+          40,
+          44,
+          50,
+          56,
+          57,
+          70,
+          71
+        ],
+        "observed_survivors": 20,
+        "expected_survivors": 18.8,
+        "enrichment_ratio": 1.064,
+        "z_score": 0.312
+      },
+      "subsection_only_red_scans": {
+        "scans": [
+          17,
+          20,
+          23,
+          25,
+          40,
+          44,
+          57,
+          70,
+          71
+        ],
+        "observed_survivors": 17,
+        "expected_survivors": 13.37,
+        "enrichment_ratio": 1.271,
+        "z_score": 1.08
+      },
+      "dot_scans": {
+        "scans": [
+          24,
+          40,
+          50,
+          56
+        ],
+        "observed_survivors": 4,
+        "expected_survivors": 5.8,
+        "enrichment_ratio": 0.69,
+        "z_score": -0.774
+      },
+      "m5_fires": false,
+      "controls": {
+        "positive_z": 13.617,
+        "positive_passed": true,
+        "negative_z": -0.471,
+        "negative_passed": true
+      }
+    },
+    "subsection_ak_test": {
+      "subsection_count": 14,
+      "periods_tested": 40,
+      "null_draws": 200,
+      "red_scans_used": [
+        17,
+        20,
+        23,
+        24,
+        25,
+        32,
+        40,
+        44,
+        50,
+        56,
+        57,
+        70,
+        71
+      ],
+      "best_period": 30,
+      "best_z": 2.914,
+      "max_k": 12086,
+      "firing_periods": [],
+      "controls": {
+        "positive_passed": true,
+        "positive_l7_z": 175.773,
+        "negative_passed": true,
+        "negative_max_z": 1.855
+      }
+    },
+    "outguess_reproduction": {
+      "binary_path": "tools_bin/outguess",
+      "control_match": true,
+      "negative_control_passed": true,
+      "all_scans_checked": 75,
+      "nonempty_extractions": 29,
+      "reference_page_count": 5,
+      "matched_page_references": {
+        "page_00.txt": {
+          "scan": "00",
+          "bytes": 2899,
+          "sha256": "2efba5e2283fa16592bedb7c339223bf2db94f07cf2d42188684aa393c12d180"
+        },
+        "page_08.txt": {
+          "scan": "08",
+          "bytes": 140,
+          "sha256": "4767d811f22abdb15bfee53c29bbd2488b123a9c290f63712f4ed12fdbc5963d"
+        },
+        "page_17.bin": {
+          "scan": "17",
+          "bytes": 58152,
+          "sha256": "cbf1ccddc6c4bb2fd96d449e0667eb5be6c2a542de4e0f43e7ca188df7f289b1"
+        },
+        "page_21.bin": {
+          "scan": "21",
+          "bytes": 58152,
+          "sha256": "21e26fbcfd0f8cc5706ca4228245854703efa143173b793066ab3a2577f40db3"
+        },
+        "page_43.bin": {
+          "scan": "43",
+          "bytes": 58152,
+          "sha256": "0a318b3e9e195fdea9e941b7b458ae9cddef5147eec646b6da231b7d6615fe43"
+        }
+      },
+      "h_raw_verdict": "CONFIRMED_H_RAW",
+      "per_scan_summary": {
+        "00": {
+          "returncode": 0,
+          "extracted_bytes": 2899,
+          "sha256": "2efba5e2283fa16592bedb7c339223bf2db94f07cf2d42188684aa393c12d180",
+          "matched_refs": [
+            "page_00.txt"
+          ]
+        },
+        "01": {
+          "returncode": 0,
+          "extracted_bytes": 2899,
+          "sha256": "da4ad19d7e46a9df54fe800bb2477914fbb7b83d34e4ea748760ce2e0902e656",
+          "matched_refs": []
+        },
+        "02": {
+          "returncode": 0,
+          "extracted_bytes": 2899,
+          "sha256": "b1d1d69e32e6c5725dffbcd871c2acb482371889d48ce6734c17741816ad23a3",
+          "matched_refs": []
+        },
+        "03": {
+          "returncode": 0,
+          "extracted_bytes": 31809,
+          "sha256": "a14c1e144760c361a39da41e4784a9a22a3ce490baf42d9eb99b37feab8a47c1",
+          "matched_refs": []
+        },
+        "04": {
+          "returncode": 0,
+          "extracted_bytes": 7524,
+          "sha256": "35d31e61275c6b0420e7729161d5f6272122ea7edb87076fe84f3fe3c70af6db",
+          "matched_refs": []
+        },
+        "05": {
+          "returncode": 1,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "06": {
+          "returncode": 0,
+          "extracted_bytes": 58152,
+          "sha256": "7551f316388ef7f413b72d6ea30c422ee174406d226c24375a72377adbe42064",
+          "matched_refs": []
+        },
+        "07": {
+          "returncode": 0,
+          "extracted_bytes": 58152,
+          "sha256": "c1af55ba9d982c7c8a463ac81c68bf9b8a7b814b54e395d9b6920a340fdfcfd5",
+          "matched_refs": []
+        },
+        "08": {
+          "returncode": 0,
+          "extracted_bytes": 140,
+          "sha256": "4767d811f22abdb15bfee53c29bbd2488b123a9c290f63712f4ed12fdbc5963d",
+          "matched_refs": [
+            "page_08.txt"
+          ]
+        },
+        "09": {
+          "returncode": 0,
+          "extracted_bytes": 58152,
+          "sha256": "a35f439175a16486e6b5699cc45a265fa9d82eea15b92a52a124d549d97ff4f1",
+          "matched_refs": []
+        },
+        "10": {
+          "returncode": 0,
+          "extracted_bytes": 1234,
+          "sha256": "56467e78411358a236479a867a073de1a6fe9be2572e19759be1128968b3feeb",
+          "matched_refs": []
+        },
+        "11": {
+          "returncode": 0,
+          "extracted_bytes": 1234,
+          "sha256": "6f2db751c9d6acd7f17c59679e4313632402a66e7295447781d0de5701894027",
+          "matched_refs": []
+        },
+        "12": {
+          "returncode": 0,
+          "extracted_bytes": 1234,
+          "sha256": "78581663e7a5ba77494d1840820098b122217edd13009661f1be2e497db88179",
+          "matched_refs": []
+        },
+        "13": {
+          "returncode": 0,
+          "extracted_bytes": 1234,
+          "sha256": "83835b0e148c1061d42693ea14a5035f54ad41fa45496b00b37311b8e96a2095",
+          "matched_refs": []
+        },
+        "14": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "15": {
+          "returncode": 1,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "16": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "17": {
+          "returncode": 0,
+          "extracted_bytes": 58152,
+          "sha256": "cbf1ccddc6c4bb2fd96d449e0667eb5be6c2a542de4e0f43e7ca188df7f289b1",
+          "matched_refs": [
+            "page_17.bin"
+          ]
+        },
+        "18": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "19": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "20": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "21": {
+          "returncode": 0,
+          "extracted_bytes": 58152,
+          "sha256": "21e26fbcfd0f8cc5706ca4228245854703efa143173b793066ab3a2577f40db3",
+          "matched_refs": [
+            "page_21.bin"
+          ]
+        },
+        "22": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "23": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "24": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "25": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "26": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "27": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "28": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "29": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "30": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "31": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "32": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "33": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "34": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "35": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "36": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "37": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "38": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "39": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "40": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "41": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "42": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "43": {
+          "returncode": 0,
+          "extracted_bytes": 58152,
+          "sha256": "0a318b3e9e195fdea9e941b7b458ae9cddef5147eec646b6da231b7d6615fe43",
+          "matched_refs": [
+            "page_43.bin"
+          ]
+        },
+        "44": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "45": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "46": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "47": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "48": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "49": {
+          "returncode": 1,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "50": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "51": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "52": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "53": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "54": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "55": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "56": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "57": {
+          "returncode": 0,
+          "extracted_bytes": 58152,
+          "sha256": "a32dcbfdaddb4a9c643ef156df4c1715037f397b179417cb42149ee13729ec64",
+          "matched_refs": []
+        },
+        "58": {
+          "returncode": 0,
+          "extracted_bytes": 58152,
+          "sha256": "73473a38427a1c84756f6eeb386dc63b7be836931a72b7e7072634111ea2c9fe",
+          "matched_refs": []
+        },
+        "59": {
+          "returncode": 0,
+          "extracted_bytes": 58152,
+          "sha256": "d1e64149aa1960fcb3aaafd3cca4ae5363d95b30940a8ce505bcb88d6db75e31",
+          "matched_refs": []
+        },
+        "60": {
+          "returncode": 0,
+          "extracted_bytes": 58152,
+          "sha256": "6d44b371d2de5b14b6af616f7239fd277e663530a099516ac3cea33701d2f309",
+          "matched_refs": []
+        },
+        "61": {
+          "returncode": 0,
+          "extracted_bytes": 58152,
+          "sha256": "e717deb033fe4f353e2a59feb9b816c7f9aa9a04a0d9983ab0139324f169296d",
+          "matched_refs": []
+        },
+        "62": {
+          "returncode": 0,
+          "extracted_bytes": 58152,
+          "sha256": "7d1ee104834b7eda89258c6297e0124ab4b192d617edcc7e08dbc63faf6e73ea",
+          "matched_refs": []
+        },
+        "63": {
+          "returncode": 0,
+          "extracted_bytes": 58152,
+          "sha256": "fe59f9a78ad6780e09f97dea7b6ddc688637cae2503244895429d3c1ff03d7ca",
+          "matched_refs": []
+        },
+        "64": {
+          "returncode": 0,
+          "extracted_bytes": 58152,
+          "sha256": "de73b9c1f40ae8a4f7ed0186353636cb2e0e3250eeca1690952f120c9b7341cf",
+          "matched_refs": []
+        },
+        "65": {
+          "returncode": 0,
+          "extracted_bytes": 58152,
+          "sha256": "247a30f12be3e15c490ea15c8870e7485aea2fd8596783a7f1db76c3ed338ca4",
+          "matched_refs": []
+        },
+        "66": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "67": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "68": {
+          "returncode": 0,
+          "extracted_bytes": 58152,
+          "sha256": "e7dc3ac0c6314431b09b5724db0b8f17872c8aa5a65f7ce265bc891f99456250",
+          "matched_refs": []
+        },
+        "69": {
+          "returncode": 0,
+          "extracted_bytes": 58152,
+          "sha256": "03969e45a7f5af124f0319def0766af9e4714b9b5a9067841eb567382a352fb7",
+          "matched_refs": []
+        },
+        "70": {
+          "returncode": 0,
+          "extracted_bytes": 58152,
+          "sha256": "f37e28eab1b3c970de899bb7f20345151a873ed8cb5b1fea26662de9e58777f2",
+          "matched_refs": []
+        },
+        "71": {
+          "returncode": 0,
+          "extracted_bytes": 58152,
+          "sha256": "1b1f6a83fb6134f3e8389094e6a7b5af7902edec5f240e3e8acbc8b3c6c7f76e",
+          "matched_refs": []
+        },
+        "72": {
+          "returncode": -8,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "73": {
+          "returncode": 1,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        },
+        "74": {
+          "returncode": 1,
+          "extracted_bytes": 0,
+          "sha256": null,
+          "matched_refs": []
+        }
+      }
+    }
+  },
+  "elapsed_sec": 23.452
+}

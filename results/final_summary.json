@@ -1,0 +1,144 @@
+{
+  "generated_at_utc": "2026-12-20T09:23:32.265149+00:00",
+  "stage_order": [
+    "stage_al_lfsr",
+    "stage_am_an_stats",
+    "stage_ao_ap_artifacts",
+    "stage_as_grid_hash",
+    "stage_aq_ar_streams",
+    "stage_at_hints_prng"
+  ],
+  "stages": {
+    "stage_al_lfsr": {
+      "stage": "stage_al_lfsr",
+      "status": "COMPLETED",
+      "controls_valid": true,
+      "positive_passed": true,
+      "negative_passed": true,
+      "trials": 390208,
+      "best_score": 12.557177,
+      "threshold": 30.0,
+      "hits_reported": 0,
+      "verified_hits_count": 0,
+      "elapsed_sec": 227.106,
+      "report_path": "results/stage_al_lfsr.json",
+      "highlight": "orders 1-3 (24388 taps x 8 sections), fire=0, exclude=390207, inconclusive=1, best_max_log_lr=12.557177"
+    },
+    "stage_am_an_stats": {
+      "stage": "stage_am_an_stats",
+      "status": "COMPLETED",
+      "controls_valid": true,
+      "positive_passed": true,
+      "negative_passed": true,
+      "trials": 8853,
+      "best_score": 3.0037,
+      "threshold": 5.0,
+      "hits_reported": 0,
+      "verified_hits_count": 0,
+      "elapsed_sec": 5.0636,
+      "report_path": "results/stage_am_an_stats.json",
+      "highlight": "AM max_z=3.0037 (min_p=0.1716), AN LP2 mean_word_len=4.4738 vs LP1 3.9959, M4 lag1_z=0.324, refrains=0 (koan=7)"
+    },
+    "stage_ao_ap_artifacts": {
+      "stage": "stage_ao_ap_artifacts",
+      "status": "COMPLETED",
+      "controls_valid": true,
+      "positive_passed": true,
+      "negative_passed": true,
+      "trials": 193,
+      "best_score": 2.914,
+      "threshold": 5.0,
+      "hits_reported": 0,
+      "verified_hits_count": 0,
+      "elapsed_sec": 23.452,
+      "report_path": "results/stage_ao_ap_artifacts.json",
+      "highlight": "overlay=75 scans, red=27, M5 z=0.312, AK best_z=2.914, OutGuess=CONFIRMED_H_RAW (29/75 non-empty, 5/5 refs)"
+    },
+    "stage_as_grid_hash": {
+      "stage": "stage_as_grid_hash",
+      "status": "COMPLETED",
+      "controls_valid": true,
+      "positive_passed": true,
+      "negative_passed": true,
+      "trials": 596232,
+      "best_score": -363.5426,
+      "threshold": 30.0,
+      "hits_reported": 0,
+      "verified_hits_count": 0,
+      "elapsed_sec": 114.794,
+      "report_path": "results/stage_as_grid_hash.json",
+      "highlight": "digests=1830 (512-bit) + 593226 windows, grid_readings=46 (42 distinct), best_lp2_log_lr=-363.5426"
+    },
+    "stage_aq_ar_streams": {
+      "stage": "stage_aq_ar_streams",
+      "status": "COMPLETED",
+      "controls_valid": true,
+      "positive_passed": true,
+      "negative_passed": true,
+      "trials": 344520,
+      "best_score": -40.0005,
+      "threshold": 30.0,
+      "hits_reported": 0,
+      "verified_hits_count": 0,
+      "elapsed_sec": 136.263,
+      "report_path": "results/stage_aq_ar_streams.json",
+      "highlight": "AQ 62 streams (best=-40.0005), AR 48 moduli (30 high-period, best=-40.0013)"
+    },
+    "stage_at_hints_prng": {
+      "stage": "stage_at_hints_prng",
+      "status": "COMPLETED",
+      "controls_valid": true,
+      "positive_passed": true,
+      "negative_passed": true,
+      "trials": 6020,
+      "best_score": -23.6604,
+      "threshold": 30.0,
+      "hits_reported": 0,
+      "verified_hits_count": 0,
+      "elapsed_sec": 63.2634,
+      "report_path": "results/stage_at_hints_prng.json",
+      "highlight": "LP1 hints=260 trials (best=-26.947), AT 24 seeds x 6 hash/8 PRNG (5760 trials, best=-23.6604)"
+    }
+  },
+  "all_controls_valid": true,
+  "total_trials": 1346026,
+  "total_elapsed_sec": 569.942,
+  "verified_hits": [],
+  "anomalies": [],
+  "notable_findings": {
+    "stage_al_exact_check_max_err": 1.3655743202889425e-14,
+    "stage_al_inconclusive_count": 1,
+    "lp2_m4_null_insertion_fit": {
+      "rho": 0.096,
+      "lp2_mean_word_len": 4.4738,
+      "lp1_stretched_mean_word_len": 4.3857,
+      "observed_lag1_rate": 0.006642,
+      "observed_lag1_z_vs_m4": 0.324
+    },
+    "outguess_h_raw_verdict": "CONFIRMED_H_RAW",
+    "outguess_nonempty_extractions": 29,
+    "trailing_byte_scans": {
+      "05": 72700
+    },
+    "red_scans_count": 27,
+    "dot_scans": {
+      "01": 2,
+      "06": 1,
+      "07": 1,
+      "08": 1,
+      "09": 1,
+      "24": 5,
+      "40": 5,
+      "50": 3,
+      "56": 3,
+      "73": 5
+    },
+    "grid_distinct_permutations": 42,
+    "outguess_shared_structure": {
+      "shared_head_len": 1417,
+      "shared_tail_len": 1953
+    }
+  },
+  "overall_verdict": "EXCLUSIONS_ONLY",
+  "executive_summary": "Liber Primus LP2 cryptanalytic pipeline completed across 6 stages totaling 1,346,026 evaluated trials (569.94s cumulative stage compute); all 6 stages passed positive and synthetic null controls. OutGuess reproduction verdict is CONFIRMED_H_RAW (matching all 5 upstream references). Overall verdict: EXCLUSIONS_ONLY. All tested deterministic key generators, LFSRs (orders 1-3), affine/positional tables, 2D grid permutations, hash/PRNG chains, arithmetic streams, and LP1 hint transforms are excluded under calibrated sequential and Bonferroni bounds (0 verified hits, 0 unresolved anomalies)."
+}

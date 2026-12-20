@@ -1,0 +1,477 @@
+{
+  "stage": "stage_ba_alt_filters",
+  "status": "COMPLETED",
+  "controls": {
+    "valid": true,
+    "positive_passed": true,
+    "negative_passed": true,
+    "details": {
+      "v_delete_mean_lcs": 0.9961,
+      "v_silent_mean_lcs": 0.9664,
+      "v_twolayer_mean_lcs": 1.0,
+      "c17_all_passed": true
+    }
+  },
+  "trials": 21240,
+  "best_score": -0.47672,
+  "threshold": 0.25,
+  "hits": [],
+  "findings": {
+    "v_delete_controls": {
+      "n_controls": 12,
+      "mean_lcs": 0.9961,
+      "min_lcs": 0.9766,
+      "min_pos_score": 0.9199,
+      "max_neg_score": -0.5787,
+      "threshold": 0.25,
+      "pos_above_threshold": 12,
+      "separation_rate": 1.0,
+      "wrong_key_fp": 0,
+      "passed": true,
+      "cases": [
+        {
+          "idx": 0,
+          "source": "lp1",
+          "mode": "sub",
+          "lcs": 1.0,
+          "pos_score": 1.2104,
+          "neg_score": -0.654,
+          "deleted_true": 5,
+          "deleted_pred": 5
+        },
+        {
+          "idx": 1,
+          "source": "emerson",
+          "mode": "beaufort",
+          "lcs": 0.9766,
+          "pos_score": 0.9997,
+          "neg_score": -0.624,
+          "deleted_true": 9,
+          "deleted_pred": 9
+        },
+        {
+          "idx": 2,
+          "source": "lp1",
+          "mode": "add",
+          "lcs": 0.9942,
+          "pos_score": 1.2146,
+          "neg_score": -0.7455,
+          "deleted_true": 7,
+          "deleted_pred": 7
+        },
+        {
+          "idx": 3,
+          "source": "emerson",
+          "mode": "sub",
+          "lcs": 1.0,
+          "pos_score": 0.9199,
+          "neg_score": -0.7406,
+          "deleted_true": 4,
+          "deleted_pred": 4
+        }
+      ]
+    },
+    "v_silent_controls": {
+      "n_controls": 12,
+      "mean_lcs": 0.9664,
+      "min_lcs": 0.9415,
+      "min_pos_score": 0.7267,
+      "max_neg_score": -0.6562,
+      "threshold": 0.25,
+      "pos_above_threshold": 12,
+      "separation_rate": 1.0,
+      "wrong_key_fp": 0,
+      "passed": true,
+      "cases": [
+        {
+          "idx": 0,
+          "source": "lp1",
+          "mode": "sub",
+          "mod": 36,
+          "lcs": 1.0,
+          "pos_score": 1.1675,
+          "neg_score": -0.7476,
+          "silent_true": 37,
+          "silent_pred": 41
+        },
+        {
+          "idx": 1,
+          "source": "emerson",
+          "mode": "beaufort",
+          "mod": 36,
+          "lcs": 0.9647,
+          "pos_score": 0.9632,
+          "neg_score": -0.7046,
+          "silent_true": 40,
+          "silent_pred": 39
+        },
+        {
+          "idx": 2,
+          "source": "lp1",
+          "mode": "add",
+          "mod": 35,
+          "lcs": 0.9721,
+          "pos_score": 1.2746,
+          "neg_score": -0.6803,
+          "silent_true": 31,
+          "silent_pred": 31
+        },
+        {
+          "idx": 3,
+          "source": "emerson",
+          "mode": "sub",
+          "mod": 37,
+          "lcs": 0.9467,
+          "pos_score": 0.7267,
+          "neg_score": -0.6979,
+          "silent_true": 41,
+          "silent_pred": 41
+        }
+      ]
+    },
+    "v_twolayer_c13_audit": {
+      "window_len": 240,
+      "c13_alphabet_llr_under_twolayer": {
+        "decimal_digits": {
+          "L": 240,
+          "mean_own_llr": 3.397,
+          "mean_flat_llr": -3.422,
+          "flat_excluded_lt_minus2": 14,
+          "own_false_exclusions": 0
+        },
+        "hex_digits": {
+          "L": 240,
+          "mean_own_llr": 0.543,
+          "mean_flat_llr": -0.988,
+          "flat_excluded_lt_minus2": 3,
+          "own_false_exclusions": 0
+        },
+        "letters_az": {
+          "L": 240,
+          "mean_own_llr": 0.359,
+          "mean_flat_llr": -0.172,
+          "flat_excluded_lt_minus2": 1,
+          "own_false_exclusions": 1
+        }
+      },
+      "decoder_controls": {
+        "n_controls": 12,
+        "mean_lcs": 1.0,
+        "min_lcs": 1.0,
+        "mean_key_pos_acc": 1.0,
+        "min_pos_score": 0.9121,
+        "max_neg_score": -0.7609,
+        "threshold": 0.25,
+        "pos_above_threshold": 12,
+        "separation_rate": 1.0,
+        "wrong_key_fp": 0
+      },
+      "passed": true
+    },
+    "c17_constructions": {
+      "V-PRODUCT": {
+        "trials": 10,
+        "mean_doublet_rate": 0.00685,
+        "max_doublet_rate": 0.01276,
+        "mean_cipher_chi2_df28": 28.64,
+        "min_right_key_lcs": 1.0,
+        "max_wrong_key_lcs": 0.2277,
+        "c17_law_passed": true,
+        "opacity_passed": true,
+        "readability_passed": true,
+        "state_hygiene_passed": true,
+        "passed": true
+      },
+      "V-PREFIX": {
+        "trials": 10,
+        "mean_doublet_rate": 0.00535,
+        "max_doublet_rate": 0.0085,
+        "mean_cipher_chi2_df28": 28.12,
+        "min_right_key_lcs": 1.0,
+        "max_wrong_key_lcs": 0.233,
+        "c17_law_passed": true,
+        "opacity_passed": true,
+        "readability_passed": true,
+        "state_hygiene_passed": true,
+        "passed": true
+      },
+      "V-INTERVAL": {
+        "trials": 10,
+        "mean_doublet_rate": 0.0067,
+        "max_doublet_rate": 0.0095,
+        "mean_cipher_chi2_df28": 25.66,
+        "min_right_key_lcs": 1.0,
+        "max_wrong_key_lcs": 0.228,
+        "c17_law_passed": true,
+        "opacity_passed": true,
+        "readability_passed": true,
+        "state_hygiene_passed": true,
+        "passed": true
+      },
+      "all_passed": true
+    },
+    "lp2_v_delete_sweep": {
+      "trials": 4176,
+      "mods_tested": [
+        29
+      ],
+      "segments_tested": [
+        "seg_7",
+        "seg_8",
+        "seg_9",
+        "seg_11",
+        "seg_12",
+        "seg_13",
+        "seg_14",
+        "seg_15"
+      ],
+      "keys_tested": 174,
+      "keys_tested_per_mod": {
+        "29": 174
+      },
+      "best_score": -0.47672,
+      "threshold": 0.25,
+      "best_candidate": {
+        "model": "V-DELETE",
+        "mod": 29,
+        "target": "seg_7",
+        "key_name": "num:lucas",
+        "category": "numeric",
+        "mode": "beaufort",
+        "score": -0.47672
+      },
+      "category_best_scores": {
+        "hash_prng": -0.56247,
+        "keywords": -0.50414,
+        "numeric": -0.47672,
+        "outguess_pgp": -0.5486,
+        "running_key": -0.55546
+      },
+      "top_candidates": [
+        {
+          "model": "V-DELETE",
+          "mod": 29,
+          "target": "seg_7",
+          "key_name": "num:lucas",
+          "category": "numeric",
+          "mode": "beaufort",
+          "score": -0.47672
+        },
+        {
+          "model": "V-DELETE",
+          "mod": 29,
+          "target": "seg_15",
+          "key_name": "kw_rev:SOMEWISDOM",
+          "category": "keywords",
+          "mode": "beaufort",
+          "score": -0.50414
+        },
+        {
+          "model": "V-DELETE",
+          "mod": 29,
+          "target": "seg_7",
+          "key_name": "kw:SURFACE",
+          "category": "keywords",
+          "mode": "beaufort",
+          "score": -0.52545
+        },
+        {
+          "model": "V-DELETE",
+          "mod": 29,
+          "target": "seg_11",
+          "key_name": "kw_rev:CIRCUMFERENCE",
+          "category": "keywords",
+          "mode": "beaufort",
+          "score": -0.53492
+        },
+        {
+          "model": "V-DELETE",
+          "mod": 29,
+          "target": "seg_15",
+          "key_name": "kw_rev:WELCOMEPILGRIM",
+          "category": "keywords",
+          "mode": "beaufort",
+          "score": -0.54541
+        }
+      ],
+      "verified_hits": 0
+    },
+    "lp2_v_silent_sweep": {
+      "trials": 12888,
+      "mods_tested": [
+        35,
+        36,
+        37
+      ],
+      "segments_tested": [
+        "seg_7",
+        "seg_8",
+        "seg_9",
+        "seg_11",
+        "seg_12",
+        "seg_13",
+        "seg_14",
+        "seg_15"
+      ],
+      "keys_tested": 179,
+      "keys_tested_per_mod": {
+        "35": 179,
+        "36": 179,
+        "37": 179
+      },
+      "best_score": -0.48808,
+      "threshold": 0.25,
+      "best_candidate": {
+        "model": "V-SILENT",
+        "mod": 36,
+        "target": "seg_15",
+        "key_name": "kw:FIRFUMFERENFE",
+        "category": "keywords",
+        "mode": "add",
+        "score": -0.48808
+      },
+      "category_best_scores": {
+        "hash_prng": -0.55057,
+        "keywords": -0.48808,
+        "numeric": -0.53993,
+        "outguess_pgp": -0.54122,
+        "running_key": -0.57285
+      },
+      "top_candidates": [
+        {
+          "model": "V-SILENT",
+          "mod": 36,
+          "target": "seg_15",
+          "key_name": "kw:FIRFUMFERENFE",
+          "category": "keywords",
+          "mode": "add",
+          "score": -0.48808
+        },
+        {
+          "model": "V-SILENT",
+          "mod": 36,
+          "target": "seg_15",
+          "key_name": "kw_rev:FIRFUMFERENFE",
+          "category": "keywords",
+          "mode": "sub",
+          "score": -0.50484
+        },
+        {
+          "model": "V-SILENT",
+          "mod": 35,
+          "target": "seg_15",
+          "key_name": "kw:FIRFUMFERENFE",
+          "category": "keywords",
+          "mode": "add",
+          "score": -0.52513
+        },
+        {
+          "model": "V-SILENT",
+          "mod": 37,
+          "target": "seg_15",
+          "key_name": "kw:FIRFUMFERENFE",
+          "category": "keywords",
+          "mode": "add",
+          "score": -0.5365
+        },
+        {
+          "model": "V-SILENT",
+          "mod": 35,
+          "target": "seg_15",
+          "key_name": "kw_rev:FIRFUMFERENFE",
+          "category": "keywords",
+          "mode": "sub",
+          "score": -0.53728
+        }
+      ],
+      "verified_hits": 0
+    },
+    "lp2_v_twolayer_sweep": {
+      "trials": 4176,
+      "mods_tested": [
+        29
+      ],
+      "segments_tested": [
+        "seg_7",
+        "seg_8",
+        "seg_9",
+        "seg_11",
+        "seg_12",
+        "seg_13",
+        "seg_14",
+        "seg_15"
+      ],
+      "keys_tested": 174,
+      "keys_tested_per_mod": {
+        "29": 174
+      },
+      "best_score": -0.62217,
+      "threshold": 0.25,
+      "best_candidate": {
+        "model": "V-TWOLAYER",
+        "mod": 29,
+        "target": "seg_7",
+        "key_name": "num:lucas",
+        "category": "numeric",
+        "mode": "beaufort",
+        "score": -0.62217
+      },
+      "category_best_scores": {
+        "hash_prng": -0.64514,
+        "keywords": -0.64292,
+        "numeric": -0.62217,
+        "outguess_pgp": -0.65285,
+        "running_key": -0.6482
+      },
+      "top_candidates": [
+        {
+          "model": "V-TWOLAYER",
+          "mod": 29,
+          "target": "seg_7",
+          "key_name": "num:lucas",
+          "category": "numeric",
+          "mode": "beaufort",
+          "score": -0.62217
+        },
+        {
+          "model": "V-TWOLAYER",
+          "mod": 29,
+          "target": "seg_12",
+          "key_name": "num:sqrt3_b29",
+          "category": "numeric",
+          "mode": "beaufort",
+          "score": -0.64285
+        },
+        {
+          "model": "V-TWOLAYER",
+          "mod": 29,
+          "target": "seg_7",
+          "key_name": "kw:CONSUME",
+          "category": "keywords",
+          "mode": "beaufort",
+          "score": -0.64292
+        },
+        {
+          "model": "V-TWOLAYER",
+          "mod": 29,
+          "target": "seg_11",
+          "key_name": "prng:mt19937_1033",
+          "category": "hash_prng",
+          "mode": "beaufort",
+          "score": -0.64514
+        },
+        {
+          "model": "V-TWOLAYER",
+          "mod": 29,
+          "target": "seg_11",
+          "key_name": "hash:sha512:1033",
+          "category": "hash_prng",
+          "mode": "beaufort",
+          "score": -0.64675
+        }
+      ],
+      "verified_hits": 0
+    }
+  },
+  "elapsed_sec": 127.5
+}

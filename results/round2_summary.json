@@ -1,0 +1,326 @@
+{
+  "generated_at_utc": "2026-12-20T09:03:27.971826+00:00",
+  "stage_order": [
+    "stage_ba_alt_filters",
+    "stage_bb_transposition_registers",
+    "stage_bc_nonlinear_prng",
+    "stage_bd_blind_rk_depth",
+    "stage_be_physical_stego_c4",
+    "stage_bf_t7_sessions",
+    "stage_bg_classical_tails"
+  ],
+  "stages": {
+    "stage_ba_alt_filters": {
+      "stage": "stage_ba_alt_filters",
+      "direction": "D1",
+      "status": "COMPLETED",
+      "controls_valid": true,
+      "positive_passed": true,
+      "negative_passed": true,
+      "trials": 21240,
+      "best_score": -0.47672,
+      "threshold": 0.25,
+      "hits_reported": 0,
+      "verified_hits_count": 0,
+      "elapsed_sec": 127.5,
+      "report_path": "results/stage_ba_alt_filters.json",
+      "highlight": "V-DELETE best=-0.47672, V-SILENT best=-0.48808, V-TWOLAYER best=-0.62217 (threshold=0.25, hits=0)"
+    },
+    "stage_bb_transposition_registers": {
+      "stage": "stage_bb_transposition_registers",
+      "direction": "D2",
+      "status": "COMPLETED",
+      "controls_valid": true,
+      "positive_passed": true,
+      "negative_passed": true,
+      "trials": 133659,
+      "best_score": 5.311248595403139,
+      "threshold": 6.0,
+      "hits_reported": 0,
+      "verified_hits_count": 0,
+      "elapsed_sec": 33.11,
+      "report_path": "results/stage_bb_transposition_registers.json",
+      "highlight": "transpositions=118 (best_col_z=4.238), order-free IoC best_z=5.3112 < 6.0, 8-register LP2 best=EN_REVERSED (z=-0.035)"
+    },
+    "stage_bc_nonlinear_prng": {
+      "stage": "stage_bc_nonlinear_prng",
+      "direction": "D3",
+      "status": "COMPLETED",
+      "controls_valid": true,
+      "positive_passed": true,
+      "negative_passed": true,
+      "trials": 296176610,
+      "best_score": 8.362814572974022,
+      "threshold": 25.0,
+      "hits_reported": 0,
+      "verified_hits_count": 0,
+      "elapsed_sec": 232.213,
+      "report_path": "results/stage_bc_nonlinear_prng.json",
+      "highlight": "GF(2)=39,774,402 (best=2.0), nonlinear=398,694, C12 PRNG=255,989,187, MT19937 max_z=8.3628 < 25.0"
+    },
+    "stage_bd_blind_rk_depth": {
+      "stage": "stage_bd_blind_rk_depth",
+      "direction": "D4",
+      "status": "COMPLETED",
+      "controls_valid": true,
+      "positive_passed": true,
+      "negative_passed": true,
+      "trials": 957279,
+      "best_score": 10.1375,
+      "threshold": 10.4149,
+      "hits_reported": 0,
+      "verified_hits_count": 0,
+      "elapsed_sec": 525.853,
+      "report_path": "results/stage_bd_blind_rk_depth.json",
+      "highlight": "C23 tierA/B acc=0.7833/0.7722, C26 thr_ks=10.4149/thr_none=13.79/thr_none_dual=14.2015, best=10.1375, claims=0"
+    },
+    "stage_be_physical_stego_c4": {
+      "stage": "stage_be_physical_stego_c4",
+      "direction": "D5",
+      "status": "COMPLETED",
+      "controls_valid": true,
+      "positive_passed": true,
+      "negative_passed": true,
+      "trials": 3248,
+      "best_score": 0.774,
+      "threshold": 0.4,
+      "hits_reported": 0,
+      "verified_hits_count": 0,
+      "elapsed_sec": 181.178,
+      "report_path": "results/stage_be_physical_stego_c4.json",
+      "highlight": "05.jpg magic_sum=1033 rev_match=True, 10.jpg embedded=3486295B (4 JPEGs), OutGuess=2659 calls (0 payloads), PGP 11/14 verified, C4 CV LP1 acc=0.774"
+    },
+    "stage_bf_t7_sessions": {
+      "stage": "stage_bf_t7_sessions",
+      "direction": "D6",
+      "status": "COMPLETED",
+      "controls_valid": true,
+      "positive_passed": true,
+      "negative_passed": true,
+      "trials": 34238,
+      "best_score": -980.5185213972793,
+      "threshold": 30.0,
+      "hits_reported": 0,
+      "verified_hits_count": 0,
+      "elapsed_sec": 6.7257,
+      "report_path": "results/stage_bf_t7_sessions.json",
+      "highlight": "T7 doublets=86 gaps=[400, 712, 537] r1=0.38, C5b log_bf=-0.3755 (null_p=0.1329), session trials=30588"
+    },
+    "stage_bg_classical_tails": {
+      "stage": "stage_bg_classical_tails",
+      "direction": "D7",
+      "status": "COMPLETED",
+      "controls_valid": true,
+      "positive_passed": true,
+      "negative_passed": true,
+      "trials": 1416969,
+      "best_score": 6.3966,
+      "threshold": 10.0,
+      "hits_reported": 0,
+      "verified_hits_count": 0,
+      "elapsed_sec": 59.173,
+      "report_path": "results/stage_bg_classical_tails.json",
+      "highlight": "V=431 hex + 210,568 A-Z, W best=-14.288, Z best_z=0.4066, AA max_z=1.3067, AK trials=1,203,400"
+    }
+  },
+  "all_controls_valid": true,
+  "total_trials": 298743243,
+  "combined_round1_round2_trials": 300089269,
+  "total_elapsed_sec": 1165.7527,
+  "verified_hits": [],
+  "anomalies": [],
+  "direction_status": {
+    "D1": {
+      "direction": "D1",
+      "stage_id": "stage_ba_alt_filters",
+      "name": "Alternative Filters & Skip/Silent/Two-Layer Ciphers",
+      "status": "COMPLETED",
+      "trials": 21240,
+      "controls_valid": true,
+      "summary": "V-DELETE best=-0.47672, V-SILENT best=-0.48808, V-TWOLAYER best=-0.62217 (threshold=0.25, hits=0)"
+    },
+    "D2": {
+      "direction": "D2",
+      "stage_id": "stage_bb_transposition_registers",
+      "name": "Transpositions, Word-Length Forensics & Multi-Register Panel",
+      "status": "COMPLETED",
+      "trials": 133659,
+      "controls_valid": true,
+      "summary": "transpositions=118 (best_col_z=4.238), order-free IoC best_z=5.3112 < 6.0, 8-register LP2 best=EN_REVERSED (z=-0.035)"
+    },
+    "D3": {
+      "direction": "D3",
+      "stage_id": "stage_bc_nonlinear_prng",
+      "name": "GF(2) LFSRs, Nonlinear Generators, C12 PRNGs & C24 LLL/glibc",
+      "status": "COMPLETED",
+      "trials": 296176610,
+      "controls_valid": true,
+      "summary": "GF(2)=39,774,402 (best=2.0), nonlinear=398,694, C12 PRNG=255,989,187, MT19937 max_z=8.3628 < 25.0"
+    },
+    "D4": {
+      "direction": "D4",
+      "stage_id": "stage_bd_blind_rk_depth",
+      "name": "Blind Running-Key Beam Decoder (C23) & Dual-Relation Depth Scan (C26)",
+      "status": "COMPLETED",
+      "trials": 957279,
+      "controls_valid": true,
+      "summary": "C23 tierA/B acc=0.7833/0.7722, C26 thr_ks=10.4149/thr_none=13.79/thr_none_dual=14.2015, best=10.1375, claims=0"
+    },
+    "D5": {
+      "direction": "D5",
+      "stage_id": "stage_be_physical_stego_c4",
+      "name": "Physical JPEG Forensics, OutGuess Sweep, PGP Corpus & C4 CV",
+      "status": "COMPLETED",
+      "trials": 3248,
+      "controls_valid": true,
+      "summary": "05.jpg magic_sum=1033 rev_match=True, 10.jpg embedded=3486295B (4 JPEGs), OutGuess=2659 calls (0 payloads), PGP 11/14 verified, C4 CV LP1 acc=0.774"
+    },
+    "D6": {
+      "direction": "D6",
+      "stage_id": "stage_bf_t7_sessions",
+      "name": "T7 Doublet Statistics, C5b Changepoint & C22 Boundary Alignment",
+      "status": "COMPLETED",
+      "trials": 34238,
+      "controls_valid": true,
+      "summary": "T7 doublets=86 gaps=[400, 712, 537] r1=0.38, C5b log_bf=-0.3755 (null_p=0.1329), session trials=30588"
+    },
+    "D7": {
+      "direction": "D7",
+      "stage_id": "stage_bg_classical_tails",
+      "name": "Classical Tails (Stages V, W, Z, AA, AK)",
+      "status": "COMPLETED",
+      "trials": 1416969,
+      "controls_valid": true,
+      "summary": "V=431 hex + 210,568 A-Z, W best=-14.288, Z best_z=0.4066, AA max_z=1.3067, AK trials=1,203,400"
+    }
+  },
+  "notable_findings": {
+    "round1_baseline": {
+      "total_trials": 1346026,
+      "total_elapsed_sec": 569.942,
+      "all_controls_valid": true,
+      "overall_verdict": "EXCLUSIONS_ONLY"
+    },
+    "stage_ba_alt_filters": {
+      "v_delete_best_score": -0.47672,
+      "v_silent_best_score": -0.48808,
+      "v_twolayer_best_score": -0.62217,
+      "c17_all_passed": true
+    },
+    "stage_bb_transposition_registers": {
+      "word_len_lp2_z_lag1": -0.2923755755944113,
+      "orderfree_ioc_best_z": 5.311248595403139,
+      "transposition_family_count": 118,
+      "transposition_best_col_z": 4.2381596821444285,
+      "multi_register_lp2_full": {
+        "best_register": "EN_REVERSED",
+        "best_z": -0.03487538968083981,
+        "z_scores": {
+          "EN_RUNEGLISH": -0.03487538968083981,
+          "EN_MODERN": -0.9664949397980755,
+          "EN_REVERSED": -0.03487538968083981,
+          "OLD_ENGLISH": -1.4294392886507272,
+          "LATIN": -0.08855072030720057,
+          "GERMAN": -0.7562803488178116,
+          "FRENCH": -0.4177629738977667,
+          "ABJAD_CONSONANT": -1.9395783416543475
+        }
+      },
+      "note": "Order-free IoC peak best_z below threshold 6.0; statistical exclusion."
+    },
+    "stage_bc_nonlinear_prng": {
+      "gf2_lfsr_trials": 39774402,
+      "gf2_lfsr_best_log_lr": 1.9998330241842983,
+      "nonlinear_trials": 398694,
+      "c12_prng_trials": 255989187,
+      "c12_prng_best_log_lr": -3.9993199431533055,
+      "glibc_best_lp2_z": 0.373782490712706,
+      "java_lll_lp2_hits": 0,
+      "mt19937_lp2_max_z": 8.362814572974022,
+      "mt19937_lp2_best_lag": 1
+    },
+    "stage_bd_blind_rk_depth": {
+      "c23_tier_a_acc": 0.7833,
+      "c23_tier_b_acc": 0.7722,
+      "c23_tier_c_v_delete_lcs": 0.7042,
+      "c26_threshold_keyskip": 10.4149,
+      "c26_threshold_keyskip_dual": 10.4149,
+      "c26_threshold_none": 13.79,
+      "c26_threshold_none_dual": 14.2015,
+      "c26_dual_false_win_rate": 0.05,
+      "c26_none_dual_false_win_rate": 0.05,
+      "c26_mode_none_rel1_planted_hit_ok": true,
+      "c26_cross_pair_rel1_planted_hit_ok": true,
+      "c26_lp2_best_score": 12.829,
+      "c26_lp2_total_claims": 0
+    },
+    "stage_be_physical_stego_c4": {
+      "scan_05_artifact": {
+        "magic_sum": 1033,
+        "all_rows_equal_1033": true,
+        "all_cols_equal_1033": true,
+        "reversed_jpeg_exact_match": true,
+        "trailing_bytes": 336713
+      },
+      "scan_10_artifact": {
+        "embedded_jpeg_bytes": 3486295,
+        "concatenated_jpeg_count": 4,
+        "trailing_bytes": 3486295,
+        "matched_scans": [
+          "11.jpg",
+          "12.jpg",
+          "13.jpg"
+        ]
+      },
+      "outguess_password_calls": 2659,
+      "outguess_real_payload_hits": 0,
+      "pgp_corpus": {
+        "verified_blocks": 11,
+        "failed_blocks": 3,
+        "total_blocks": 14,
+        "note": "3 failed blocks are known reflowed community markdown copies."
+      },
+      "c4_cv_transcription": {
+        "held_out_lp1_accuracy": 0.774,
+        "held_out_lp1_correct": 387,
+        "held_out_lp1_glyphs": 500,
+        "gpos_9877_transcript_rune": "ᛞ",
+        "gpos_9877_transcript_latin": "D",
+        "gpos_9877_cv_predicted_rune": "ᛞ",
+        "gpos_9877_cv_score": 0.9974,
+        "gpos_9877_agrees": true
+      }
+    },
+    "stage_bf_t7_sessions": {
+      "t7_doublet_count": 86,
+      "t7_gaps": [
+        400,
+        712,
+        537
+      ],
+      "t7_span": [
+        2739,
+        4388
+      ],
+      "t7_lag1_autocorr": 0.38001968924100954,
+      "c5b_log_bf": -0.37545976070236975,
+      "c5b_lp2_null_p": 0.132890365448505,
+      "c5b_threshold_log_bf": 0.5100076234716653,
+      "c22_any_restart_pass_z6": false,
+      "per_session_trials": 30588,
+      "note": "C5b log_bf below detection threshold; statistical exclusion."
+    },
+    "stage_bg_classical_tails": {
+      "stage_v_open_hex_count": 431,
+      "stage_v_open_az_count": 210568,
+      "stage_v_max_joint_llr": 6.3966,
+      "stage_w_best_log_lr": -14.288,
+      "stage_z_best_z": 0.4066,
+      "stage_aa_max_lp2_z": 1.3067,
+      "stage_ak_trials": 1203400,
+      "stage_ak_fires_count": 0
+    }
+  },
+  "overall_verdict": "EXCLUSIONS_ONLY",
+  "executive_summary": "Liber Primus LP2 Round 2 pipeline completed across 7 stages (D1-D7) totaling 298,743,243 Round 2 trials (300,089,269 combined Round 1 + Round 2 trials; 1165.75s cumulative Round 2 stage compute); all 7 Round 2 stages passed positive and synthetic null controls. Overall verdict: EXCLUSIONS_ONLY. All 7 Round 2 directions (D1-D7) are cleanly excluded with 0 verified hits and 0 unresolved anomalies."
+}

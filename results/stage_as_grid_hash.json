@@ -1,0 +1,162 @@
+{
+  "stage": "stage_as_grid_hash",
+  "status": "COMPLETED",
+  "controls": {
+    "valid": true,
+    "positive_passed": true,
+    "negative_passed": true,
+    "details": {
+      "vectors_ok": true,
+      "planted_rc4_distinct": 35,
+      "planted_aes_distinct": 35,
+      "planted_chacha_distinct": 35,
+      "planted_lp2_log_lr": 104.4933,
+      "planted_lp2_phase": 37,
+      "planted_lp2_coverage": 0.7872,
+      "census_512_ok": true,
+      "census_window_ok": true,
+      "null_hash_hits": 0,
+      "null_window_hits": 0,
+      "null_byte_hits": 0,
+      "gibberish_rejected": true,
+      "null_distincts": [
+        158,
+        154,
+        159,
+        155,
+        154
+      ],
+      "null_log_lrs": [
+        -41.0757,
+        -47.2223,
+        -41.6489,
+        -37.2636,
+        -44.9618
+      ]
+    }
+  },
+  "trials": 596232,
+  "best_score": -363.5426,
+  "threshold": 30.0,
+  "hits": [],
+  "findings": {
+    "quick_mode": false,
+    "digest_census": {
+      "algorithms": [
+        "sha512",
+        "sha3_512",
+        "keccak_512",
+        "blake2b_512",
+        "whirlpool"
+      ],
+      "window_algorithms": [
+        "sha256",
+        "sha1",
+        "md5"
+      ],
+      "objects_hashed": 366,
+      "total_512bit_digests": 1830,
+      "scan_jpgs_hashed": 75,
+      "an_end_hash_hex": "36367763ab73783c7af284446c59466b4cd653239a311cb7116d4618dee09a8425893dc7500b464fdaf1672d7bef5e891c6e2274568926a49fb4f45132c2a8b4",
+      "exact_matches": [],
+      "object_window_trials": 1098,
+      "grid_slice_trials": 592128,
+      "grid_window_trials": 593226,
+      "grid_window_matches": []
+    },
+    "grid_2d": {
+      "reading_count": 46,
+      "reading_names": [
+        "row_major_32x8",
+        "row_major_32x8_rev",
+        "col_major_32x8",
+        "col_major_32x8_rev",
+        "flip_h_32x8",
+        "flip_v_32x8",
+        "col_major_32x8_flip_h",
+        "col_major_32x8_flip_v",
+        "snake_row_32x8",
+        "snake_row_32x8_alt",
+        "snake_col_32x8",
+        "snake_col_32x8_alt",
+        "spiral_cw_32x8",
+        "spiral_ccw_32x8",
+        "diag_anti_32x8",
+        "diag_main_32x8",
+        "flip_h_16x16",
+        "flip_v_16x16",
+        "col_major_16x16",
+        "col_major_16x16_rev",
+        "rot90_16x16",
+        "rot270_16x16",
+        "snake_row_16x16",
+        "snake_col_16x16",
+        "spiral_cw_16x16",
+        "spiral_ccw_16x16",
+        "diag_anti_16x16",
+        "diag_main_16x16",
+        "morton_z_16x16",
+        "morton_n_16x16",
+        "hilbert_16x16",
+        "hilbert_t_16x16",
+        "col_major_8x32",
+        "snake_row_8x32",
+        "stride_3",
+        "stride_5",
+        "stride_17",
+        "stride_31",
+        "stride_61",
+        "stride_127",
+        "bit_planes_msb_32x8",
+        "bit_planes_lsb_32x8",
+        "bit_reverse_bytes",
+        "base60_swap_digits_mod256",
+        "base60_complement_mod256",
+        "base60_xor_digits_mod256"
+      ],
+      "distinct_permutations": 42,
+      "grid_permutation_count": 40,
+      "rc4_shared_head_trials": 322,
+      "rc4_payload_trials": 140,
+      "rc4_min_distinct_bytes": 148,
+      "rc4_best_trial": {
+        "reading": "col_major_32x8",
+        "drop": 3301,
+        "target": "shared_head_1417",
+        "distinct_head256": 159,
+        "distinct_min256": 148,
+        "printable_fraction": 0.3917,
+        "entropy": 7.8557,
+        "magic": null,
+        "is_hit": false
+      },
+      "modern_cipher_trials": 438,
+      "modern_min_distinct_bytes": 146,
+      "modern_best_trial": {
+        "cipher": "RC4",
+        "key": "an_end_first32",
+        "drop": 0,
+        "target": "page_17_mid_512",
+        "distinct_head256": 146,
+        "distinct_min256": 146,
+        "printable_fraction": 0.3945,
+        "entropy": 7.5485,
+        "magic": null,
+        "is_hit": false
+      },
+      "lp2_keystream_trials": 276,
+      "lp2_best_log_lr": -363.5426,
+      "lp2_best_candidate": {
+        "reading": "base60_xor_digits_mod256",
+        "mode": "sub",
+        "target": "seg_15",
+        "log_lr": -363.5426
+      }
+    },
+    "outguess_shared_structure": {
+      "shared_head_len": 1417,
+      "shared_tail_len": 1953
+    }
+  },
+  "elapsed_sec": 114.794
+}

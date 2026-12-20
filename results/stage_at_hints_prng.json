@@ -1,0 +1,174 @@
+{
+  "stage": "stage_at_hints_prng",
+  "status": "COMPLETED",
+  "controls": {
+    "valid": true,
+    "positive_passed": true,
+    "negative_passed": true,
+    "details": {
+      "keccak_empty_ok": true,
+      "keccak_abc_ok": true,
+      "keccak_ne_sha3_ok": true,
+      "rc4_vector_ok": true,
+      "shed_border_vector_ok": true,
+      "two_layer_positive_log_lr": 99.6634,
+      "two_layer_wrong_peel_log_lr": -77.9472,
+      "two_layer_positive_coverage": 0.7759,
+      "hash_chain_positive_log_lr": 110.4733,
+      "hash_chain_positive_coverage": 0.7586,
+      "prng_positive_log_lr": 100.2186,
+      "prng_positive_coverage": 0.7759,
+      "rc4_positive_log_lr": 102.6088,
+      "rc4_positive_coverage": 0.6897,
+      "null_false_hits": 0,
+      "null_max_log_lr": -42.2616,
+      "null_scores": [
+        -56.4851,
+        -59.6157,
+        -63.4163,
+        -75.634,
+        -50.3352,
+        -54.7092,
+        -88.0624,
+        -43.8025,
+        -64.0737,
+        -82.2496,
+        -42.2616,
+        -55.9397,
+        -54.6579,
+        -51.1276,
+        -44.626
+      ],
+      "gibberish_rejected": true
+    }
+  },
+  "trials": 6020,
+  "best_score": -23.6604,
+  "threshold": 30.0,
+  "hits": [],
+  "findings": {
+    "quick_mode": false,
+    "circumference_divinity": {
+      "two_layer_trials": 192,
+      "best_two_layer_log_lr": -75.9825,
+      "best_two_layer": {
+        "outer": "circumference_add",
+        "inner": "3301_minus_primes",
+        "inner_mode": "beaufort",
+        "log_lr": -75.9825
+      },
+      "border_shedding": {
+        "lp2_pages_count": 56,
+        "nonempty_interior_pages": 55,
+        "interior_rune_count": 9662,
+        "border_rune_count": 3294,
+        "trials": 14,
+        "best_log_lr": -75.2924,
+        "best_candidate": {
+          "candidate": "interior_by_primes",
+          "mode": "beaufort",
+          "log_lr": -75.2924
+        }
+      },
+      "geometric_streams": {
+        "stream_count": 10,
+        "trials": 30,
+        "best_log_lr": -77.8189,
+        "best_candidate": {
+          "stream": "2pi_p_floor",
+          "mode": "sub",
+          "log_lr": -77.8189
+        }
+      },
+      "lp1_running_keys": {
+        "key_count": 8,
+        "trials": 24,
+        "best_log_lr": -26.947,
+        "best_candidate": {
+          "key": "lp1_seg4_plus_seg5",
+          "mode": "beaufort",
+          "log_lr": -26.947
+        }
+      },
+      "total_trials": 260,
+      "best_log_lr": -26.947,
+      "hits": []
+    },
+    "stage_at": {
+      "seed_count": 24,
+      "seed_names": [
+        "str_3301",
+        "str_DIVINITY",
+        "str_CIRCUMFERENCE",
+        "str_FIRFUMFERENFE",
+        "str_INSTAR",
+        "str_PARABLE",
+        "str_AN_END",
+        "str_WELCOMEPILGRIM",
+        "str_PRIMES",
+        "str_TOTIENT",
+        "str_WISDOM",
+        "str_KOAN",
+        "str_7A35090F",
+        "an_end_hash_bytes",
+        "an_end_hash_hex",
+        "grid_bytes",
+        "folly_hint",
+        "wisdom_hint",
+        "page_00_txt",
+        "page_08_txt",
+        "int_1033",
+        "int_1729",
+        "int_3299",
+        "int_167"
+      ],
+      "hash_algorithms": [
+        "sha512",
+        "sha256",
+        "sha3_512",
+        "keccak_512",
+        "md5",
+        "sha1"
+      ],
+      "hash_modes": [
+        "counter",
+        "iterated"
+      ],
+      "prng_algorithms": [
+        "mt19937",
+        "glibc_lcg",
+        "nr_lcg",
+        "java_lcg",
+        "xorshift32",
+        "xorshift64",
+        "rc4",
+        "modexp"
+      ],
+      "hash_chain_trials": 3456,
+      "best_hash_log_lr": -23.6604,
+      "best_hash_candidate": {
+        "seed": "grid_bytes",
+        "algo": "sha256",
+        "hash_mode": "counter",
+        "mapping": "rejection",
+        "target": "seg7",
+        "cipher_mode": "beaufort",
+        "log_lr": -23.6604
+      },
+      "prng_trials": 2304,
+      "best_prng_log_lr": -27.0093,
+      "best_prng_candidate": {
+        "seed": "str_KOAN",
+        "algo": "glibc_lcg",
+        "mapping": "mod",
+        "target": "seg7",
+        "cipher_mode": "sub",
+        "log_lr": -27.0093
+      },
+      "total_trials": 5760,
+      "best_log_lr": -23.6604,
+      "hits": []
+    }
+  },
+  "elapsed_sec": 63.2634
+}

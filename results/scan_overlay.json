@@ -1,0 +1,4206 @@
+{
+  "00": {
+    "scan": "00",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 168876,
+      "sha256_prefix": "184e6f9de8695d99",
+      "exif_count": 0,
+      "dpi": null,
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 0,
+      "markers": {
+        "APP0": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "01": {
+    "scan": "01",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.010238,
+    "red_regions": [
+      {
+        "x": 588,
+        "y": 664,
+        "w": 190,
+        "h": 566,
+        "area": 72992,
+        "cx": 664.06,
+        "cy": 968.84
+      },
+      {
+        "x": 776,
+        "y": 667,
+        "w": 309,
+        "h": 128,
+        "area": 32655,
+        "cx": 928.34,
+        "cy": 729.82
+      },
+      {
+        "x": 1392,
+        "y": 2181,
+        "w": 413,
+        "h": 129,
+        "area": 45073,
+        "cx": 1614.07,
+        "cy": 2243.09
+      },
+      {
+        "x": 589,
+        "y": 2399,
+        "w": 393,
+        "h": 128,
+        "area": 42792,
+        "cx": 778.09,
+        "cy": 2464.12
+      }
+    ],
+    "dot_candidates": [
+      {
+        "cx": 1177.8,
+        "cy": 381.85,
+        "x": 1145,
+        "y": 354,
+        "w": 64,
+        "h": 55,
+        "area": 2767,
+        "fill": 0.786
+      },
+      {
+        "cx": 1190.21,
+        "cy": 3209.17,
+        "x": 1158,
+        "y": 3183,
+        "w": 64,
+        "h": 55,
+        "area": 2786,
+        "fill": 0.791
+      }
+    ],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 1476614,
+      "sha256_prefix": "71f4bd03c692ede6",
+      "exif_count": 0,
+      "dpi": null,
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 0,
+      "markers": {
+        "APP0": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "02": {
+    "scan": "02",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 175159,
+      "sha256_prefix": "0297572bbc2d234f",
+      "exif_count": 0,
+      "dpi": null,
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 0,
+      "markers": {
+        "APP0": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "03": {
+    "scan": "03",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.005842,
+    "red_regions": [
+      {
+        "x": 588,
+        "y": 663,
+        "w": 256,
+        "h": 510,
+        "area": 63723,
+        "cx": 693.74,
+        "cy": 934.79
+      },
+      {
+        "x": 836,
+        "y": 665,
+        "w": 384,
+        "h": 130,
+        "area": 38768,
+        "cx": 1032.68,
+        "cy": 729.16
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 892759,
+      "sha256_prefix": "b8b142f9b7854ec4",
+      "exif_count": 0,
+      "dpi": null,
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 0,
+      "markers": {
+        "APP0": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "04": {
+    "scan": "04",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.006699,
+    "red_regions": [
+      {
+        "x": 589,
+        "y": 2036,
+        "w": 173,
+        "h": 508,
+        "area": 56632,
+        "cx": 653.95,
+        "cy": 2289.35
+      },
+      {
+        "x": 758,
+        "y": 2039,
+        "w": 290,
+        "h": 129,
+        "area": 32665,
+        "cx": 895.26,
+        "cy": 2102.95
+      },
+      {
+        "x": 849,
+        "y": 2938,
+        "w": 725,
+        "h": 66,
+        "area": 46339,
+        "cx": 1210.59,
+        "cy": 2970.77
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 1223337,
+      "sha256_prefix": "745c6a46f67de1e5",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 0,
+      "markers": {
+        "APP0": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "05": {
+    "scan": "05",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.003834,
+    "red_regions": [
+      {
+        "x": 589,
+        "y": 666,
+        "w": 525,
+        "h": 128,
+        "area": 59446,
+        "cx": 848.21,
+        "cy": 728.77
+      },
+      {
+        "x": 588,
+        "y": 1989,
+        "w": 340,
+        "h": 128,
+        "area": 36015,
+        "cx": 755.66,
+        "cy": 2054.35
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 673066,
+      "sha256_prefix": "2db94921ae5216d8",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 0,
+      "markers": {
+        "APP0": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 72700
+  },
+  "06": {
+    "scan": "06",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.004513,
+    "red_regions": [
+      {
+        "x": 588,
+        "y": 662,
+        "w": 174,
+        "h": 510,
+        "area": 46921,
+        "cx": 642.83,
+        "cy": 897.54
+      },
+      {
+        "x": 826,
+        "y": 666,
+        "w": 238,
+        "h": 128,
+        "area": 22891,
+        "cx": 953.06,
+        "cy": 726.68
+      },
+      {
+        "x": 752,
+        "y": 667,
+        "w": 93,
+        "h": 127,
+        "area": 8575,
+        "cx": 799.98,
+        "cy": 737.91
+      }
+    ],
+    "dot_candidates": [
+      {
+        "cx": 1160.69,
+        "cy": 224.04,
+        "x": 1137,
+        "y": 191,
+        "w": 50,
+        "h": 65,
+        "area": 2102,
+        "fill": 0.647
+      }
+    ],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 823807,
+      "sha256_prefix": "913e26462e51942f",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 0,
+      "markers": {
+        "APP0": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "07": {
+    "scan": "07",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [
+      {
+        "cx": 1160.69,
+        "cy": 224.04,
+        "x": 1137,
+        "y": 191,
+        "w": 50,
+        "h": 65,
+        "area": 2102,
+        "fill": 0.647
+      }
+    ],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 823514,
+      "sha256_prefix": "b50c1536ea1f3084",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 0,
+      "markers": {
+        "APP0": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "08": {
+    "scan": "08",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [
+      {
+        "cx": 1160.68,
+        "cy": 223.96,
+        "x": 1137,
+        "y": 191,
+        "w": 50,
+        "h": 65,
+        "area": 2110,
+        "fill": 0.649
+      }
+    ],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 638805,
+      "sha256_prefix": "f0edba1084df9983",
+      "exif_count": 0,
+      "dpi": null,
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 0,
+      "markers": {
+        "APP0": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "09": {
+    "scan": "09",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.006359,
+    "red_regions": [
+      {
+        "x": 748,
+        "y": 1657,
+        "w": 63,
+        "h": 100,
+        "area": 5217,
+        "cx": 779.0,
+        "cy": 1706.51
+      },
+      {
+        "x": 588,
+        "y": 2386,
+        "w": 174,
+        "h": 513,
+        "area": 47013,
+        "cx": 642.78,
+        "cy": 2623.89
+      },
+      {
+        "x": 752,
+        "y": 2391,
+        "w": 627,
+        "h": 129,
+        "area": 72304,
+        "cx": 1061.31,
+        "cy": 2456.62
+      }
+    ],
+    "dot_candidates": [
+      {
+        "cx": 1160.69,
+        "cy": 224.04,
+        "x": 1137,
+        "y": 191,
+        "w": 50,
+        "h": 65,
+        "area": 2102,
+        "fill": 0.647
+      }
+    ],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 724577,
+      "sha256_prefix": "975cda73bbf829b2",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 0,
+      "markers": {
+        "APP0": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "10": {
+    "scan": "10",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.00918,
+    "red_regions": [
+      {
+        "x": 587,
+        "y": 659,
+        "w": 175,
+        "h": 514,
+        "area": 48465,
+        "cx": 642.51,
+        "cy": 904.01
+      },
+      {
+        "x": 749,
+        "y": 665,
+        "w": 715,
+        "h": 130,
+        "area": 81925,
+        "cx": 1102.94,
+        "cy": 729.9
+      },
+      {
+        "x": 588,
+        "y": 1474,
+        "w": 602,
+        "h": 130,
+        "area": 62640,
+        "cx": 891.47,
+        "cy": 1538.74
+      },
+      {
+        "x": 807,
+        "y": 2305,
+        "w": 51,
+        "h": 108,
+        "area": 4130,
+        "cx": 837.03,
+        "cy": 2354.95
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 4240957,
+      "sha256_prefix": "12ebfe421c129f2e",
+      "exif_count": 0,
+      "dpi": null,
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 0,
+      "markers": {
+        "APP0": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_10.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.302013,
+      "mean_intensity": 44.289
+    }
+  },
+  "11": {
+    "scan": "11",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.003101,
+    "red_regions": [
+      {
+        "x": 793,
+        "y": 687,
+        "w": 84,
+        "h": 108,
+        "area": 7082,
+        "cx": 837.09,
+        "cy": 741.37
+      },
+      {
+        "x": 643,
+        "y": 1725,
+        "w": 65,
+        "h": 75,
+        "area": 4466,
+        "cx": 675.33,
+        "cy": 1762.2
+      },
+      {
+        "x": 588,
+        "y": 1941,
+        "w": 646,
+        "h": 130,
+        "area": 69502,
+        "cx": 909.29,
+        "cy": 2006.07
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 712733,
+      "sha256_prefix": "7bd11a2c9f5b512e",
+      "exif_count": 0,
+      "dpi": null,
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 0,
+      "markers": {
+        "APP0": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_11.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.299799,
+      "mean_intensity": 44.885
+    }
+  },
+  "12": {
+    "scan": "12",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.002714,
+    "red_regions": [
+      {
+        "x": 644,
+        "y": 879,
+        "w": 64,
+        "h": 76,
+        "area": 4493,
+        "cx": 675.46,
+        "cy": 916.8
+      },
+      {
+        "x": 587,
+        "y": 1097,
+        "w": 568,
+        "h": 131,
+        "area": 62449,
+        "cx": 865.93,
+        "cy": 1162.46
+      },
+      {
+        "x": 1213,
+        "y": 2121,
+        "w": 66,
+        "h": 76,
+        "area": 4535,
+        "cx": 1245.45,
+        "cy": 2158.41
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 703428,
+      "sha256_prefix": "a5b58076e169f3f5",
+      "exif_count": 0,
+      "dpi": null,
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 0,
+      "markers": {
+        "APP0": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_12.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.296917,
+      "mean_intensity": 44.129
+    }
+  },
+  "13": {
+    "scan": "13",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.012212,
+    "red_regions": [
+      {
+        "x": 1511,
+        "y": 867,
+        "w": 64,
+        "h": 102,
+        "area": 5322,
+        "cx": 1542.57,
+        "cy": 917.4
+      },
+      {
+        "x": 588,
+        "y": 1481,
+        "w": 176,
+        "h": 513,
+        "area": 51969,
+        "cx": 675.03,
+        "cy": 1738.26
+      },
+      {
+        "x": 760,
+        "y": 1487,
+        "w": 486,
+        "h": 130,
+        "area": 55614,
+        "cx": 997.48,
+        "cy": 1551.1
+      },
+      {
+        "x": 872,
+        "y": 2255,
+        "w": 64,
+        "h": 100,
+        "area": 5274,
+        "cx": 903.61,
+        "cy": 2304.5
+      },
+      {
+        "x": 588,
+        "y": 2480,
+        "w": 174,
+        "h": 512,
+        "area": 50785,
+        "cx": 648.56,
+        "cy": 2712.51
+      },
+      {
+        "x": 754,
+        "y": 2484,
+        "w": 565,
+        "h": 129,
+        "area": 61350,
+        "cx": 1032.07,
+        "cy": 2549.28
+      },
+      {
+        "x": 1650,
+        "y": 2688,
+        "w": 64,
+        "h": 99,
+        "area": 5182,
+        "cx": 1681.93,
+        "cy": 2736.91
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 2070134,
+      "sha256_prefix": "bef0fc4867c2363c",
+      "exif_count": 0,
+      "dpi": null,
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 0,
+      "markers": {
+        "APP0": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_13.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.305145,
+      "mean_intensity": 46.007
+    }
+  },
+  "14": {
+    "scan": "14",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.004404,
+    "red_regions": [
+      {
+        "x": 589,
+        "y": 662,
+        "w": 374,
+        "h": 511,
+        "area": 72288,
+        "cx": 712.29,
+        "cy": 844.2
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 625668,
+      "sha256_prefix": "de2bebe1d06421d9",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 0,
+      "markers": {
+        "APP0": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_14.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.168522,
+      "mean_intensity": 29.036
+    }
+  },
+  "15": {
+    "scan": "15",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.000114,
+    "red_regions": [
+      {
+        "x": 1048,
+        "y": 1505,
+        "w": 63,
+        "h": 100,
+        "area": 5254,
+        "cx": 1078.87,
+        "cy": 1554.5
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 426945,
+      "sha256_prefix": "f163903bec1236f1",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 0,
+      "markers": {
+        "APP0": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_15.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.149772,
+      "mean_intensity": 25.491
+    }
+  },
+  "16": {
+    "scan": "16",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.007243,
+    "red_regions": [
+      {
+        "x": 589,
+        "y": 662,
+        "w": 172,
+        "h": 510,
+        "area": 50540,
+        "cx": 648.83,
+        "cy": 893.82
+      },
+      {
+        "x": 754,
+        "y": 666,
+        "w": 565,
+        "h": 128,
+        "area": 61108,
+        "cx": 1032.14,
+        "cy": 730.63
+      },
+      {
+        "x": 1449,
+        "y": 1245,
+        "w": 63,
+        "h": 100,
+        "area": 5218,
+        "cx": 1479.99,
+        "cy": 1294.5
+      },
+      {
+        "x": 588,
+        "y": 1864,
+        "w": 340,
+        "h": 129,
+        "area": 36182,
+        "cx": 755.24,
+        "cy": 1929.86
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 485456,
+      "sha256_prefix": "984668c680c6089b",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 0,
+      "markers": {
+        "APP0": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_16.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.154714,
+      "mean_intensity": 27.04
+    }
+  },
+  "17": {
+    "scan": "17",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.006951,
+    "red_regions": [
+      {
+        "x": 589,
+        "y": 660,
+        "w": 867,
+        "h": 512,
+        "area": 130922,
+        "cx": 929.05,
+        "cy": 803.82
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 695525,
+      "sha256_prefix": "197e1e153958b9a2",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_17.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.124814,
+      "mean_intensity": 29.806
+    }
+  },
+  "18": {
+    "scan": "18",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 667228,
+      "sha256_prefix": "f804fae06a68315e",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_18.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.121806,
+      "mean_intensity": 29.788
+    }
+  },
+  "19": {
+    "scan": "19",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.000124,
+    "red_regions": [
+      {
+        "x": 1614,
+        "y": 2187,
+        "w": 63,
+        "h": 99,
+        "area": 5482,
+        "cx": 1644.99,
+        "cy": 2235.79
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 595338,
+      "sha256_prefix": "74e955ebe248e6d7",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_19.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.120032,
+      "mean_intensity": 29.179
+    }
+  },
+  "20": {
+    "scan": "20",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.01165,
+    "red_regions": [
+      {
+        "x": 589,
+        "y": 662,
+        "w": 173,
+        "h": 510,
+        "area": 41022,
+        "cx": 637.65,
+        "cy": 897.3
+      },
+      {
+        "x": 749,
+        "y": 666,
+        "w": 862,
+        "h": 128,
+        "area": 91557,
+        "cx": 1182.78,
+        "cy": 729.19
+      },
+      {
+        "x": 1344,
+        "y": 1622,
+        "w": 63,
+        "h": 99,
+        "area": 5538,
+        "cx": 1375.07,
+        "cy": 1671.02
+      },
+      {
+        "x": 589,
+        "y": 2091,
+        "w": 396,
+        "h": 509,
+        "area": 82082,
+        "cx": 726.16,
+        "cy": 2307.18
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 599916,
+      "sha256_prefix": "1453ef27ea607c6e",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_20.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.111497,
+      "mean_intensity": 25.893
+    }
+  },
+  "21": {
+    "scan": "21",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 676634,
+      "sha256_prefix": "72bea2bfcd4f1b8e",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_21.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.101613,
+      "mean_intensity": 24.817
+    }
+  },
+  "22": {
+    "scan": "22",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 667716,
+      "sha256_prefix": "bcef0a3b80532b25",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_22.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.175399,
+      "mean_intensity": 31.754
+    }
+  },
+  "23": {
+    "scan": "23",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.00615,
+    "red_regions": [
+      {
+        "x": 730,
+        "y": 1245,
+        "w": 64,
+        "h": 100,
+        "area": 5623,
+        "cx": 761.58,
+        "cy": 1294.3
+      },
+      {
+        "x": 589,
+        "y": 1714,
+        "w": 173,
+        "h": 511,
+        "area": 50561,
+        "cx": 648.79,
+        "cy": 1946.25
+      },
+      {
+        "x": 753,
+        "y": 1718,
+        "w": 470,
+        "h": 129,
+        "area": 49647,
+        "cx": 992.9,
+        "cy": 1780.26
+      },
+      {
+        "x": 1208,
+        "y": 1718,
+        "w": 175,
+        "h": 129,
+        "area": 15755,
+        "cx": 1300.09,
+        "cy": 1777.42
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 556991,
+      "sha256_prefix": "4c7dce370242c67a",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_23.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.101225,
+      "mean_intensity": 23.079
+    }
+  },
+  "24": {
+    "scan": "24",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.003494,
+    "red_regions": [
+      {
+        "x": 711,
+        "y": 2451,
+        "w": 559,
+        "h": 129,
+        "area": 56557,
+        "cx": 974.73,
+        "cy": 2515.47
+      },
+      {
+        "x": 1254,
+        "y": 2451,
+        "w": 431,
+        "h": 129,
+        "area": 39651,
+        "cx": 1483.69,
+        "cy": 2508.9
+      }
+    ],
+    "dot_candidates": [
+      {
+        "cx": 1296.93,
+        "cy": 2866.79,
+        "x": 1263,
+        "y": 2832,
+        "w": 69,
+        "h": 70,
+        "area": 3415,
+        "fill": 0.707
+      },
+      {
+        "cx": 1527.15,
+        "cy": 2936.15,
+        "x": 1493,
+        "y": 2902,
+        "w": 70,
+        "h": 70,
+        "area": 3415,
+        "fill": 0.697
+      },
+      {
+        "cx": 796.94,
+        "cy": 3105.77,
+        "x": 763,
+        "y": 3071,
+        "w": 69,
+        "h": 70,
+        "area": 3542,
+        "fill": 0.733
+      },
+      {
+        "cx": 1479.26,
+        "cy": 3127.5,
+        "x": 1445,
+        "y": 3093,
+        "w": 70,
+        "h": 70,
+        "area": 3370,
+        "fill": 0.688
+      },
+      {
+        "cx": 992.5,
+        "cy": 3166.64,
+        "x": 958,
+        "y": 3132,
+        "w": 70,
+        "h": 70,
+        "area": 3560,
+        "fill": 0.727
+      }
+    ],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 580968,
+      "sha256_prefix": "91a726a7dd59c6ca",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_24.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.128669,
+      "mean_intensity": 26.35
+    }
+  },
+  "25": {
+    "scan": "25",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.006156,
+    "red_regions": [
+      {
+        "x": 590,
+        "y": 660,
+        "w": 526,
+        "h": 512,
+        "area": 76837,
+        "cx": 826.19,
+        "cy": 806.55
+      },
+      {
+        "x": 1099,
+        "y": 666,
+        "w": 367,
+        "h": 128,
+        "area": 38534,
+        "cx": 1287.15,
+        "cy": 729.08
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 612380,
+      "sha256_prefix": "6b1026dfdfb447a5",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_25.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.119402,
+      "mean_intensity": 23.561
+    }
+  },
+  "26": {
+    "scan": "26",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 639920,
+      "sha256_prefix": "b8b7ee73d51de458",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_26.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.117033,
+      "mean_intensity": 23.678
+    }
+  },
+  "27": {
+    "scan": "27",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 618194,
+      "sha256_prefix": "1716e282c1d5e8a9",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_27.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.117781,
+      "mean_intensity": 27.124
+    }
+  },
+  "28": {
+    "scan": "28",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 609111,
+      "sha256_prefix": "26f0cb307a23dcb2",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_28.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.089636,
+      "mean_intensity": 21.486
+    }
+  },
+  "29": {
+    "scan": "29",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 609412,
+      "sha256_prefix": "6961f3f8eedba5b8",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_29.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.09036,
+      "mean_intensity": 21.675
+    }
+  },
+  "30": {
+    "scan": "30",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 619368,
+      "sha256_prefix": "3481daeed3ab2bea",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_30.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.091154,
+      "mean_intensity": 21.873
+    }
+  },
+  "31": {
+    "scan": "31",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.00013,
+    "red_regions": [
+      {
+        "x": 985,
+        "y": 1810,
+        "w": 64,
+        "h": 99,
+        "area": 5587,
+        "cx": 1016.43,
+        "cy": 1859.02
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 436699,
+      "sha256_prefix": "861037ea304b4d3b",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_31.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.091482,
+      "mean_intensity": 20.931
+    }
+  },
+  "32": {
+    "scan": "32",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.008169,
+    "red_regions": [
+      {
+        "x": 905,
+        "y": 666,
+        "w": 586,
+        "h": 128,
+        "area": 62625,
+        "cx": 1194.51,
+        "cy": 728.76
+      },
+      {
+        "x": 900,
+        "y": 1009,
+        "w": 261,
+        "h": 93,
+        "area": 20723,
+        "cx": 1028.56,
+        "cy": 1053.15
+      },
+      {
+        "x": 589,
+        "y": 1724,
+        "w": 173,
+        "h": 511,
+        "area": 41060,
+        "cx": 637.61,
+        "cy": 1959.84
+      },
+      {
+        "x": 749,
+        "y": 1728,
+        "w": 583,
+        "h": 129,
+        "area": 64177,
+        "cx": 1038.7,
+        "cy": 1793.26
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 512272,
+      "sha256_prefix": "5543cfce96493b86",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_32.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.125122,
+      "mean_intensity": 21.127
+    }
+  },
+  "33": {
+    "scan": "33",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 550563,
+      "sha256_prefix": "39780578c48d3183",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_33.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.110093,
+      "mean_intensity": 26.176
+    }
+  },
+  "34": {
+    "scan": "34",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 541530,
+      "sha256_prefix": "f123b66eefa1b440",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_34.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.085693,
+      "mean_intensity": 21.65
+    }
+  },
+  "35": {
+    "scan": "35",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 541718,
+      "sha256_prefix": "90fa414c464e8643",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_35.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.093969,
+      "mean_intensity": 23.757
+    }
+  },
+  "36": {
+    "scan": "36",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 540260,
+      "sha256_prefix": "b57ec6b12cb9a505",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_36.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.098536,
+      "mean_intensity": 24.884
+    }
+  },
+  "37": {
+    "scan": "37",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 535883,
+      "sha256_prefix": "1ceef52570621785",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_37.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.097159,
+      "mean_intensity": 24.476
+    }
+  },
+  "38": {
+    "scan": "38",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 550964,
+      "sha256_prefix": "c453ad16212b335a",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_38.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.098689,
+      "mean_intensity": 24.909
+    }
+  },
+  "39": {
+    "scan": "39",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.000129,
+    "red_regions": [
+      {
+        "x": 1619,
+        "y": 1693,
+        "w": 62,
+        "h": 100,
+        "area": 5495,
+        "cx": 1649.5,
+        "cy": 1742.3
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 512143,
+      "sha256_prefix": "e232eb4649f89125",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_39.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.166408,
+      "mean_intensity": 29.682
+    }
+  },
+  "40": {
+    "scan": "40",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0078,
+    "red_regions": [
+      {
+        "x": 589,
+        "y": 1149,
+        "w": 254,
+        "h": 511,
+        "area": 63515,
+        "cx": 693.75,
+        "cy": 1422.38
+      },
+      {
+        "x": 836,
+        "y": 1153,
+        "w": 748,
+        "h": 129,
+        "area": 84826,
+        "cx": 1204.58,
+        "cy": 1217.06
+      }
+    ],
+    "dot_candidates": [
+      {
+        "cx": 992.5,
+        "cy": 507.36,
+        "x": 958,
+        "y": 473,
+        "w": 70,
+        "h": 70,
+        "area": 3560,
+        "fill": 0.727
+      },
+      {
+        "cx": 1479.26,
+        "cy": 546.5,
+        "x": 1445,
+        "y": 512,
+        "w": 70,
+        "h": 70,
+        "area": 3370,
+        "fill": 0.688
+      },
+      {
+        "cx": 796.94,
+        "cy": 568.23,
+        "x": 763,
+        "y": 534,
+        "w": 69,
+        "h": 70,
+        "area": 3542,
+        "fill": 0.733
+      },
+      {
+        "cx": 1527.15,
+        "cy": 737.94,
+        "x": 1493,
+        "y": 704,
+        "w": 70,
+        "h": 69,
+        "area": 3406,
+        "fill": 0.705
+      },
+      {
+        "cx": 1296.93,
+        "cy": 807.21,
+        "x": 1263,
+        "y": 773,
+        "w": 69,
+        "h": 70,
+        "area": 3415,
+        "fill": 0.707
+      }
+    ],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 484095,
+      "sha256_prefix": "d31a23cb3a2e50b5",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_40.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.131768,
+      "mean_intensity": 30.209
+    }
+  },
+  "41": {
+    "scan": "41",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 654761,
+      "sha256_prefix": "62148ef272d17bce",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_41.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.140436,
+      "mean_intensity": 29.173
+    }
+  },
+  "42": {
+    "scan": "42",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 643754,
+      "sha256_prefix": "a7d6e597debff4f7",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_42.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.157911,
+      "mean_intensity": 33.623
+    }
+  },
+  "43": {
+    "scan": "43",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.000121,
+    "red_regions": [
+      {
+        "x": 1623,
+        "y": 2752,
+        "w": 63,
+        "h": 99,
+        "area": 5483,
+        "cx": 1654.01,
+        "cy": 2800.8
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 677224,
+      "sha256_prefix": "ed88f5fcdca3d1f8",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_43.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.153103,
+      "mean_intensity": 32.368
+    }
+  },
+  "44": {
+    "scan": "44",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.010316,
+    "red_regions": [
+      {
+        "x": 589,
+        "y": 906,
+        "w": 254,
+        "h": 510,
+        "area": 85294,
+        "cx": 715.53,
+        "cy": 1144.41
+      },
+      {
+        "x": 846,
+        "y": 910,
+        "w": 888,
+        "h": 128,
+        "area": 99055,
+        "cx": 1278.94,
+        "cy": 973.83
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 580041,
+      "sha256_prefix": "c92c972f41dd038e",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_44.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.149952,
+      "mean_intensity": 34.732
+    }
+  },
+  "45": {
+    "scan": "45",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 542267,
+      "sha256_prefix": "318bb587f4dcab11",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_45.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.115589,
+      "mean_intensity": 27.529
+    }
+  },
+  "46": {
+    "scan": "46",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 546105,
+      "sha256_prefix": "6f769f266865ddb3",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_46.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.114722,
+      "mean_intensity": 27.31
+    }
+  },
+  "47": {
+    "scan": "47",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 539780,
+      "sha256_prefix": "701b66d1fe98f730",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_47.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.116406,
+      "mean_intensity": 27.737
+    }
+  },
+  "48": {
+    "scan": "48",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 531046,
+      "sha256_prefix": "0cb60ca12b1bf5f9",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_48.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.116297,
+      "mean_intensity": 27.709
+    }
+  },
+  "49": {
+    "scan": "49",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.000131,
+    "red_regions": [
+      {
+        "x": 918,
+        "y": 1622,
+        "w": 62,
+        "h": 99,
+        "area": 5462,
+        "cx": 948.5,
+        "cy": 1671.03
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 362637,
+      "sha256_prefix": "c0f778187a8e9ddb",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_49.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.139593,
+      "mean_intensity": 22.94
+    }
+  },
+  "50": {
+    "scan": "50",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.01527,
+    "red_regions": [
+      {
+        "x": 589,
+        "y": 660,
+        "w": 254,
+        "h": 512,
+        "area": 87280,
+        "cx": 715.51,
+        "cy": 904.26
+      },
+      {
+        "x": 909,
+        "y": 666,
+        "w": 410,
+        "h": 128,
+        "area": 45295,
+        "cx": 1122.49,
+        "cy": 729.01
+      },
+      {
+        "x": 846,
+        "y": 668,
+        "w": 78,
+        "h": 124,
+        "area": 5598,
+        "cx": 881.73,
+        "cy": 729.61
+      },
+      {
+        "x": 1435,
+        "y": 1433,
+        "w": 63,
+        "h": 100,
+        "area": 5545,
+        "cx": 1466.0,
+        "cy": 1482.29
+      },
+      {
+        "x": 590,
+        "y": 1901,
+        "w": 602,
+        "h": 512,
+        "area": 113066,
+        "cx": 812.07,
+        "cy": 2093.02
+      }
+    ],
+    "dot_candidates": [
+      {
+        "cx": 766.22,
+        "cy": 1743.93,
+        "x": 732,
+        "y": 1710,
+        "w": 70,
+        "h": 69,
+        "area": 3407,
+        "fill": 0.705
+      },
+      {
+        "cx": 1183.85,
+        "cy": 1743.94,
+        "x": 1149,
+        "y": 1710,
+        "w": 70,
+        "h": 69,
+        "area": 3406,
+        "fill": 0.705
+      },
+      {
+        "cx": 1662.0,
+        "cy": 1743.94,
+        "x": 1628,
+        "y": 1710,
+        "w": 69,
+        "h": 69,
+        "area": 3405,
+        "fill": 0.715
+      }
+    ],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 525652,
+      "sha256_prefix": "13ff4c8d8ab93403",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_50.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.126582,
+      "mean_intensity": 27.979
+    }
+  },
+  "51": {
+    "scan": "51",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 555050,
+      "sha256_prefix": "6f1b4c04b64ee54c",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_51.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.133223,
+      "mean_intensity": 31.339
+    }
+  },
+  "52": {
+    "scan": "52",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 574580,
+      "sha256_prefix": "d713dd913d9b835a",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_52.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.128303,
+      "mean_intensity": 30.577
+    }
+  },
+  "53": {
+    "scan": "53",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.000228,
+    "red_regions": [
+      {
+        "x": 962,
+        "y": 1445,
+        "w": 63,
+        "h": 75,
+        "area": 4390,
+        "cx": 992.99,
+        "cy": 1482.21
+      },
+      {
+        "x": 607,
+        "y": 1686,
+        "w": 50,
+        "h": 106,
+        "area": 4045,
+        "cx": 636.97,
+        "cy": 1735.15
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 511099,
+      "sha256_prefix": "3b54a31a9e796e2c",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_53.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.133239,
+      "mean_intensity": 28.341
+    }
+  },
+  "54": {
+    "scan": "54",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.000729,
+    "red_regions": [
+      {
+        "x": 593,
+        "y": 687,
+        "w": 84,
+        "h": 108,
+        "area": 7051,
+        "cx": 637.14,
+        "cy": 741.42
+      },
+      {
+        "x": 595,
+        "y": 1531,
+        "w": 80,
+        "h": 110,
+        "area": 7070,
+        "cx": 637.6,
+        "cy": 1585.92
+      },
+      {
+        "x": 589,
+        "y": 2561,
+        "w": 93,
+        "h": 111,
+        "area": 6309,
+        "cx": 640.9,
+        "cy": 2622.34
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 503830,
+      "sha256_prefix": "cee96d7e71b7de4d",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_54.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.133128,
+      "mean_intensity": 31.021
+    }
+  },
+  "55": {
+    "scan": "55",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.000334,
+    "red_regions": [
+      {
+        "x": 590,
+        "y": 1309,
+        "w": 87,
+        "h": 108,
+        "area": 6929,
+        "cx": 637.49,
+        "cy": 1363.92
+      },
+      {
+        "x": 589,
+        "y": 2534,
+        "w": 62,
+        "h": 74,
+        "area": 4302,
+        "cx": 619.51,
+        "cy": 2570.5
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 519224,
+      "sha256_prefix": "aec1898f599f5726",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_55.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.137892,
+      "mean_intensity": 26.839
+    }
+  },
+  "56": {
+    "scan": "56",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.006977,
+    "red_regions": [
+      {
+        "x": 825,
+        "y": 1622,
+        "w": 64,
+        "h": 99,
+        "area": 5585,
+        "cx": 856.43,
+        "cy": 1671.01
+      },
+      {
+        "x": 589,
+        "y": 1845,
+        "w": 407,
+        "h": 512,
+        "area": 98026,
+        "cx": 748.61,
+        "cy": 2070.84
+      },
+      {
+        "x": 1528,
+        "y": 2807,
+        "w": 63,
+        "h": 99,
+        "area": 5537,
+        "cx": 1558.93,
+        "cy": 2855.97
+      }
+    ],
+    "dot_candidates": [
+      {
+        "cx": 1297.5,
+        "cy": 1693.0,
+        "x": 1282,
+        "y": 1677,
+        "w": 32,
+        "h": 33,
+        "area": 752,
+        "fill": 0.712
+      },
+      {
+        "cx": 1493.5,
+        "cy": 1693.0,
+        "x": 1478,
+        "y": 1677,
+        "w": 32,
+        "h": 33,
+        "area": 752,
+        "fill": 0.712
+      },
+      {
+        "cx": 1718.01,
+        "cy": 1693.0,
+        "x": 1702,
+        "y": 1677,
+        "w": 33,
+        "h": 33,
+        "area": 781,
+        "fill": 0.717
+      }
+    ],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 541379,
+      "sha256_prefix": "d1b7ea5a6ffb7970",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_56.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.087068,
+      "mean_intensity": 20.241
+    }
+  },
+  "57": {
+    "scan": "57",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.005577,
+    "red_regions": [
+      {
+        "x": 589,
+        "y": 660,
+        "w": 565,
+        "h": 512,
+        "area": 97059,
+        "cx": 791.62,
+        "cy": 802.49
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 746355,
+      "sha256_prefix": "3f5af995b39f94f2",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0,
+    "alternate_diff": {
+      "file": "DIFF_57.png",
+      "size": [
+        2400,
+        3600
+      ],
+      "nonzero_fraction": 0.115619,
+      "mean_intensity": 26.307
+    }
+  },
+  "58": {
+    "scan": "58",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 785555,
+      "sha256_prefix": "134052dd794a7d11",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "59": {
+    "scan": "59",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 788795,
+      "sha256_prefix": "e523427112ec6259",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "60": {
+    "scan": "60",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 792166,
+      "sha256_prefix": "dc4cf22565ccabb2",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "61": {
+    "scan": "61",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 796475,
+      "sha256_prefix": "463cf95229ccb6ae",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "62": {
+    "scan": "62",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 772704,
+      "sha256_prefix": "898b614af5473937",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "63": {
+    "scan": "63",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 782516,
+      "sha256_prefix": "05538b8ebf9ed2a5",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "64": {
+    "scan": "64",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 792027,
+      "sha256_prefix": "08ed86be5561c09c",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "65": {
+    "scan": "65",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 803285,
+      "sha256_prefix": "341da69e9d579528",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "66": {
+    "scan": "66",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0001,
+    "red_regions": [
+      {
+        "x": 1679,
+        "y": 1069,
+        "w": 63,
+        "h": 75,
+        "area": 4390,
+        "cx": 1710.01,
+        "cy": 1106.21
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 651504,
+      "sha256_prefix": "aa3f89156756edf8",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "67": {
+    "scan": "67",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 581983,
+      "sha256_prefix": "bd6d4a3678fa3719",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "68": {
+    "scan": "68",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 661727,
+      "sha256_prefix": "2b9d60f62b2bc65d",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "69": {
+    "scan": "69",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.0,
+    "red_regions": [],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 792979,
+      "sha256_prefix": "d34a38f51759284f",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 1,
+        "SOF0": 1,
+        "0xFFC4": 2,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "70": {
+    "scan": "70",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.011694,
+    "red_regions": [
+      {
+        "x": 1708,
+        "y": 1643,
+        "w": 73,
+        "h": 128,
+        "area": 5456,
+        "cx": 1744.05,
+        "cy": 1699.34
+      },
+      {
+        "x": 589,
+        "y": 1867,
+        "w": 981,
+        "h": 128,
+        "area": 112633,
+        "cx": 1085.08,
+        "cy": 1930.42
+      },
+      {
+        "x": 1553,
+        "y": 1867,
+        "w": 183,
+        "h": 128,
+        "area": 16046,
+        "cx": 1644.69,
+        "cy": 1926.62
+      },
+      {
+        "x": 588,
+        "y": 2055,
+        "w": 1222,
+        "h": 129,
+        "area": 132051,
+        "cx": 1201.72,
+        "cy": 2118.61
+      },
+      {
+        "x": 589,
+        "y": 2243,
+        "w": 285,
+        "h": 129,
+        "area": 29432,
+        "cx": 732.82,
+        "cy": 2308.79
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 753790,
+      "sha256_prefix": "4ec7293ba72bd523",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "71": {
+    "scan": "71",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.005834,
+    "red_regions": [
+      {
+        "x": 589,
+        "y": 906,
+        "w": 470,
+        "h": 510,
+        "area": 84332,
+        "cx": 751.94,
+        "cy": 1071.77
+      },
+      {
+        "x": 1040,
+        "y": 910,
+        "w": 205,
+        "h": 128,
+        "area": 20599,
+        "cx": 1146.68,
+        "cy": 970.88
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 774295,
+      "sha256_prefix": "dbc2cfca46a15068",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "72": {
+    "scan": "72",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.000134,
+    "red_regions": [
+      {
+        "x": 1022,
+        "y": 1245,
+        "w": 64,
+        "h": 100,
+        "area": 5623,
+        "cx": 1053.43,
+        "cy": 1294.28
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 614928,
+      "sha256_prefix": "a80191592add93a8",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "73": {
+    "scan": "73",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.004824,
+    "red_regions": [
+      {
+        "x": 589,
+        "y": 662,
+        "w": 173,
+        "h": 511,
+        "area": 50347,
+        "cx": 648.77,
+        "cy": 903.46
+      },
+      {
+        "x": 759,
+        "y": 666,
+        "w": 256,
+        "h": 128,
+        "area": 26912,
+        "cx": 889.52,
+        "cy": 731.22
+      },
+      {
+        "x": 1042,
+        "y": 1069,
+        "w": 63,
+        "h": 75,
+        "area": 4390,
+        "cx": 1072.99,
+        "cy": 1106.21
+      },
+      {
+        "x": 1546,
+        "y": 2085,
+        "w": 63,
+        "h": 99,
+        "area": 5507,
+        "cx": 1577.07,
+        "cy": 2133.8
+      }
+    ],
+    "dot_candidates": [
+      {
+        "cx": 1103.93,
+        "cy": 2447.22,
+        "x": 1070,
+        "y": 2413,
+        "w": 69,
+        "h": 70,
+        "area": 3407,
+        "fill": 0.705
+      },
+      {
+        "cx": 873.27,
+        "cy": 2517.0,
+        "x": 839,
+        "y": 2483,
+        "w": 70,
+        "h": 69,
+        "area": 3408,
+        "fill": 0.706
+      },
+      {
+        "cx": 1603.93,
+        "cy": 2686.5,
+        "x": 1570,
+        "y": 2652,
+        "w": 69,
+        "h": 70,
+        "area": 3532,
+        "fill": 0.731
+      },
+      {
+        "cx": 921.15,
+        "cy": 2708.06,
+        "x": 887,
+        "y": 2674,
+        "w": 70,
+        "h": 69,
+        "area": 3406,
+        "fill": 0.705
+      },
+      {
+        "cx": 1408.07,
+        "cy": 2747.28,
+        "x": 1374,
+        "y": 2713,
+        "w": 69,
+        "h": 70,
+        "area": 3551,
+        "fill": 0.735
+      }
+    ],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 389813,
+      "sha256_prefix": "a4c1c9ae1246c319",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  },
+  "74": {
+    "scan": "74",
+    "image_size": [
+      2400,
+      3600
+    ],
+    "red_pixel_fraction": 0.008438,
+    "red_regions": [
+      {
+        "x": 589,
+        "y": 908,
+        "w": 602,
+        "h": 619,
+        "area": 126244,
+        "cx": 792.2,
+        "cy": 1148.36
+      },
+      {
+        "x": 1631,
+        "y": 1733,
+        "w": 94,
+        "h": 99,
+        "area": 8498,
+        "cx": 1677.49,
+        "cy": 1781.85
+      }
+    ],
+    "dot_candidates": [],
+    "jpeg_meta": {
+      "format": "JPEG",
+      "file_size": 318076,
+      "sha256_prefix": "1dabc100ddbf1fc4",
+      "exif_count": 0,
+      "dpi": [
+        400.0,
+        400.0
+      ],
+      "jfif_version": [
+        1,
+        1
+      ],
+      "icc_profile_bytes": 2576,
+      "markers": {
+        "APP0": 1,
+        "APP2": 1,
+        "0xFFDB": 2,
+        "SOF0": 1,
+        "0xFFC4": 4,
+        "SOS": 1
+      },
+      "comments": []
+    },
+    "trailing_bytes": 0
+  }
+}

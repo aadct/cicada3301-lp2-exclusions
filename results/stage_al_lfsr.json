@@ -1,0 +1,544 @@
+{
+  "stage": "stage_al_lfsr",
+  "status": "COMPLETED",
+  "controls": {
+    "valid": true,
+    "positive_passed": true,
+    "negative_passed": true,
+    "details": {
+      "exact_check_max_err": 1.3655743202889425e-14,
+      "exact_checks": [
+        {
+          "taps": [
+            7
+          ],
+          "mode": "sub",
+          "expected": -4.408876254306526,
+          "got": -4.408876254306525,
+          "err": 8.881784197001252e-16
+        },
+        {
+          "taps": [
+            7
+          ],
+          "mode": "beaufort",
+          "expected": -4.754763660580757,
+          "got": -4.754763660580757,
+          "err": 0.0
+        },
+        {
+          "taps": [
+            3,
+            5
+          ],
+          "mode": "sub",
+          "expected": -2.567056759652061,
+          "got": -2.5670567596520604,
+          "err": 4.440892098500626e-16
+        },
+        {
+          "taps": [
+            3,
+            5
+          ],
+          "mode": "beaufort",
+          "expected": -1.712460459295087,
+          "got": -1.7124604592950863,
+          "err": 6.661338147750939e-16
+        },
+        {
+          "taps": [
+            2,
+            11,
+            17
+          ],
+          "mode": "sub",
+          "expected": -0.5985191039439371,
+          "got": -0.5985191039439235,
+          "err": 1.3655743202889425e-14
+        },
+        {
+          "taps": [
+            2,
+            11,
+            17
+          ],
+          "mode": "beaufort",
+          "expected": 0.10866821550406507,
+          "got": 0.10866821550407327,
+          "err": 8.201772594418344e-15
+        }
+      ],
+      "positive_controls": [
+        {
+          "taps": [
+            7
+          ],
+          "passed": true,
+          "log_lr": 31.884531077067756,
+          "max_log_lr": 31.884531077067756,
+          "decision": "FIRE",
+          "runes_used": 176
+        },
+        {
+          "taps": [
+            3,
+            5
+          ],
+          "passed": true,
+          "log_lr": 30.768988046623715,
+          "max_log_lr": 30.768988046623715,
+          "decision": "FIRE",
+          "runes_used": 368
+        },
+        {
+          "taps": [
+            5,
+            13,
+            19
+          ],
+          "passed": true,
+          "log_lr": 31.467955010155553,
+          "max_log_lr": 32.227131756411424,
+          "decision": "FIRE",
+          "runes_used": 176
+        }
+      ],
+      "negative_controls": [
+        {
+          "name": "uniform_null",
+          "passed": true,
+          "log_lr": -10.2030308378845,
+          "max_log_lr": 5.524923406268755,
+          "decision": "EXCLUDE",
+          "runes_used": 336
+        },
+        {
+          "name": "anti_doublet_null",
+          "passed": true,
+          "log_lr": -10.424518464682851,
+          "max_log_lr": 2.773168223557722,
+          "decision": "EXCLUDE",
+          "runes_used": 336
+        }
+      ]
+    }
+  },
+  "trials": 390208,
+  "best_score": 12.557177,
+  "threshold": 30.0,
+  "hits": [],
+  "findings": {
+    "order_1_taps": 28,
+    "order_2_taps": 812,
+    "order_3_taps": 23548,
+    "total_tap_vectors": 24388,
+    "sections_tested": [
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "modes": [
+      "sub",
+      "beaufort"
+    ],
+    "eps": 0.03,
+    "exact_check_max_err": 1.3655743202889425e-14,
+    "fire_count": 0,
+    "exclude_count": 390207,
+    "inconclusive_count": 1,
+    "double_rechecked_count": 815,
+    "best_log_lr": -9.064267,
+    "best_max_log_lr": 12.557177,
+    "mean_rune_fraction_by_order": {
+      "1": 0.053018,
+      "2": 0.100078,
+      "3": 0.158799
+    },
+    "top_candidates": [
+      {
+        "section": 13,
+        "order": 3,
+        "taps": [
+          20,
+          11,
+          1
+        ],
+        "mode": "sub",
+        "decision": "EXCLUDE",
+        "runes_used": 560,
+        "reverified_double": true,
+        "log_lr": -10.84255,
+        "max_log_lr": 12.557177
+      },
+      {
+        "section": 15,
+        "order": 3,
+        "taps": [
+          10,
+          26,
+          11
+        ],
+        "mode": "beaufort",
+        "decision": "EXCLUDE",
+        "runes_used": 704,
+        "reverified_double": true,
+        "log_lr": -10.117647,
+        "max_log_lr": 12.131104
+      },
+      {
+        "section": 8,
+        "order": 3,
+        "taps": [
+          23,
+          28,
+          18
+        ],
+        "mode": "sub",
+        "decision": "EXCLUDE",
+        "runes_used": 504,
+        "reverified_double": true,
+        "log_lr": -10.211337,
+        "max_log_lr": 10.657176
+      },
+      {
+        "section": 12,
+        "order": 3,
+        "taps": [
+          7,
+          3,
+          11
+        ],
+        "mode": "beaufort",
+        "decision": "EXCLUDE",
+        "runes_used": 584,
+        "reverified_double": true,
+        "log_lr": -10.290789,
+        "max_log_lr": 10.556641
+      },
+      {
+        "section": 9,
+        "order": 3,
+        "taps": [
+          6,
+          28,
+          11
+        ],
+        "mode": "beaufort",
+        "decision": "EXCLUDE",
+        "runes_used": 512,
+        "reverified_double": true,
+        "log_lr": -10.155997,
+        "max_log_lr": 10.505488
+      },
+      {
+        "section": 11,
+        "order": 3,
+        "taps": [
+          8,
+          7,
+          20
+        ],
+        "mode": "sub",
+        "decision": "EXCLUDE",
+        "runes_used": 536,
+        "reverified_double": true,
+        "log_lr": -10.230589,
+        "max_log_lr": 10.450049
+      },
+      {
+        "section": 14,
+        "order": 3,
+        "taps": [
+          8,
+          17,
+          18
+        ],
+        "mode": "sub",
+        "decision": "EXCLUDE",
+        "runes_used": 440,
+        "reverified_double": true,
+        "log_lr": -10.06603,
+        "max_log_lr": 10.300227
+      },
+      {
+        "section": 9,
+        "order": 3,
+        "taps": [
+          9,
+          25,
+          2
+        ],
+        "mode": "sub",
+        "decision": "EXCLUDE",
+        "runes_used": 544,
+        "reverified_double": true,
+        "log_lr": -10.177242,
+        "max_log_lr": 10.080034
+      },
+      {
+        "section": 8,
+        "order": 3,
+        "taps": [
+          23,
+          18,
+          1
+        ],
+        "mode": "sub",
+        "decision": "EXCLUDE",
+        "runes_used": 456,
+        "reverified_double": true,
+        "log_lr": -10.557585,
+        "max_log_lr": 10.016673
+      },
+      {
+        "section": 15,
+        "order": 3,
+        "taps": [
+          22,
+          6,
+          11
+        ],
+        "mode": "sub",
+        "decision": "EXCLUDE",
+        "runes_used": 416,
+        "reverified_double": true,
+        "log_lr": -10.191244,
+        "max_log_lr": 9.845988
+      },
+      {
+        "section": 7,
+        "order": 3,
+        "taps": [
+          22,
+          8,
+          1
+        ],
+        "mode": "sub",
+        "decision": "EXCLUDE",
+        "runes_used": 584,
+        "reverified_double": true,
+        "log_lr": -10.268305,
+        "max_log_lr": 9.560265
+      },
+      {
+        "section": 9,
+        "order": 3,
+        "taps": [
+          23,
+          11,
+          11
+        ],
+        "mode": "sub",
+        "decision": "EXCLUDE",
+        "runes_used": 432,
+        "reverified_double": true,
+        "log_lr": -10.710182,
+        "max_log_lr": 9.486009
+      },
+      {
+        "section": 14,
+        "order": 3,
+        "taps": [
+          6,
+          27,
+          7
+        ],
+        "mode": "sub",
+        "decision": "EXCLUDE",
+        "runes_used": 448,
+        "reverified_double": true,
+        "log_lr": -10.807323,
+        "max_log_lr": 9.465917
+      },
+      {
+        "section": 13,
+        "order": 3,
+        "taps": [
+          10,
+          0,
+          22
+        ],
+        "mode": "sub",
+        "decision": "EXCLUDE",
+        "runes_used": 504,
+        "reverified_double": true,
+        "log_lr": -10.382815,
+        "max_log_lr": 9.422244
+      },
+      {
+        "section": 15,
+        "order": 3,
+        "taps": [
+          4,
+          12,
+          26
+        ],
+        "mode": "sub",
+        "decision": "EXCLUDE",
+        "runes_used": 536,
+        "reverified_double": true,
+        "log_lr": -10.514548,
+        "max_log_lr": 9.392855
+      },
+      {
+        "section": 11,
+        "order": 3,
+        "taps": [
+          24,
+          27,
+          16
+        ],
+        "mode": "beaufort",
+        "decision": "EXCLUDE",
+        "runes_used": 528,
+        "reverified_double": true,
+        "log_lr": -10.448312,
+        "max_log_lr": 9.253366
+      },
+      {
+        "section": 12,
+        "order": 3,
+        "taps": [
+          10,
+          9,
+          11
+        ],
+        "mode": "beaufort",
+        "decision": "EXCLUDE",
+        "runes_used": 408,
+        "reverified_double": true,
+        "log_lr": -10.795874,
+        "max_log_lr": 9.225786
+      },
+      {
+        "section": 14,
+        "order": 3,
+        "taps": [
+          1,
+          24,
+          6
+        ],
+        "mode": "sub",
+        "decision": "EXCLUDE",
+        "runes_used": 392,
+        "reverified_double": true,
+        "log_lr": -10.145969,
+        "max_log_lr": 9.215079
+      },
+      {
+        "section": 7,
+        "order": 3,
+        "taps": [
+          2,
+          10,
+          15
+        ],
+        "mode": "sub",
+        "decision": "EXCLUDE",
+        "runes_used": 392,
+        "reverified_double": true,
+        "log_lr": -10.452213,
+        "max_log_lr": 9.170139
+      },
+      {
+        "section": 7,
+        "order": 3,
+        "taps": [
+          7,
+          1,
+          6
+        ],
+        "mode": "beaufort",
+        "decision": "EXCLUDE",
+        "runes_used": 472,
+        "reverified_double": true,
+        "log_lr": -10.391698,
+        "max_log_lr": 9.074671
+      },
+      {
+        "section": 7,
+        "order": 3,
+        "taps": [
+          0,
+          27,
+          15
+        ],
+        "mode": "beaufort",
+        "decision": "EXCLUDE",
+        "runes_used": 480,
+        "reverified_double": true,
+        "log_lr": -10.157113,
+        "max_log_lr": 9.023458
+      },
+      {
+        "section": 11,
+        "order": 3,
+        "taps": [
+          27,
+          18,
+          7
+        ],
+        "mode": "beaufort",
+        "decision": "EXCLUDE",
+        "runes_used": 448,
+        "reverified_double": true,
+        "log_lr": -10.060641,
+        "max_log_lr": 9.005634
+      },
+      {
+        "section": 13,
+        "order": 3,
+        "taps": [
+          13,
+          18,
+          9
+        ],
+        "mode": "beaufort",
+        "decision": "EXCLUDE",
+        "runes_used": 544,
+        "reverified_double": true,
+        "log_lr": -10.483455,
+        "max_log_lr": 9.003781
+      },
+      {
+        "section": 11,
+        "order": 3,
+        "taps": [
+          3,
+          24,
+          4
+        ],
+        "mode": "beaufort",
+        "decision": "EXCLUDE",
+        "runes_used": 416,
+        "reverified_double": true,
+        "log_lr": -10.086152,
+        "max_log_lr": 8.962371
+      },
+      {
+        "section": 9,
+        "order": 3,
+        "taps": [
+          15,
+          28,
+          12
+        ],
+        "mode": "beaufort",
+        "decision": "EXCLUDE",
+        "runes_used": 504,
+        "reverified_double": true,
+        "log_lr": -10.883709,
+        "max_log_lr": 8.911998
+      }
+    ],
+    "verified_hits": [],
+    "quick": false
+  },
+  "elapsed_sec": 227.106
+}
