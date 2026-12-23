@@ -1,4 +1,10 @@
-"""Stage CA Split-Aware Null Suite — strictly follows PREREG_CA_SPLIT_NULL.md (commit f5d1b4d)."""
+"""Stage CA Split-Aware Null Suite — follows PREREG_CA_SPLIT_NULL.md (commit f5d1892).
+
+Note: earlier commit b96742d cited `f5d1b4d` (pre-rebase hash typo); the pushed
+preregistration commit is `f5d1892`. Also, "segments 7..15" in this corpus are
+Wulfic's 9 logical LP2 sections spanning all 2,896 words / 12,956 runes across
+all 55 unsolved book pages (0..49, 51..55), NOT book pages 7..15.
+"""
 
 from __future__ import annotations
 
@@ -29,7 +35,7 @@ BASE_SEED = 20261222
 N_PERMS = 20000
 Q_SUPPRESS = 0.8075
 P0 = 1.0 / ALPH
-PREREG_COMMIT = "f5d1b4d"
+PREREG_COMMIT = "f5d1892"
 SPLIT_NULL_ALPHA = 0.005
 LE_ALPHA = 0.01
 

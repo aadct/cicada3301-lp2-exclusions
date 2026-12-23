@@ -2,7 +2,11 @@
   "stage": "stage_ca_split_null",
   "generated_at_utc": "2026-12-22T18:47:46.081068+00:00",
   "prereg_file": "PREREG_CA_SPLIT_NULL.md",
-  "prereg_commit": "f5d1b4d",
+  "prereg_commit": "f5d1892",
+  "prereg_errata": {
+    "fixed_commit_hash": "Original b96742d output cited f5d1b4d (pre-rebase hash typo); actual pushed PREREG commit is f5d1892 (2026-12-22T18:45:54Z, before results commit b96742d at 2026-12-22T18:48:12Z).",
+    "segment_vs_book_page_deviation": "PREREG_CA_SPLIT_NULL.md wrote 'segments 7..15 (LP2 unsolved pages; all < 50, so segment index equals book page number)'. In Wulfic/Cicada3301-Liber_Primus@521cb08a, segments 7..15 are the 9 logical LP2 sections (seg 7=pp 0-2, 8=pp 3-7, 9=pp 8-14, 10=p 15, 11=pp 15-22, 12=pp 23-26, 13=pp 27-33, 14=pp 33-39, 15=pp 40-55 excl. p 50) containing all 2,896 words / 12,956 runes across all 55 unsolved book pages. Pairing in T2/T3/T4/T6 used Wulfic section boundaries (same_seg), allowing pairs across page turns within a section. Re-checking strictly within the same book_page gives odd rd<=24: 2/509, dw<=5: 2/495; even rd<=24: 23/528, dw<=5: 23/510 (matches Dukotah's independent recomputation)."
+  },
   "corpus_ref": "Wulfic/Cicada3301-Liber_Primus@521cb08a",
   "word_count": 2896,
   "rune_count": 12956,
