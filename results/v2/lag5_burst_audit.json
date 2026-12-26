@@ -1,0 +1,136 @@
+{
+  "status": "open_exploratory_anomaly",
+  "prereg_status": "post-hoc",
+  "note": "Does not prove decryption impossibility or establish a cipher break; constrains admissible equality-preserving lag=5 mechanisms.",
+  "n_words": 2896,
+  "n_runes": 12956,
+  "within_word_lags_2_10": {
+    "2": {
+      "match": "252/7247",
+      "match_rate": 0.03477,
+      "burst": "5/169",
+      "burst_rate": 0.02959,
+      "burst_p_vs_1_29": 0.6957
+    },
+    "3": {
+      "match": "181/4882",
+      "match_rate": 0.03707,
+      "burst": "7/110",
+      "burst_rate": 0.06364,
+      "burst_p_vs_1_29": 0.08663
+    },
+    "4": {
+      "match": "131/3237",
+      "match_rate": 0.04047,
+      "burst": "4/87",
+      "burst_rate": 0.04598,
+      "burst_p_vs_1_29": 0.3527
+    },
+    "5": {
+      "match": "104/2105",
+      "match_rate": 0.04941,
+      "burst": "9/67",
+      "burst_rate": 0.13433,
+      "burst_p_vs_1_29": 0.0004825
+    },
+    "6": {
+      "match": "32/1290",
+      "match_rate": 0.02481,
+      "burst": "0/17",
+      "burst_rate": 0.0,
+      "burst_p_vs_1_29": 1.0
+    },
+    "7": {
+      "match": "30/731",
+      "match_rate": 0.04104,
+      "burst": "1/13",
+      "burst_rate": 0.07692,
+      "burst_p_vs_1_29": 0.3663
+    },
+    "8": {
+      "match": "10/388",
+      "match_rate": 0.02577,
+      "burst": "0/7",
+      "burst_rate": 0.0,
+      "burst_p_vs_1_29": 1.0
+    },
+    "9": {
+      "match": "5/201",
+      "match_rate": 0.02488,
+      "burst": "0/2",
+      "burst_rate": 0.0,
+      "burst_p_vs_1_29": 1.0
+    },
+    "10": {
+      "match": "2/92",
+      "match_rate": 0.02174,
+      "burst": "0/2",
+      "burst_rate": 0.0,
+      "burst_p_vs_1_29": 1.0
+    }
+  },
+  "lag5_burst_split": {
+    "all": {
+      "frac": "9/67",
+      "rate": 0.13433,
+      "p_vs_1_29": 0.0004825
+    },
+    "even": {
+      "frac": "6/48",
+      "rate": 0.125,
+      "p_vs_1_29": 0.005957
+    },
+    "odd": {
+      "frac": "3/19",
+      "rate": 0.15789,
+      "p_vs_1_29": 0.02628
+    },
+    "all_excl_w2722": {
+      "frac": "7/65",
+      "rate": 0.10769,
+      "p_vs_1_29": 0.007021
+    },
+    "even_excl_w2722": {
+      "frac": "4/46",
+      "rate": 0.08696,
+      "p_vs_1_29": 0.07352
+    },
+    "cross_word": {
+      "frac": "19/375",
+      "rate": 0.05067,
+      "p_vs_1_29": 0.06371
+    }
+  },
+  "word_level_ge1_hit": {
+    "even": "65/396 (0.1641)",
+    "odd": "28/419 (0.0668)",
+    "z": 4.367,
+    "p_2sided": 1.258e-05
+  },
+  "within_even_sum4_test": {
+    "m4_0": "47/564 (0.0833)",
+    "m4_2": "26/518 (0.0502)",
+    "z": 2.171,
+    "p_2sided": 0.02993
+  },
+  "even_p5_key_tests": {
+    "d5_nz_n": 981,
+    "d5_nz_chi2_27": 19.15,
+    "r5_nz_n": 925,
+    "r5_nz_chi2_26": 33.78
+  },
+  "lp1_runeglish_ref": {
+    "lag5_match": "31/392 (0.0791)",
+    "lag5_burst": "0/10 (0.0000)"
+  },
+  "emerson_runeglish_ref": {
+    "lag5_match": "4019/63979 (0.0628)",
+    "lag5_burst": "283/2562 (0.1105)",
+    "d5_nz_mean": 87.66,
+    "d5_nz_std": 17.96,
+    "lp2_vs_emerson_d5_z": -3.81,
+    "r5_nz_mean": 69.81,
+    "r5_nz_std": 15.46,
+    "lp2_vs_emerson_r5_z": -2.33
+  }
+}

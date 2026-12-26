@@ -2,15 +2,51 @@
 
 An **AI-assisted, reproducible cryptanalysis exclusion pipeline** targeting the remaining **12,956 unsolved runes** of Cicada 3301's *Liber Primus* (LP2).
 
-> **Headline result:** **`EXCLUSIONS_ONLY`** — **0 verified decryptions** across **10,876,399,300 evaluated hypotheses** (`1,346,026` Round 1 + `298,743,243` Round 2 + `10,576,310,031` Round 3) in **19 stages** (`5,753.75 s` cumulative CPU compute). All 19 stages pass positive (planted-signal) and synthetic null controls.
+> **Headline result (v2, 2026-12-26):** **`EXCLUSIONS_ONLY`** — **0 verified decryptions** across **`21,508,196,020` combined evaluated hypotheses** (`10,876,399,300` R1–R3 + `5,254,585,834` Dec 25–26 swarm ledger + `4,175,243,748` unmerged H5 `tail2` + `1,201,967,138` v2 reproducible extra checks; **`17,332,952,272`** in the main journal + v2 extras).
 >
-> **Confirmed structural anomaly (no decryption):** Stage `CA` (`stage_ca_word_parity`) independently confirms the `Hemiize/cicada3301` word-parity anomaly across `10,000`-permutation strict nulls (`lag=5` in-word echo: even `73/1054 = 6.93%` vs odd `31/1051 = 2.95%`, `p < 1e-4`; odd equal-length 1st-rune avoidance `rd <= 24`: `2/541` vs `18.66` exp, cliff at `rd = 25`, `p < 1e-4`).
+> **Resolved false anomalies (v2):**
+> - **`col 0 / A_line_init`** (`EA=38/594`, $\chi^2_{28}=81.40, p=4.13\times 10^{-7}$): **fully explained** by the proportional glyph-width inspection paradox (`EA=88.12 px` vs `I=15.18 px`, `5.80×`, OOF $R^2=0.9936$; residual $\chi^2_{\text{sim}}=33.10, p=0.232$) — `results/v2/col0_glyph_widths.json`.
+> - **`PTK_mle_dbl_const_bg lag=21`**: artifact of non-invertible `mod-28` indexing (`406/812` pairs); collapses under true invertible `mod-29` (`812/812`, `z=1.56, p=0.062`, OOS `h1→h2 z=-2.65`) — `results/v2/h5_ptk_lag21_oos.json`.
+>
+> **Confirmed structural anomaly (no decryption):** Stage `CA` (`stage_ca_word_parity` + pre-registered `stage_ca_split_null`) confirms the `Hemiize/cicada3301` word-parity anomaly (`lag=5` in-word echo: even `73/1054 = 6.93%` vs odd `31/1051 = 2.95%`, word-level $z=4.37$; odd equal-length 1st-rune avoidance `rd <= 24`: `2/541` within section, `2/509` within book page). v2 follow-up documents an **open exploratory burst** `P(w[i+1]==w[i+6] | w[i]==w[i+5]) = 9/67 (13.43%, p=4.83e-4)` while excluding additive/multiplicative per-word `P=5` keys (`d5_nz z=-3.81σ`, `r5_nz z=-2.33σ` vs canonical Emerson Runeglish).
 
-This repository **does not claim LP2 is "unsolvable"**. It publishes calibrated, reproducible negative results with explicit detection-power caveats so other researchers and agents can avoid duplicating these exact sweeps.
+This repository **does NOT claim LP2 is mathematically "unsolvable"**. It publishes calibrated, reproducible negative results and exploratory forensics with explicit `post-hoc` flags, language scopes, and detection-power caveats so other researchers avoid duplicating these sweeps.
 
 ---
 
-## Summary of Results
+## v2 Update — Dec 25–26, 2026 (`results/v2/`, `scripts/v2/`)
+
+All Dec 25–26 items below carry **`post-hoc`** status under Dukotah Rule 2 (no separate public pre-run `PREREG.md` commit). Only `stage_ca_split_null` has a verified pre-run public PREREG commit (`f5d1892` → results `b96742d` → errata `f27ceb8`).
+
+| Artifact (`results/v2/`) | Script (`scripts/v2/`) | Scope / Language | Trials | Key Result |
+|---|---|---|---:|---|
+| `col0_glyph_widths.json` | `verify_col0_glyph_widths.py` | `col 0 / A_line_init` (`594` lines, `42` matched scans, `243` clean lines) | `3,329`\* | **RESOLVED (NOT crypto):** proportional glyph-width inspection paradox (`w(I)=15.18 px` vs `w(EA)=88.12 px`, `5.803×`, OOF $R^2=0.9936$); residual $\chi^2_{\text{sim}}=33.10$ (`p=0.2321`, `p_mc=0.2188`); controls `A_fp=0/10`, `B/C=10/10` |
+| `h5_ptk_lag21_oos.json` | *(ledger archive)* | `PTK_mle_dbl_const_bg` (`lag=21`, OOS split, `B=2,000` fiber shuffles) | `260`\* | **RESOLVED (bug artifact):** peak existed only under non-invertible `mod-28` (`406/812`); true invertible `mod-29` (`812/812`) collapses (`full z=1.56, p=0.062`, `h1=-0.35`, `h2=-0.42`, `oos h1→h2=-2.65`) |
+| `h5_dprime_rk_7books.json` | *(ledger archive)* | Clean leak-free `mod-29` `D'_i` sliding RK (7 Gutenberg books, `LP2 p.1` & headers stripped), `English-only` | `4,175,243,748` | **NEGATIVE (`post-hoc`, unmerged in journal):** `max Z=6.1967 < Bonf(0.05)=7.0920` (`FWER=1.0`) |
+| `h5_c26_summary.json` | *(ledger archive + `tail3c_extra`)* | Upgraded `C26` (`ls=1` recall **`80%` `keyskip` / `90%` `v_delete`** at `FPR=0.05`); `B=40` full-book reverse fiber nulls (`KS_rev`, `VD_rev`) | `143,582` (`VD_rev`) | **NEGATIVE (`post-hoc`, `B=40` caveat):** `KS_rev max_pb=10.521 (p=0.0488, b=1/40)`, `pb_pr=0.01821 (p=0.4878)`; `VD_rev max_pb=10.831 (p=0.0488, b=1/40)`, `pb_pr=0.01947 (p=0.2927)` |
+| `onion_skin_results.json` | `test_onion_skin.py` | 34 page-border peels (`c=1..3`, `r=1..2`, outer 1–2 words, `topbot ± core`, flat peel, word interior), **language-agnostic** | `~2,000` (stats) | **NEGATIVE (`post-hoc`):** planted `P=7` inside `c=2, r=1` noise border recovered (`IoC=0.05294, z=241.74`); all LP2 peels flat (`IoC=0.03445–0.03462`, `best_P_z=1.17–3.56`) |
+| `new_corpora_rk_scan.json` + `gutenberg_corpora_manifest.json` | `scan_new_corpora_rk.py` | **55 Gutenberg corpora** (`33,763,888` canonical Runeglish runes; incl. Blake, Dickens *Tale of Two Cities*, *Republic*, *Tao Teh King*, Emerson, *Walden*, *Kybalion*, *Prose Edda*, *Mabinogion*, *Kalevala*, *Upanishads*, *Bhagavad Gita*, *Dhammapada*, *Quran*, *Shakespeare*, etc.), `Vig`/`Beau`/`Var` fwd/rev + `D'_i mod-28`, **`English-only`** | **`1,201,823,556`** | **NEGATIVE (`post-hoc`):** **8/8 planted controls PASS** (mid-key AND very-end-of-key `off=4488`, `raw zu=15.56, zb=7.64`, `dp zu=7.65`); `E[max Z]=6.466`, `Bonf(0.05)=6.914`; best RAW `pg1661_sherlock.txt` (`Var`, `z_uni=5.84, z_bg=-4.431`), best `D'_i` `pg2388_bhagavad_gita.txt` (`Beau rev`, `z_uni=5.942`). **Not included:** *Agrippa*, *I Ching*, *Corpus Hermeticum*, *Poetic Edda* |
+| `lag5_burst_audit.json` + `triad_generators.json` | `verify_lag5_burst.py` + `model_triad_generators.py` | Forensic anatomy of LP2 triad (KL budget `363.2 bits` = `0.1254 bits/word`) + synthetic tournament `G0–G5` | diagnostic | **OPEN EXPLORATORY ANOMALY (`post-hoc`):** within-word `lag=5` burst `P(i+1\|i)=9/67 (13.43%, p=4.83e-4; even 6/48, odd 3/19; excl. w[2722]: 7/65, p=7.02e-3)`, word-level `65/396 vs 28/419 (z=4.37, p=1.26e-5)`. Per-word additive/multiplicative `P=5` keys excluded vs canonical Emerson Runeglish (`d5_nz=19.15` vs `87.66±17.96`, **`z=-3.81σ`**; `r5_nz=33.78` vs `69.81±15.46`, **`z=-2.33σ`**). Within-even `sum%4==0 vs 2`: `47/564 vs 26/518 (z=2.17, p=0.030)` |
+| `swarm_exclusions_ledger.json` | *(sanitized export)* | Full sanitized catalog of **151 rows** across R1–R3 + 10 swarm campaigns (60 closed dead ends: Hill 2–6, AR(m), LFSR/BM/MQ/NTT-28/RS, PGL(2,29), O_2/O_3(F_29), homophonic `Z_29→K`, Playfair/Bifid/Trifid/Polybius, base-29/28/60/62, `page_66..68`, MTF/Chaocipher-29/Enigma-29/RC4-29/Lorenz-29/`Q_phi`, PRP CBC/CFB/PCBC, word-as-key, 2D/3D boustrophedon, JPEG/DCT rich-model, kerning/DIFF, skip/interrupt clocks, periods up to `P=6478`) | `5,254,585,834` (swarms) | **`EXCLUSIONS_ONLY` (`post-hoc`)**: `0` confirmed/candidate decryptions; distinguishes `auto_kill` / `judge_kill` / `mvp_drop` / `archive` |
+
+*\*Already counted inside the `5,254,585,834` swarm ledger total (`col0` in `64254b1a`; `h5_ptk_lag21_oos` diagnostic).*
+
+### Errata & Maintainer Review Disclosures (Dukotah/cicada3301 Issues #68, #74, #75, #76)
+
+Incorporating every correction requested during community ledger review:
+
+1. **Rule 2 (`post-hoc` flags):** Round 1–3 (`e1ad57d`), `062a6bd`, all Dec 25–26 swarm runs, and v2 extra checks did **not** have a separate public `PREREG.md` committed before first output and therefore carry a **`post-hoc`** flag. Only `stage_ca_split_null` is publicly pre-registered (`f5d1892` pushed `18:45:54Z` → results `b96742d` pushed `18:48:12Z`; commit typo `f5d1b4d → f5d1892` fixed in `f27ceb8`).
+2. **Rule 5 (language scope per instrument):**
+   - `CF` (`560.13`, #74): **`English-only`**, scoped to listed `L=120` probe windows (not full pages).
+   - `CC` (`C23` multi-language, #75): **`ABJAD` relabeled to vowelless English** (`emerson_essays.txt` with vowels stripped — **not** an abjad language), so the suite is **4 non-English (`LATIN`, `OLD_ENGLISH`, `GERMAN`, `FRENCH`) + 2 English (`KJV`, vowelless Emerson)**. **Limited-power negative** (`OLD_ENGLISH/v_silent` control LCS `0.3846`, `LATIN/v_silent` `0.42`, `16` nulls/cell), covering Wulfic sections `7–9` and `11–15` (section `10` / book `p.15` **not** scanned).
+   - `v2` 55-book Gutenberg RK scan (`scan_new_corpora_rk.py`): **`English-only`** (LP1 Runeglish unigram/bigram LLR scorer, `4×512` raw + `2×512` `D'_i` windows, top-8 FFT harmonics capturing `87.2%` / `90.6%` variance).
+3. **Wulfic `segment 7..15` ≠ book page numbers (`CA` #76 / `f27ceb8`):** In `Wulfic/Cicada3301-Liber_Primus@521cb08a`, `seg 7..15` are LP2's **9 logical sections** spanning all `2,896` words / `12,956` runes across `55` unsolved book pages (`seg 7 = pp 0–2`, `seg 8 = pp 3–7`, `seg 9 = pp 8–14`, `seg 10 = p 15`, `seg 11 = pp 15–22`, `seg 12 = pp 23–26`, `seg 13 = pp 27–33`, `seg 14 = pp 33–39`, `seg 15 = pp 40–55` excl. empty token-table `p 50`). Pairing within section (`same_seg`) gives `odd 2/541, 2/522` vs `even 24/549, 24/539`; pairing strictly within `book_page` reproduces Dukotah's counts identically: **`odd 2/509, 2/495` vs `even 23/528, 23/510`**.
+4. **Canonical Runeglish encoding bug fixed prior to v2 publish:** An initial local draft of `scan_new_corpora_rk.py` and the Emerson reference in `verify_lag5_burst.py` hardcoded 8 wrong indices (`EO, NG, OE, D, A, AE, IA, EA` and `QU`). Both were rewritten to import `tools.lpcore.gematria.ALTERNATE_SPELLINGS` directly (with assertions), **re-run in full**, and verified with both mid-key and **end-of-key** (`off=4488`) planted controls (Dukotah `#62` method lesson).
+5. **What remains explicitly NOT covered:** External/unknown keys, passphrases or OTPs; untested texts (e.g., *Agrippa*, *I Ching*, *Corpus Hermeticum*, *Poetic Edda*, obscure 2012–2014 documents); non-English scoring on `560.13` and the 55 Gutenberg corpora; `B >= 200` confirmation on `C26` full-book reverse fibers (currently `B=40`); and the generative root cause of the `×0.18` cross-boundary doublet suppression + intra-word `lag=5` parity burst (`c_i = π_{w, i mod 5}(p_i)` or 2-pass substring copy gated on `0-based sum(w)%2==0`).
+
+---
+
+## Summary of Results (Rounds 1–3 Archive)
 
 ### Round 3 — Word-Parity Anomaly, Upgraded C26, Multilingual C23, Community Targets & `560.13` (`results/round3_summary.json`)
 
@@ -113,6 +149,15 @@ python3 -m lp2_attack.run_round3 --report-only --output /tmp/round3_summary_chec
 # 5. Reproduce Stage CA Deep Audit (no C++ rebuild needed; ~16s)
 python3 -m lp2_attack.stage_ca_deep_audit
 python3 -m unittest tests/round3/test_ca_deep_audit.py -v
+
+# 6. Reproduce v2 standalone scripts (no C++ rebuild needed)
+python3 scripts/v2/test_onion_skin.py
+python3 scripts/v2/verify_lag5_burst.py            # optional: --emerson-path corpora/pg16643_emerson_essays.txt
+python3 scripts/v2/model_triad_generators.py
+python3 scripts/v2/verify_col0_glyph_widths.py     # requires opencv-python (cv2) + numpy
+python3 scripts/v2/scan_new_corpora_rk.py --controls-only
+# Full 55-corpus RK scan (~5 min; fetch PG IDs from results/v2/gutenberg_corpora_manifest.json into corpora/):
+python3 scripts/v2/scan_new_corpora_rk.py --corpora-dir corpora
 ```
 
 ---
@@ -121,11 +166,13 @@ python3 -m unittest tests/round3/test_ca_deep_audit.py -v
 
 ```text
 lp2_attack/     Python modules and 12 C++/OpenMP engines (R1: al; R2: ba–bd, bg; R3: ca–cf)
-results/        Verbatim JSON reports for R1 (6+summary), R2 (7+summary), R3 (6+summary), and CA deep audit
+results/        Verbatim JSON reports for R1–R3 and Stage CA audits
+results/v2/     Sanitized v2 JSONs: col0, H5/C26, onion-skin, 55-book RK + manifest, lag=5 burst, 151-row swarm ledger
 tests/round1/   Contract test suite for Round 1 (AL–AT, 25 tests)
 tests/round2/   Contract test suite for Round 2 (D1–D7, 36 tests)
 tests/round3/   Contract test suite for Round 3 (CA–CF + CA deep audit, 35 tests)
 scripts/        fetch_upstream.sh (pins Wulfic/Cicada3301-Liber_Primus@521cb08a)
+scripts/v2/     Standalone portable Python scripts for all v2 results (incl. canonical Gematria & end-of-key controls)
 Makefile        Build and test targets
 ```
 

@@ -1,0 +1,221 @@
+{
+  "prereg_status": "post-hoc",
+  "note": "Upgrades C26 drifted recall from R2 15% and R3 50%/60% to 80% (keyskip) / 90% (v_delete) at ls=1, FPR=0.05. Full-book reverse fiber null uses B=40 doublet-preserving shuffles (note: B=40 is below CROSS-LEDGER's >=200 recommendation for borderline flags, though pb_pr is solidly null at p=0.488 / p=0.293).",
+  "units": {
+    "regression_h9_exact": true,
+    "batch_pb_exact": true,
+    "rev_planted_ctrl": {
+      "passed": true,
+      "pal_ov": 0,
+      "top1": {
+        "i": 986,
+        "j": 4342,
+        "len": 580,
+        "s1": 17.814303638151614,
+        "pb": 14.904871561420869,
+        "pb_len": 630,
+        "pb_pr": 0.023658526287969633,
+        "rel": 1
+      },
+      "or1": 999999,
+      "or2": 999999
+    }
+  },
+  "recall_ls1_keyskip_20": {
+    "s1_hits": 16,
+    "s1_or1_le150": 14,
+    "s1_or1_valid": 16,
+    "pb_top1": 5,
+    "pb_le12": 8,
+    "pb_le24": 9,
+    "pb_le48": 10,
+    "pbpr_top1": 3,
+    "pbpr_le12": 7,
+    "pbpr_le24": 9,
+    "pbpr_le48": 12
+  },
+  "recall_ls1_v_delete_20": {
+    "s1_hits": 18,
+    "s1_or1_le150": 14,
+    "s1_or1_valid": 18,
+    "pb_top1": 3,
+    "pb_le12": 5,
+    "pb_le24": 6,
+    "pb_le48": 7,
+    "pbpr_top1": 3,
+    "pbpr_le12": 3,
+    "pbpr_le24": 4,
+    "pbpr_le48": 7
+  },
+  "ablation_ls4_keyskip_summary": {
+    "base_nosw_h9": {
+      "hit_150": 14,
+      "hit_300": 17,
+      "hit_500": 17,
+      "hit_1000": 18,
+      "hit_2000": 20,
+      "med_best_rank": 49
+    },
+    "sumt_nosw_h9": {
+      "hit_150": 14,
+      "hit_300": 17,
+      "hit_500": 17,
+      "hit_1000": 18,
+      "hit_2000": 20,
+      "med_best_rank": 48
+    },
+    "embg_nosw_h9": {
+      "hit_150": 14,
+      "hit_300": 17,
+      "hit_500": 17,
+      "hit_1000": 18,
+      "hit_2000": 20,
+      "med_best_rank": 48
+    },
+    "both_nosw_h9": {
+      "hit_150": 14,
+      "hit_300": 17,
+      "hit_500": 17,
+      "hit_1000": 18,
+      "hit_2000": 20,
+      "med_best_rank": 48
+    },
+    "both_nosw_h12": {
+      "hit_150": 14,
+      "hit_300": 16,
+      "hit_500": 18,
+      "hit_1000": 19,
+      "hit_2000": 19,
+      "med_best_rank": 36
+    }
+  },
+  "ablation_ls4_v_delete_summary": {
+    "base_nosw_h9": {
+      "hit_150": 15,
+      "hit_300": 19,
+      "hit_500": 19,
+      "hit_1000": 19,
+      "hit_2000": 19,
+      "med_best_rank": 90
+    },
+    "sumt_nosw_h9": {
+      "hit_150": 15,
+      "hit_300": 19,
+      "hit_500": 19,
+      "hit_1000": 19,
+      "hit_2000": 19,
+      "med_best_rank": 91
+    },
+    "embg_nosw_h9": {
+      "hit_150": 16,
+      "hit_300": 18,
+      "hit_500": 19,
+      "hit_1000": 19,
+      "hit_2000": 19,
+      "med_best_rank": 93
+    },
+    "both_nosw_h9": {
+      "hit_150": 16,
+      "hit_300": 18,
+      "hit_500": 19,
+      "hit_1000": 19,
+      "hit_2000": 19,
+      "med_best_rank": 93
+    },
+    "both_nosw_h12": {
+      "hit_150": 15,
+      "hit_300": 19,
+      "hit_500": 19,
+      "hit_1000": 19,
+      "hit_2000": 19,
+      "med_best_rank": 97
+    }
+  },
+  "pb400_summary_fwer": {
+    "min_p_pb_same": 0.0024937655860349127,
+    "bonf_pb_same_11": 0.02743142144638404,
+    "min_p_pb_win": 0.0024937655860349127,
+    "bonf_pb_win_11": 0.02743142144638404,
+    "min_p_lm_same": null,
+    "min_p_lm_win": null,
+    "bonf_lm_win_4": null,
+    "min_p_fb": null,
+    "bonf_fb_6": null
+  },
+  "fb_ks40_max_stats": {
+    "B": 40,
+    "trials_added": 143582,
+    "elapsed_s": 390.67,
+    "max_pb": {
+      "real": 10.521252045118397,
+      "beats": 1,
+      "n": 40,
+      "mean": 8.43840170998358,
+      "std": 1.0473363065544221,
+      "max": 12.13812480377821,
+      "q95": 10.394604070515829,
+      "z": 1.988712051802232,
+      "p_emp": 0.04878048780487805
+    },
+    "max_pb_pr": {
+      "real": 0.01821346124711111,
+      "beats": 19,
+      "n": 40,
+      "mean": 0.018554727545018263,
+      "std": 0.002072518794453355,
+      "max": 0.025939154954195475,
+      "q95": 0.021521137963124562,
+      "z": -0.16466258295002126,
+      "p_emp": 0.4878048780487805
+    },
+    "max_pb_len630": {
+      "real": 10.521252045118397,
+      "beats": 1,
+      "n": 40,
+      "mean": 8.230598770941915,
+      "std": 1.1896234016814358,
+      "max": 12.13812480377821,
+      "q95": 10.394604070515829,
+      "z": 1.9255280880813455,
+      "p_emp": 0.04878048780487805
+    }
+  },
+  "fb_vd40_max_stats": {
+    "B": 40,
+    "trials_added": 143582,
+    "elapsed_s": 379.56,
+    "max_pb": {
+      "real": 10.831123301874639,
+      "beats": 1,
+      "n": 40,
+      "mean": 8.308963421004082,
+      "std": 0.9376346377648658,
+      "max": 11.073160041395269,
+      "q95": 9.961343651435355,
+      "z": 2.6899175641408513,
+      "p_emp": 0.04878048780487805
+    },
+    "max_pb_pr": {
+      "real": 0.019474117630946343,
+      "beats": 11,
+      "n": 40,
+      "mean": 0.018286574842299654,
+      "std": 0.001964467009700985,
+      "max": 0.024161067038569215,
+      "q95": 0.02093006370712012,
+      "z": 0.6045114439602869,
+      "p_emp": 0.2926829268292683
+    },
+    "max_pb_len630": {
+      "real": 10.831123301874639,
+      "beats": 1,
+      "n": 40,
+      "mean": 8.160056529300515,
+      "std": 1.0125327929412387,
+      "max": 11.073160041395269,
+      "q95": 9.961343651435355,
+      "z": 2.638005199629259,
+      "p_emp": 0.04878048780487805
+    }
+  }
+}

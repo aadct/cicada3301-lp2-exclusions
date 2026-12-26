@@ -1,0 +1,579 @@
+{
+  "meta": {
+    "strip_meta": {
+      "pg10": {
+        "raw_chars": 4351883,
+        "start_cut": 829,
+        "end_cut": 4333416,
+        "clean_chars": 4332587,
+        "clean_runes": 2975544
+      },
+      "pg218": {
+        "raw_chars": 166844,
+        "start_cut": 911,
+        "end_cut": 148287,
+        "clean_chars": 147376,
+        "clean_runes": 119457
+      },
+      "pg227": {
+        "raw_chars": 485000,
+        "start_cut": 762,
+        "end_cut": 466560,
+        "clean_chars": 465798,
+        "clean_runes": 356510
+      },
+      "pg2229": {
+        "raw_chars": 207096,
+        "start_cut": 876,
+        "end_cut": 188633,
+        "clean_chars": 187757,
+        "clean_runes": 147150
+      },
+      "pg4650": {
+        "raw_chars": 220806,
+        "start_cut": 842,
+        "end_cut": 202351,
+        "clean_chars": 201509,
+        "clean_runes": 155518
+      },
+      "pg9701": {
+        "raw_chars": 903161,
+        "start_cut": 21840,
+        "end_cut": 884657,
+        "clean_chars": 862817,
+        "clean_runes": 501431
+      },
+      "pg17489": {
+        "raw_chars": 677686,
+        "start_cut": 903,
+        "end_cut": 659224,
+        "clean_chars": 658321,
+        "clean_runes": 505526
+      }
+    },
+    "lp1_sections": {
+      "lp1_s00_warning": 435,
+      "lp1_s01_welcome": 630,
+      "lp1_s02_koan1": 756,
+      "lp1_s03_divinity": 794,
+      "lp1_s04_koan2": 182
+    },
+    "lp1_len": 2797,
+    "lp2_chunk16_excluded_len": 262,
+    "lp2_chunk16_head": "ᛋᚻᛖᚩᚷᛗᛡᚠᛋᚣᛖᛝᚳᚦᛄ",
+    "chunk72_excluded_len": 85,
+    "parable_len": 95,
+    "oe_runic_note": "Local offline OE/runic corpora: deor_poem.txt (3.1KB), pg9701.txt (Beowulf, NFKD macron-normalized, Gutenberg preface stripped to 'Hwæt!'), lp1 (2797 runes), parable (95 runes)."
+  },
+  "dprime_fix": {
+    "formula": "((r[t] - r[t-1]) % 29) - 1",
+    "invertible_true": "812/812",
+    "invertible_buggy": "406/812",
+    "lp2_dp27_count": 431
+  },
+  "elapsed_s": 111.46,
+  "n_probes": 15,
+  "probe_names": [
+    "blk_top1_len711",
+    "blk_top2_len661",
+    "blk_top3_len552",
+    "fwd_start_256",
+    "fwd_start_512",
+    "rev_start_256",
+    "rev_start_512",
+    "seg0_dbl0_len128",
+    "seg1_dbl0_len128",
+    "seg2_dbl0_len128",
+    "seg3_dbl0_len239",
+    "seg4_dbl0_len128",
+    "seg5_dbl0_len128",
+    "seg6_dbl0_len128",
+    "seg7_dbl0_len256"
+  ],
+  "n_slide_streams": 61,
+  "aligned": {
+    "n_streams": 45,
+    "trials": 4860,
+    "top_z_uni": [
+      {
+        "z_u": 4.8056,
+        "z_b": 2.1268,
+        "stream": "pg17489:DprimeK",
+        "kdir": "k_rev",
+        "mode": "word_reset",
+        "op": "Vig",
+        "model": "MapA"
+      },
+      {
+        "z_u": 3.8289,
+        "z_b": 3.3168,
+        "stream": "lp1_trans:MapB",
+        "kdir": "k_rev",
+        "mode": "seg8_reset",
+        "op": "Beau",
+        "model": "MapB"
+      },
+      {
+        "z_u": 3.5842,
+        "z_b": 2.5742,
+        "stream": "pg227:MapB",
+        "kdir": "k_fwd",
+        "mode": "adv_on_dbl",
+        "op": "Beau",
+        "model": "MapA"
+      },
+      {
+        "z_u": 3.5513,
+        "z_b": 1.7594,
+        "stream": "lp1_trans:MapA",
+        "kdir": "k_fwd",
+        "mode": "continuous",
+        "op": "VarBeau",
+        "model": "DprimeP"
+      },
+      {
+        "z_u": 3.349,
+        "z_b": 2.226,
+        "stream": "pg4650:MapA",
+        "kdir": "k_fwd",
+        "mode": "dbl_reset",
+        "op": "VarBeau",
+        "model": "MapB"
+      }
+    ],
+    "top_z_bg": [
+      {
+        "z_b": 3.3906,
+        "z_u": 1.3013,
+        "stream": "pg218:DprimeK",
+        "kdir": "k_rev",
+        "mode": "word_reset",
+        "op": "Vig",
+        "model": "DprimeP"
+      },
+      {
+        "z_b": 3.379,
+        "z_u": 2.9544,
+        "stream": "pg2229:MapA",
+        "kdir": "k_fwd",
+        "mode": "continuous",
+        "op": "VarBeau",
+        "model": "MapA"
+      },
+      {
+        "z_b": 3.3168,
+        "z_u": 3.8289,
+        "stream": "lp1_trans:MapB",
+        "kdir": "k_rev",
+        "mode": "seg8_reset",
+        "op": "Beau",
+        "model": "MapB"
+      },
+      {
+        "z_b": 3.2186,
+        "z_u": 2.2062,
+        "stream": "deor_poem:MapA",
+        "kdir": "k_rev",
+        "mode": "page_reset",
+        "op": "Beau",
+        "model": "DprimeP"
+      },
+      {
+        "z_b": 3.2074,
+        "z_u": 0.8622,
+        "stream": "pg17489:MapB",
+        "kdir": "k_rev",
+        "mode": "dbl_reset",
+        "op": "VarBeau",
+        "model": "DprimeP"
+      }
+    ],
+    "planted_aligned_ctrl": {
+      "z_u": 35.0436,
+      "z_b": 59.4006
+    }
+  },
+  "fft_sliding": {
+    "top_harmonics": [
+      10,
+      2,
+      8,
+      6,
+      4,
+      11,
+      7
+    ],
+    "harmonic_var_frac": {
+      "MapA": 0.8526,
+      "MapB": 0.8707,
+      "DprimeP": 0.8367
+    },
+    "total_positions_per_probe": 15442153,
+    "total_windows_eval": 4175238888,
+    "elapsed_s": 109.0,
+    "top_hits": {
+      "MapA": [
+        {
+          "stream": "pg10:MapB",
+          "kdir": "k_rev",
+          "probe": "fwd_start_512",
+          "W": 512,
+          "op": "Vig",
+          "offset": 2240926,
+          "z_fft7": 6.0404,
+          "z_uni_exact": 6.069,
+          "z_bg_exact": 4.7066
+        },
+        {
+          "stream": "pg17489:MapA",
+          "kdir": "k_rev",
+          "probe": "fwd_start_256",
+          "W": 256,
+          "op": "Vig",
+          "offset": 202365,
+          "z_fft7": 5.5948,
+          "z_uni_exact": 5.244,
+          "z_bg_exact": 3.8911
+        },
+        {
+          "stream": "pg227:MapB",
+          "kdir": "k_rev",
+          "probe": "blk_top3_len552",
+          "W": 552,
+          "op": "VarBeau",
+          "offset": 77256,
+          "z_fft7": 5.5816,
+          "z_uni_exact": 5.3017,
+          "z_bg_exact": 3.32
+        },
+        {
+          "stream": "pg10:MapA",
+          "kdir": "k_rev",
+          "probe": "rev_start_512",
+          "W": 512,
+          "op": "Beau",
+          "offset": 1776421,
+          "z_fft7": 5.5803,
+          "z_uni_exact": 4.5845,
+          "z_bg_exact": 3.5512
+        },
+        {
+          "stream": "pg10:DprimeK",
+          "kdir": "k_fwd",
+          "probe": "seg6_dbl0_len128",
+          "W": 128,
+          "op": "Vig",
+          "offset": 2106806,
+          "z_fft7": 5.5729,
+          "z_uni_exact": 4.0068,
+          "z_bg_exact": 2.7145
+        },
+        {
+          "stream": "pg10:DprimeK",
+          "kdir": "k_fwd",
+          "probe": "seg4_dbl0_len128",
+          "W": 128,
+          "op": "Vig",
+          "offset": 423712,
+          "z_fft7": 5.5675,
+          "z_uni_exact": 4.9931,
+          "z_bg_exact": 3.0345
+        },
+        {
+          "stream": "pg10:DprimeK",
+          "kdir": "k_fwd",
+          "probe": "seg0_dbl0_len128",
+          "W": 128,
+          "op": "Vig",
+          "offset": 716191,
+          "z_fft7": 5.4768,
+          "z_uni_exact": 4.852,
+          "z_bg_exact": 2.8276
+        },
+        {
+          "stream": "pg17489:MapB",
+          "kdir": "k_fwd",
+          "probe": "blk_top3_len552",
+          "W": 552,
+          "op": "VarBeau",
+          "offset": 232393,
+          "z_fft7": 5.4745,
+          "z_uni_exact": 4.9377,
+          "z_bg_exact": 1.4276
+        },
+        {
+          "stream": "pg10:MapB",
+          "kdir": "k_fwd",
+          "probe": "blk_top3_len552",
+          "W": 552,
+          "op": "VarBeau",
+          "offset": 1534811,
+          "z_fft7": 5.4534,
+          "z_uni_exact": 5.1806,
+          "z_bg_exact": 4.2762
+        },
+        {
+          "stream": "pg10:MapA",
+          "kdir": "k_fwd",
+          "probe": "rev_start_256",
+          "W": 256,
+          "op": "VarBeau",
+          "offset": 2260844,
+          "z_fft7": 5.4443,
+          "z_uni_exact": 4.9548,
+          "z_bg_exact": 1.4728
+        }
+      ],
+      "MapB": [
+        {
+          "stream": "pg227:MapB",
+          "kdir": "k_fwd",
+          "probe": "blk_top3_len552",
+          "W": 552,
+          "op": "VarBeau",
+          "offset": 186374,
+          "z_fft7": 6.0075,
+          "z_uni_exact": 4.9017,
+          "z_bg_exact": 3.3431
+        },
+        {
+          "stream": "pg10:DprimeK",
+          "kdir": "k_rev",
+          "probe": "seg7_dbl0_len256",
+          "W": 256,
+          "op": "VarBeau",
+          "offset": 925801,
+          "z_fft7": 5.8084,
+          "z_uni_exact": 6.1967,
+          "z_bg_exact": 3.3695
+        },
+        {
+          "stream": "pg10:DprimeK",
+          "kdir": "k_rev",
+          "probe": "seg3_dbl0_len239",
+          "W": 239,
+          "op": "Vig",
+          "offset": 506682,
+          "z_fft7": 5.7772,
+          "z_uni_exact": 4.855,
+          "z_bg_exact": 2.3892
+        },
+        {
+          "stream": "pg10:MapA",
+          "kdir": "k_rev",
+          "probe": "blk_top3_len552",
+          "W": 552,
+          "op": "Beau",
+          "offset": 1158643,
+          "z_fft7": 5.6781,
+          "z_uni_exact": 4.5108,
+          "z_bg_exact": 3.1175
+        },
+        {
+          "stream": "pg10:MapA",
+          "kdir": "k_rev",
+          "probe": "blk_top2_len661",
+          "W": 661,
+          "op": "Vig",
+          "offset": 1201189,
+          "z_fft7": 5.6027,
+          "z_uni_exact": 5.1632,
+          "z_bg_exact": 3.7568
+        },
+        {
+          "stream": "pg17489:MapA",
+          "kdir": "k_rev",
+          "probe": "seg2_dbl0_len128",
+          "W": 128,
+          "op": "Vig",
+          "offset": 187060,
+          "z_fft7": 5.5022,
+          "z_uni_exact": 4.3159,
+          "z_bg_exact": 4.0426
+        },
+        {
+          "stream": "emerson_essays:MapB",
+          "kdir": "k_rev",
+          "probe": "fwd_start_256",
+          "W": 256,
+          "op": "Vig",
+          "offset": 285946,
+          "z_fft7": 5.4724,
+          "z_uni_exact": 4.3494,
+          "z_bg_exact": 3.2642
+        },
+        {
+          "stream": "self_reliance:MapB",
+          "kdir": "k_rev",
+          "probe": "fwd_start_256",
+          "W": 256,
+          "op": "Vig",
+          "offset": 13574,
+          "z_fft7": 5.4724,
+          "z_uni_exact": 4.3494,
+          "z_bg_exact": 3.2642
+        },
+        {
+          "stream": "pg17489:MapA",
+          "kdir": "k_fwd",
+          "probe": "blk_top3_len552",
+          "W": 552,
+          "op": "Beau",
+          "offset": 41608,
+          "z_fft7": 5.4626,
+          "z_uni_exact": 3.9559,
+          "z_bg_exact": 3.8551
+        },
+        {
+          "stream": "pg227:DprimeK",
+          "kdir": "k_rev",
+          "probe": "seg5_dbl0_len128",
+          "W": 128,
+          "op": "VarBeau",
+          "offset": 45836,
+          "z_fft7": 5.4596,
+          "z_uni_exact": 4.8605,
+          "z_bg_exact": 4.3299
+        }
+      ],
+      "DprimeP": [
+        {
+          "stream": "pg10:MapA",
+          "kdir": "k_fwd",
+          "probe": "blk_top2_len661",
+          "W": 661,
+          "op": "Beau",
+          "offset": 1495739,
+          "z_fft7": 5.8654,
+          "z_uni_exact": 5.7594,
+          "z_bg_exact": 3.1478
+        },
+        {
+          "stream": "pg9701:DprimeK",
+          "kdir": "k_fwd",
+          "probe": "blk_top3_len552",
+          "W": 552,
+          "op": "Vig",
+          "offset": 241519,
+          "z_fft7": 5.7938,
+          "z_uni_exact": 5.3447,
+          "z_bg_exact": 2.3662
+        },
+        {
+          "stream": "pg10:MapB",
+          "kdir": "k_rev",
+          "probe": "seg1_dbl0_len128",
+          "W": 128,
+          "op": "VarBeau",
+          "offset": 2430693,
+          "z_fft7": 5.7862,
+          "z_uni_exact": 5.3647,
+          "z_bg_exact": 1.5783
+        },
+        {
+          "stream": "pg227:MapA",
+          "kdir": "k_rev",
+          "probe": "seg3_dbl0_len239",
+          "W": 239,
+          "op": "Beau",
+          "offset": 284540,
+          "z_fft7": 5.7629,
+          "z_uni_exact": 4.6606,
+          "z_bg_exact": 4.333
+        },
+        {
+          "stream": "pg4650:MapA",
+          "kdir": "k_fwd",
+          "probe": "rev_start_512",
+          "W": 512,
+          "op": "VarBeau",
+          "offset": 54163,
+          "z_fft7": 5.7341,
+          "z_uni_exact": 5.4351,
+          "z_bg_exact": 1.9433
+        },
+        {
+          "stream": "pg10:MapA",
+          "kdir": "k_fwd",
+          "probe": "blk_top1_len711",
+          "W": 711,
+          "op": "VarBeau",
+          "offset": 2739873,
+          "z_fft7": 5.6982,
+          "z_uni_exact": 5.4576,
+          "z_bg_exact": 3.4892
+        },
+        {
+          "stream": "pg10:MapA",
+          "kdir": "k_fwd",
+          "probe": "blk_top1_len711",
+          "W": 711,
+          "op": "VarBeau",
+          "offset": 2560351,
+          "z_fft7": 5.64,
+          "z_uni_exact": 4.9567,
+          "z_bg_exact": 4.1936
+        },
+        {
+          "stream": "pg227:MapB",
+          "kdir": "k_fwd",
+          "probe": "seg6_dbl0_len128",
+          "W": 128,
+          "op": "VarBeau",
+          "offset": 229119,
+          "z_fft7": 5.6205,
+          "z_uni_exact": 5.1015,
+          "z_bg_exact": 3.7329
+        },
+        {
+          "stream": "pg10:MapB",
+          "kdir": "k_rev",
+          "probe": "fwd_start_256",
+          "W": 256,
+          "op": "VarBeau",
+          "offset": 381672,
+          "z_fft7": 5.6026,
+          "z_uni_exact": 4.4392,
+          "z_bg_exact": 1.7382
+        },
+        {
+          "stream": "pg227:MapA",
+          "kdir": "k_fwd",
+          "probe": "seg3_dbl0_len239",
+          "W": 239,
+          "op": "Beau",
+          "offset": 168370,
+          "z_fft7": 5.5946,
+          "z_uni_exact": 4.9923,
+          "z_bg_exact": 2.4046
+        }
+      ]
+    }
+  },
+  "planted_fft_ctrl": {
+    "stream": "lp1:DprimeK",
+    "kdir": "k_fwd",
+    "probe": "planted_256",
+    "W": 256,
+    "op": "Beau",
+    "offset": 500,
+    "z_fft7": 4.8314,
+    "z_uni_exact": 5.3323,
+    "z_bg_exact": 9.5728
+  },
+  "lp1_hits_in_top10": [],
+  "leak_lp1_off2723_removed": true,
+  "summary": {
+    "max_zu_aligned": 4.8056,
+    "max_zb_aligned": 3.3906,
+    "max_zu_fft": 6.1967,
+    "max_zb_fft": 4.7066,
+    "obs_max_z": 6.1967,
+    "prior_total_trials": 16071808927,
+    "trials_added": 4175243748,
+    "z_bonf_local_05": 7.092,
+    "z_bonf_global_05": 7.3112,
+    "fwer_local_gauss": 1.0,
+    "fwer_global_gauss": 1.0
+  }
+}

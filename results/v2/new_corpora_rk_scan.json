@@ -1,0 +1,434 @@
+{
+  "language_scope": "English-only (LP1 Runeglish unigram/bigram LLR)",
+  "prereg_status": "post-hoc",
+  "n_corpora": 55,
+  "total_key_runes": 33763888,
+  "total_trials": 1201823556,
+  "z_exp_max_null": 6.466,
+  "z_bonf_05_local": 6.914,
+  "planted_controls": {
+    "raw_Vig_off1234": {
+      "zu": 15.56,
+      "zb": 7.64,
+      "vf": 0.872
+    },
+    "raw_Beau_off1234": {
+      "zu": 15.56,
+      "zb": 7.64,
+      "vf": 0.872
+    },
+    "raw_Var_off1234": {
+      "zu": 15.56,
+      "zb": 7.64,
+      "vf": 0.872
+    },
+    "raw_Vig_off4488": {
+      "zu": 15.56,
+      "zb": 7.64,
+      "vf": 0.872
+    },
+    "raw_Beau_off4488": {
+      "zu": 15.56,
+      "zb": 7.64,
+      "vf": 0.872
+    },
+    "raw_Var_off4488": {
+      "zu": 15.56,
+      "zb": 7.64,
+      "vf": 0.872
+    },
+    "dp_Vig_off2345": {
+      "zu": 7.65,
+      "vf": 0.906
+    },
+    "dp_Vig_off4488": {
+      "zu": 7.65,
+      "vf": 0.906
+    }
+  },
+  "top_raw_hits": [
+    {
+      "book": "pg1661_sherlock.txt",
+      "dir": "fwd",
+      "probe": "lp2_start_512",
+      "op": "Var",
+      "off": 258657,
+      "z_est": 5.286,
+      "z_uni": 5.84,
+      "z_bg": -4.431
+    },
+    {
+      "book": "pg25717_gibbon_rome.txt",
+      "dir": "fwd",
+      "probe": "lp2_seg15_512",
+      "op": "Var",
+      "off": 5462600,
+      "z_est": 6.452,
+      "z_uni": 5.66,
+      "z_bg": -3.566
+    },
+    {
+      "book": "pg174_dorian_gray.txt",
+      "dir": "fwd",
+      "probe": "lp2_start_512",
+      "op": "Beau",
+      "off": 89729,
+      "z_est": 5.944,
+      "z_uni": 5.456,
+      "z_bg": -5.314
+    },
+    {
+      "book": "pg5186_kalevala.txt",
+      "dir": "fwd",
+      "probe": "lp2_end_512",
+      "op": "Beau",
+      "off": 160617,
+      "z_est": 5.695,
+      "z_uni": 5.405,
+      "z_bg": -3.804
+    },
+    {
+      "book": "pg1998_zarathustra.txt",
+      "dir": "rev",
+      "probe": "lp2_seg15_512",
+      "op": "Var",
+      "off": 379779,
+      "z_est": 4.89,
+      "z_uni": 5.377,
+      "z_bg": -4.191
+    },
+    {
+      "book": "pg2701_moby_dick.txt",
+      "dir": "rev",
+      "probe": "lp2_start_512",
+      "op": "Var",
+      "off": 559508,
+      "z_est": 5.373,
+      "z_uni": 5.358,
+      "z_bg": -4.452
+    },
+    {
+      "book": "pg1661_sherlock.txt",
+      "dir": "rev",
+      "probe": "lp2_start_512",
+      "op": "Var",
+      "off": 190923,
+      "z_est": 5.685,
+      "z_uni": 5.355,
+      "z_bg": -3.706
+    },
+    {
+      "book": "pg1998_zarathustra.txt",
+      "dir": "rev",
+      "probe": "lp2_start_512",
+      "op": "Beau",
+      "off": 165398,
+      "z_est": 5.076,
+      "z_uni": 5.34,
+      "z_bg": -3.953
+    },
+    {
+      "book": "pg26_paradise_lost.txt",
+      "dir": "rev",
+      "probe": "lp2_start_512",
+      "op": "Beau",
+      "off": 62563,
+      "z_est": 5.269,
+      "z_uni": 5.34,
+      "z_bg": -3.764
+    },
+    {
+      "book": "pg18947_prose_edda.txt",
+      "dir": "fwd",
+      "probe": "lp2_mid_512",
+      "op": "Beau",
+      "off": 166182,
+      "z_est": 5.65,
+      "z_uni": 5.308,
+      "z_bg": -4.814
+    },
+    {
+      "book": "pg205_walden.txt",
+      "dir": "fwd",
+      "probe": "lp2_start_512",
+      "op": "Beau",
+      "off": 287226,
+      "z_est": 5.293,
+      "z_uni": 5.308,
+      "z_bg": -3.142
+    },
+    {
+      "book": "pg4705_hume_human_nature.txt",
+      "dir": "rev",
+      "probe": "lp2_start_512",
+      "op": "Beau",
+      "off": 732565,
+      "z_est": 5.236,
+      "z_uni": 5.3,
+      "z_bg": -4.13
+    },
+    {
+      "book": "pg46_christmas_carol.txt",
+      "dir": "rev",
+      "probe": "lp2_start_512",
+      "op": "Var",
+      "off": 10598,
+      "z_est": 5.711,
+      "z_uni": 5.297,
+      "z_bg": -4.375
+    },
+    {
+      "book": "pg18947_prose_edda.txt",
+      "dir": "rev",
+      "probe": "lp2_mid_512",
+      "op": "Var",
+      "off": 76368,
+      "z_est": 5.124,
+      "z_uni": 5.295,
+      "z_bg": -4.87
+    },
+    {
+      "book": "pg3207_leviathan.txt",
+      "dir": "fwd",
+      "probe": "lp2_start_512",
+      "op": "Beau",
+      "off": 396473,
+      "z_est": 5.364,
+      "z_uni": 5.268,
+      "z_bg": -5.196
+    },
+    {
+      "book": "pg4280_kant_pure_reason.txt",
+      "dir": "fwd",
+      "probe": "lp2_start_512",
+      "op": "Var",
+      "off": 349082,
+      "z_est": 6.075,
+      "z_uni": 5.268,
+      "z_bg": -3.287
+    },
+    {
+      "book": "pg4705_hume_human_nature.txt",
+      "dir": "fwd",
+      "probe": "lp2_seg15_512",
+      "op": "Var",
+      "off": 794126,
+      "z_est": 5.333,
+      "z_uni": 5.264,
+      "z_bg": -6.056
+    },
+    {
+      "book": "pg1661_sherlock.txt",
+      "dir": "fwd",
+      "probe": "lp2_seg15_512",
+      "op": "Beau",
+      "off": 316284,
+      "z_est": 4.94,
+      "z_uni": 5.232,
+      "z_bg": -5.158
+    },
+    {
+      "book": "pg5160_mabinogion.txt",
+      "dir": "fwd",
+      "probe": "lp2_seg15_512",
+      "op": "Var",
+      "off": 204406,
+      "z_est": 5.483,
+      "z_uni": 5.207,
+      "z_bg": -5.506
+    },
+    {
+      "book": "pg25717_gibbon_rome.txt",
+      "dir": "rev",
+      "probe": "lp2_mid_512",
+      "op": "Beau",
+      "off": 3229859,
+      "z_est": 5.659,
+      "z_uni": 5.205,
+      "z_bg": -5.106
+    }
+  ],
+  "top_dp_hits": [
+    {
+      "book": "pg2388_bhagavad_gita.txt",
+      "dir": "rev",
+      "probe": "dp2_start_512",
+      "op": "Beau",
+      "off": 71374,
+      "z_est": 5.796,
+      "z_uni": 5.942
+    },
+    {
+      "book": "pg100_shakespeare.txt",
+      "dir": "rev",
+      "probe": "dp2_mid_512",
+      "op": "Beau",
+      "off": 2703313,
+      "z_est": 5.154,
+      "z_uni": 5.74
+    },
+    {
+      "book": "pg3296_augustine_confessions.txt",
+      "dir": "fwd",
+      "probe": "dp2_mid_512",
+      "op": "Beau",
+      "off": 355499,
+      "z_est": 5.333,
+      "z_uni": 5.638
+    },
+    {
+      "book": "pg25717_gibbon_rome.txt",
+      "dir": "rev",
+      "probe": "dp2_mid_512",
+      "op": "Var",
+      "off": 4444781,
+      "z_est": 5.261,
+      "z_uni": 5.594
+    },
+    {
+      "book": "pg3800_spinoza_ethics.txt",
+      "dir": "rev",
+      "probe": "dp2_mid_512",
+      "op": "Vig",
+      "off": 174418,
+      "z_est": 5.355,
+      "z_uni": 5.574
+    },
+    {
+      "book": "pg100_shakespeare.txt",
+      "dir": "rev",
+      "probe": "dp2_start_512",
+      "op": "Var",
+      "off": 1293647,
+      "z_est": 5.366,
+      "z_uni": 5.5
+    },
+    {
+      "book": "pg766_david_copperfield.txt",
+      "dir": "rev",
+      "probe": "dp2_mid_512",
+      "op": "Var",
+      "off": 1296784,
+      "z_est": 5.151,
+      "z_uni": 5.479
+    },
+    {
+      "book": "pg1998_zarathustra.txt",
+      "dir": "fwd",
+      "probe": "dp2_start_512",
+      "op": "Vig",
+      "off": 280967,
+      "z_est": 5.507,
+      "z_uni": 5.45
+    },
+    {
+      "book": "pg25717_gibbon_rome.txt",
+      "dir": "fwd",
+      "probe": "dp2_mid_512",
+      "op": "Var",
+      "off": 440382,
+      "z_est": 5.242,
+      "z_uni": 5.441
+    },
+    {
+      "book": "pg5186_kalevala.txt",
+      "dir": "fwd",
+      "probe": "dp2_mid_512",
+      "op": "Beau",
+      "off": 45979,
+      "z_est": 4.948,
+      "z_uni": 5.437
+    },
+    {
+      "book": "pg25717_gibbon_rome.txt",
+      "dir": "rev",
+      "probe": "dp2_mid_512",
+      "op": "Vig",
+      "off": 5805464,
+      "z_est": 5.641,
+      "z_uni": 5.435
+    },
+    {
+      "book": "pg4705_hume_human_nature.txt",
+      "dir": "fwd",
+      "probe": "dp2_start_512",
+      "op": "Vig",
+      "off": 545299,
+      "z_est": 5.207,
+      "z_uni": 5.39
+    },
+    {
+      "book": "pg5186_kalevala.txt",
+      "dir": "fwd",
+      "probe": "dp2_mid_512",
+      "op": "Var",
+      "off": 49145,
+      "z_est": 4.965,
+      "z_uni": 5.357
+    },
+    {
+      "book": "pg8800_divine_comedy.txt",
+      "dir": "fwd",
+      "probe": "dp2_mid_512",
+      "op": "Beau",
+      "off": 6980,
+      "z_est": 5.115,
+      "z_uni": 5.339
+    },
+    {
+      "book": "pg100_shakespeare.txt",
+      "dir": "fwd",
+      "probe": "dp2_mid_512",
+      "op": "Var",
+      "off": 1588117,
+      "z_est": 5.321,
+      "z_uni": 5.291
+    },
+    {
+      "book": "pg4280_kant_pure_reason.txt",
+      "dir": "rev",
+      "probe": "dp2_mid_512",
+      "op": "Beau",
+      "off": 730081,
+      "z_est": 5.277,
+      "z_uni": 5.243
+    },
+    {
+      "book": "pg25717_gibbon_rome.txt",
+      "dir": "fwd",
+      "probe": "dp2_mid_512",
+      "op": "Vig",
+      "off": 2159504,
+      "z_est": 5.52,
+      "z_uni": 5.241
+    },
+    {
+      "book": "pg3296_augustine_confessions.txt",
+      "dir": "fwd",
+      "probe": "dp2_mid_512",
+      "op": "Var",
+      "off": 43120,
+      "z_est": 4.959,
+      "z_uni": 5.23
+    },
+    {
+      "book": "pg5186_kalevala.txt",
+      "dir": "rev",
+      "probe": "dp2_start_512",
+      "op": "Var",
+      "off": 29081,
+      "z_est": 4.785,
+      "z_uni": 5.219
+    },
+    {
+      "book": "pg6130_iliad.txt",
+      "dir": "rev",
+      "probe": "dp2_mid_512",
+      "op": "Vig",
+      "off": 202116,
+      "z_est": 5.503,
+      "z_uni": 5.218
+    }
+  ],
+  "elapsed_s": 321.7
+}

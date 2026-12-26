@@ -1,0 +1,502 @@
+{
+  "encoder": "canonical greedy longest-match via tools.lpcore.gematria.ALTERNATE_SPELLINGS",
+  "count": 55,
+  "total_runeglish_runes": 33763888,
+  "corpora": [
+    {
+      "file": "pg100_shakespeare.txt",
+      "gutenberg_id": 100,
+      "url": "https://www.gutenberg.org/ebooks/100",
+      "title": "The Complete Works of William Shakespeare",
+      "bytes": 5638481,
+      "sha256": "eb61e33cab23dbe712ad57091ded6c7292ba91ac3bb2764f51a3223ec0068fe5",
+      "runeglish_runes": 3801915
+    },
+    {
+      "file": "pg10741_schopenhauer.txt",
+      "gutenberg_id": 10741,
+      "url": "https://www.gutenberg.org/ebooks/10741",
+      "title": "The Essays of Arthur Schopenhauer: the Wisdom of Life",
+      "bytes": 239715,
+      "sha256": "858fda07417271e1a5b0a78ab838271316b21257fc2000d0a92ec897f1136312",
+      "runeglish_runes": 158615
+    },
+    {
+      "file": "pg11_alice.txt",
+      "gutenberg_id": 11,
+      "url": "https://www.gutenberg.org/ebooks/11",
+      "title": "Alice's Adventures in Wonderland",
+      "bytes": 174311,
+      "sha256": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e",
+      "runeglish_runes": 100342
+    },
+    {
+      "file": "pg1228_origin_species.txt",
+      "gutenberg_id": 1228,
+      "url": "https://www.gutenberg.org/ebooks/1228",
+      "title": "On the Origin of Species By Means of Natural Selection",
+      "bytes": 970611,
+      "sha256": "362142cb7c6f90850477520cfe2a62fe423ae92ea8eb6d9cd8b30ddb39de60b9",
+      "runeglish_runes": 701358
+    },
+    {
+      "file": "pg1232_the_prince.txt",
+      "gutenberg_id": 1232,
+      "url": "https://www.gutenberg.org/ebooks/1232",
+      "title": "The Prince",
+      "bytes": 308019,
+      "sha256": "33496a305f7a4b933784fb5aec95f920fbc3d4687794817e4cc444aa6578d2e4",
+      "runeglish_runes": 208481
+    },
+    {
+      "file": "pg1322_leaves_of_grass.txt",
+      "gutenberg_id": 1322,
+      "url": "https://www.gutenberg.org/ebooks/1322",
+      "title": "Leaves of Grass",
+      "bytes": 780492,
+      "sha256": "77c066a8774e2b04d8bfbc570d9aa5131410355cd6062ab5962ac773240f3140",
+      "runeglish_runes": 498936
+    },
+    {
+      "file": "pg132_art_of_war.txt",
+      "gutenberg_id": 132,
+      "url": "https://www.gutenberg.org/ebooks/132",
+      "title": "The Art of War",
+      "bytes": 342105,
+      "sha256": "2301ae1ce20875381a316b2fd0ac5ada00f71bacdc732458a11b3674b358e360",
+      "runeglish_runes": 223632
+    },
+    {
+      "file": "pg1342_pride_prejudice.txt",
+      "gutenberg_id": 1342,
+      "url": "https://www.gutenberg.org/ebooks/1342",
+      "title": "Pride and Prejudice",
+      "bytes": 772479,
+      "sha256": "db9ada266958b1876bb95abedc2e9531813daafcb2ff9c6cf1218d1bfe856883",
+      "runeglish_runes": 527756
+    },
+    {
+      "file": "pg1400_great_expectations.txt",
+      "gutenberg_id": 1400,
+      "url": "https://www.gutenberg.org/ebooks/1400",
+      "title": "Great Expectations",
+      "bytes": 1058204,
+      "sha256": "9a637118af8e953e9764ec603d9b0a032883384d465acac2e27966a80cf1c6f8",
+      "runeglish_runes": 712536
+    },
+    {
+      "file": "pg14209_kybalion.txt",
+      "gutenberg_id": 14209,
+      "url": "https://www.gutenberg.org/ebooks/14209",
+      "title": "The Kybalion",
+      "bytes": 223890,
+      "sha256": "260462075d03da0d7f074baf6a2e3e4883f5207c70f0ad41a7866a95a6ee9a15",
+      "runeglish_runes": 146056
+    },
+    {
+      "file": "pg14591_faust_bayard.txt",
+      "gutenberg_id": 14591,
+      "url": "https://www.gutenberg.org/ebooks/14591",
+      "title": "Faust [part 1]. Translated Into English in the Original Metres",
+      "bytes": 257933,
+      "sha256": "7ad6f7ba26b9a42d3873b061c6a1201023e534c724371cedfee8062c8222d9b1",
+      "runeglish_runes": 157658
+    },
+    {
+      "file": "pg1497_plato_republic.txt",
+      "gutenberg_id": 1497,
+      "url": "https://www.gutenberg.org/ebooks/1497",
+      "title": "The Republic",
+      "bytes": 1244165,
+      "sha256": "3d2e397122881d7737a48fb80e71cddf4c78cda54ceac7e0905fe945dfab48fd",
+      "runeglish_runes": 871486
+    },
+    {
+      "file": "pg15238_mathilda.txt",
+      "gutenberg_id": 15238,
+      "url": "https://www.gutenberg.org/ebooks/15238",
+      "title": "Mathilda",
+      "bytes": 288853,
+      "sha256": "fdea755804c510120d5896bd464905231bd571288eb365379f5b7ae22014dff9",
+      "runeglish_runes": 191985
+    },
+    {
+      "file": "pg1661_sherlock.txt",
+      "gutenberg_id": 1661,
+      "url": "https://www.gutenberg.org/ebooks/1661",
+      "title": "The Adventures of Sherlock Holmes",
+      "bytes": 607606,
+      "sha256": "922e2a12ccb43a4c9544c260b2166c6ad2097aeb5957faeee113f173bb857cd0",
+      "runeglish_runes": 403709
+    },
+    {
+      "file": "pg16643_emerson_essays.txt",
+      "gutenberg_id": 16643,
+      "url": "https://www.gutenberg.org/ebooks/16643",
+      "title": "Essays by Ralph Waldo Emerson",
+      "bytes": 567493,
+      "sha256": "bd1e8cd9feb2c331b560dbb254cde873cb3db4b5d5464996d98f6e43649ad1e1",
+      "runeglish_runes": 388068
+    },
+    {
+      "file": "pg1727_odyssey.txt",
+      "gutenberg_id": 1727,
+      "url": "https://www.gutenberg.org/ebooks/1727",
+      "title": "The Odyssey",
+      "bytes": 717782,
+      "sha256": "b167ce5e348bf805dfe4355dff2eae5c2e522b11cce003a6f98bb65a753bbc69",
+      "runeglish_runes": 488011
+    },
+    {
+      "file": "pg174_dorian_gray.txt",
+      "gutenberg_id": 174,
+      "url": "https://www.gutenberg.org/ebooks/174",
+      "title": "The Picture of Dorian Gray",
+      "bytes": 465814,
+      "sha256": "38f36b510417177aa87a6a24c968e3ec63a447b7df36a9c1a7c5a3f2d9e51547",
+      "runeglish_runes": 309264
+    },
+    {
+      "file": "pg18947_prose_edda.txt",
+      "gutenberg_id": 18947,
+      "url": "https://www.gutenberg.org/ebooks/18947",
+      "title": "The Younger Edda; Also called Snorre's Edda, or The Prose Edda",
+      "bytes": 407617,
+      "sha256": "2a0cec457e5dc1fe669f76fbf278e1921b8d7dedc8cb92bfd2bca8b5b57f108f",
+      "runeglish_runes": 258017
+    },
+    {
+      "file": "pg1934_blake_songs.txt",
+      "gutenberg_id": 1934,
+      "url": "https://www.gutenberg.org/ebooks/1934",
+      "title": "Songs of Innocence and of Experience",
+      "bytes": 52815,
+      "sha256": "a5b76d4de22f42e1bf40f08256a329728f4cb7ad18d6581709aa7a9683c5e455",
+      "runeglish_runes": 20985
+    },
+    {
+      "file": "pg1998_zarathustra.txt",
+      "gutenberg_id": 1998,
+      "url": "https://www.gutenberg.org/ebooks/1998",
+      "title": "Thus Spake Zarathustra: A Book for All and None",
+      "bytes": 682920,
+      "sha256": "0854ebabe235d46c8e5e099418c5189b1df0848898c552009b70d924b9065d05",
+      "runeglish_runes": 455679
+    },
+    {
+      "file": "pg2017_dhammapada.txt",
+      "gutenberg_id": 2017,
+      "url": "https://www.gutenberg.org/ebooks/2017",
+      "title": "Dhammapada, a Collection of Verses; Being One of the Canonical Books of the Buddhists",
+      "bytes": 88619,
+      "sha256": "f2d09ebf28af0bf87ae7be7635d485b142e6526cb2cc164ba01c74586ff547bb",
+      "runeglish_runes": 46841
+    },
+    {
+      "file": "pg201_flatland.txt",
+      "gutenberg_id": 201,
+      "url": "https://www.gutenberg.org/ebooks/201",
+      "title": "Flatland: A Romance of Many Dimensions",
+      "bytes": 227452,
+      "sha256": "03dd4508636e44ab9b37efda856745545f22ea5ace95e2eb16c3ef50307cd9f7",
+      "runeglish_runes": 144299
+    },
+    {
+      "file": "pg205_walden.txt",
+      "gutenberg_id": 205,
+      "url": "https://www.gutenberg.org/ebooks/205",
+      "title": "Walden, and On The Duty Of Civil Disobedience",
+      "bytes": 667957,
+      "sha256": "2d9a76a2e3e8195c69430516ebd33c4d0757a53ad432ff6186b7b794e6fe99f9",
+      "runeglish_runes": 462914
+    },
+    {
+      "file": "pg2147_poe_vol1.txt",
+      "gutenberg_id": 2147,
+      "url": "https://www.gutenberg.org/ebooks/2147",
+      "title": "The Works of Edgar Allan Poe — Volume 1",
+      "bytes": 606476,
+      "sha256": "c8d5fec040f1dc29be8d4e9cb7d3279b65bf894adea50544d99d400b2d587386",
+      "runeglish_runes": 381363
+    },
+    {
+      "file": "pg2148_poe_vol2.txt",
+      "gutenberg_id": 2148,
+      "url": "https://www.gutenberg.org/ebooks/2148",
+      "title": "The Works of Edgar Allan Poe — Volume 2",
+      "bytes": 638474,
+      "sha256": "159989d413c3240447627d0964a15ad10e4535ba1d25e0468c02f9ecdab9e12e",
+      "runeglish_runes": 403026
+    },
+    {
+      "file": "pg216_tao_te_ching.txt",
+      "gutenberg_id": 216,
+      "url": "https://www.gutenberg.org/ebooks/216",
+      "title": "The Tao Teh King, or the Tao and its Characteristics",
+      "bytes": 80552,
+      "sha256": "041568f8dfef3ac6c2deb7699756f9d26d6aa8669647f4ce611b0ed4a95b0db6",
+      "runeglish_runes": 40790
+    },
+    {
+      "file": "pg2388_bhagavad_gita.txt",
+      "gutenberg_id": 2388,
+      "url": "https://www.gutenberg.org/ebooks/2388",
+      "title": "The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata)",
+      "bytes": 147501,
+      "sha256": "85b22401a9d256179f9a2e407215eb516da9b8213f23c32e03d66709d839a9e0",
+      "runeglish_runes": 84457
+    },
+    {
+      "file": "pg2400_vikram_vampire.txt",
+      "gutenberg_id": 2400,
+      "url": "https://www.gutenberg.org/ebooks/2400",
+      "title": "Vikram and the Vampire: Classic Hindu Tales of Adventure, Magic, and Romance",
+      "bytes": 479208,
+      "sha256": "755ebff558856cd1f90da14fd3f8b790ecaa7877e589f1c85115ce59c24b915d",
+      "runeglish_runes": 323206
+    },
+    {
+      "file": "pg24869_ramayana.txt",
+      "gutenberg_id": 24869,
+      "url": "https://www.gutenberg.org/ebooks/24869",
+      "title": "The Rámáyan of Válmíki, translated into English verse",
+      "bytes": 2395956,
+      "sha256": "4310b710a9c6942490bf8270a8a6620f314dcc2adf7b413833596ca9aaebca6f",
+      "runeglish_runes": 1595539
+    },
+    {
+      "file": "pg25717_gibbon_rome.txt",
+      "gutenberg_id": 25717,
+      "url": "https://www.gutenberg.org/ebooks/25717",
+      "title": "The History of the Decline and Fall of the Roman Empire",
+      "bytes": 10708451,
+      "sha256": "084240ffc9e80ddbb07d2c6c5132439689ed6f196b33bb4721745dc563cefc8c",
+      "runeglish_runes": 6982390
+    },
+    {
+      "file": "pg2680_meditations.txt",
+      "gutenberg_id": 2680,
+      "url": "https://www.gutenberg.org/ebooks/2680",
+      "title": "Meditations",
+      "bytes": 425304,
+      "sha256": "6977474f82a39dd88a4af31a59504821658174d33c177732c54357e4d680b96c",
+      "runeglish_runes": 287176
+    },
+    {
+      "file": "pg26_paradise_lost.txt",
+      "gutenberg_id": 26,
+      "url": "https://www.gutenberg.org/ebooks/26",
+      "title": "Paradise Lost",
+      "bytes": 491461,
+      "sha256": "aeedc9f33e0c2a6422d2f557462fb87cd2430974c6aed30a26803be5394a741a",
+      "runeglish_runes": 337201
+    },
+    {
+      "file": "pg2701_moby_dick.txt",
+      "gutenberg_id": 2701,
+      "url": "https://www.gutenberg.org/ebooks/2701",
+      "title": "Moby Dick; Or, The Whale",
+      "bytes": 1276315,
+      "sha256": "b5e88b71a1cda068e9ab1d94344c9d932338ba6da1a66def97a1aecd9cfcc87d",
+      "runeglish_runes": 886823
+    },
+    {
+      "file": "pg2800_quran.txt",
+      "gutenberg_id": 2800,
+      "url": "https://www.gutenberg.org/ebooks/2800",
+      "title": "The Koran (Al-Qur'an)",
+      "bytes": 1145272,
+      "sha256": "c4136a760d8350ba5f7911ba3e8cfe0a04b8d4933cd7402c7b7ef84884111f4d",
+      "runeglish_runes": 773342
+    },
+    {
+      "file": "pg3207_leviathan.txt",
+      "gutenberg_id": 3207,
+      "url": "https://www.gutenberg.org/ebooks/3207",
+      "title": "Leviathan",
+      "bytes": 1254939,
+      "sha256": "3de1e492641d939567a8b0de827fb13e1ad992324f9ac8b204f60475009b7294",
+      "runeglish_runes": 876434
+    },
+    {
+      "file": "pg3283_upanishads.txt",
+      "gutenberg_id": 3283,
+      "url": "https://www.gutenberg.org/ebooks/3283",
+      "title": "The Upanishads",
+      "bytes": 125461,
+      "sha256": "2ffc941173d8fd10c16eea7bfb4ab2ace13cf9e734228c71f367402f9236aa46",
+      "runeglish_runes": 74196
+    },
+    {
+      "file": "pg3296_augustine_confessions.txt",
+      "gutenberg_id": 3296,
+      "url": "https://www.gutenberg.org/ebooks/3296",
+      "title": "The Confessions of St. Augustine",
+      "bytes": 632170,
+      "sha256": "ef3fa6267968c875def9091a1882d14b525a85bbf6996a3e2f130a775b2e22d2",
+      "runeglish_runes": 432965
+    },
+    {
+      "file": "pg345_dracula.txt",
+      "gutenberg_id": 345,
+      "url": "https://www.gutenberg.org/ebooks/345",
+      "title": "Dracula",
+      "bytes": 890348,
+      "sha256": "96cd16eacdbfebae8fdda5591f66e0cc8ee76be18e0cd1aca02bc00615782d28",
+      "runeglish_runes": 600343
+    },
+    {
+      "file": "pg3800_spinoza_ethics.txt",
+      "gutenberg_id": 3800,
+      "url": "https://www.gutenberg.org/ebooks/3800",
+      "title": "Ethics",
+      "bytes": 531667,
+      "sha256": "c549e5146cc820899acbed30f9c4e28e7bb8cd26046a98a977800ae62f856214",
+      "runeglish_runes": 361053
+    },
+    {
+      "file": "pg4085_roderick_random.txt",
+      "gutenberg_id": 4085,
+      "url": "https://www.gutenberg.org/ebooks/4085",
+      "title": "The Adventures of Roderick Random",
+      "bytes": 1119312,
+      "sha256": "048e86bf69c08655ff92423c7b7d04c8110481521bf901acda0df932aa53b17c",
+      "runeglish_runes": 794947
+    },
+    {
+      "file": "pg4280_kant_pure_reason.txt",
+      "gutenberg_id": 4280,
+      "url": "https://www.gutenberg.org/ebooks/4280",
+      "title": "The Critique of Pure Reason",
+      "bytes": 1315283,
+      "sha256": "9e44b1bc6042da4aeb669d4f3f585037a5488a2908e7ec225f9431c43f6720fc",
+      "runeglish_runes": 950481
+    },
+    {
+      "file": "pg4363_beyond_good_evil.txt",
+      "gutenberg_id": 4363,
+      "url": "https://www.gutenberg.org/ebooks/4363",
+      "title": "Beyond Good and Evil",
+      "bytes": 408794,
+      "sha256": "6ee088f717d3760036086f108c03d57588036c9d344b7d71edbef4e631bd374a",
+      "runeglish_runes": 283707
+    },
+    {
+      "file": "pg45315_blake_marriage.txt",
+      "gutenberg_id": 45315,
+      "url": "https://www.gutenberg.org/ebooks/45315",
+      "title": "The Marriage of Heaven and Hell",
+      "bytes": 46794,
+      "sha256": "ec01e55c7170e02f9347903b9a4d90147408e2fb72d9ef8db7b7c98def9ea3eb",
+      "runeglish_runes": 18331
+    },
+    {
+      "file": "pg46_christmas_carol.txt",
+      "gutenberg_id": 46,
+      "url": "https://www.gutenberg.org/ebooks/46",
+      "title": "A Christmas Carol in Prose; Being a Ghost Story of Christmas",
+      "bytes": 182250,
+      "sha256": "8c36b93723d454982df045ec0efdf2664e5a48e6b5e2f670e883575f75ad0cc8",
+      "runeglish_runes": 113662
+    },
+    {
+      "file": "pg4705_hume_human_nature.txt",
+      "gutenberg_id": 4705,
+      "url": "https://www.gutenberg.org/ebooks/4705",
+      "title": "A Treatise of Human Nature",
+      "bytes": 1365602,
+      "sha256": "9ff6a457b5b72d6e32e6159c2a6b2bf830efa914b213630fac2bbaaaf045b979",
+      "runeglish_runes": 984396
+    },
+    {
+      "file": "pg5160_mabinogion.txt",
+      "gutenberg_id": 5160,
+      "url": "https://www.gutenberg.org/ebooks/5160",
+      "title": "The Mabinogion",
+      "bytes": 617553,
+      "sha256": "e177d7c2ff357bc5e3f506c7131d158d8b8f5e05883110bdf495f0d9d7f49886",
+      "runeglish_runes": 406114
+    },
+    {
+      "file": "pg5186_kalevala.txt",
+      "gutenberg_id": 5186,
+      "url": "https://www.gutenberg.org/ebooks/5186",
+      "title": "Kalevala : the Epic Poem of Finland — Complete",
+      "bytes": 870311,
+      "sha256": "e98322160b0161120f0d0ceda251ca7f12a38915d33db6d9517734f4489d6017",
+      "runeglish_runes": 591291
+    },
+    {
+      "file": "pg574_blake_poetry.txt",
+      "gutenberg_id": 574,
+      "url": "https://www.gutenberg.org/ebooks/574",
+      "title": "Poems of William Blake",
+      "bytes": 61296,
+      "sha256": "7e40d6eee71365362973c0083a3117bc11d49c1feaf5566163109d54bd573a24",
+      "runeglish_runes": 25686
+    },
+    {
+      "file": "pg5827_russell_problems.txt",
+      "gutenberg_id": 5827,
+      "url": "https://www.gutenberg.org/ebooks/5827",
+      "title": "The Problems of Philosophy",
+      "bytes": 269536,
+      "sha256": "2505ea57849c64abe7962ffe56972174c9160606348e08cb7876d46b2c5b2d96",
+      "runeglish_runes": 181815
+    },
+    {
+      "file": "pg6130_iliad.txt",
+      "gutenberg_id": 6130,
+      "url": "https://www.gutenberg.org/ebooks/6130",
+      "title": "The Iliad",
+      "bytes": 1161373,
+      "sha256": "ca4f23115b384b0219427ef208e875f0351820b8f80f28259272997ea581c36b",
+      "runeglish_runes": 790643
+    },
+    {
+      "file": "pg7370_second_treatise.txt",
+      "gutenberg_id": 7370,
+      "url": "https://www.gutenberg.org/ebooks/7370",
+      "title": "Second Treatise of Government",
+      "bytes": 338996,
+      "sha256": "720196308ba75205761d1a763f6e42d3fb4bec8f8457a77c181f9df3bcf75eb8",
+      "runeglish_runes": 229304
+    },
+    {
+      "file": "pg766_david_copperfield.txt",
+      "gutenberg_id": 766,
+      "url": "https://www.gutenberg.org/ebooks/766",
+      "title": "David Copperfield",
+      "bytes": 2033321,
+      "sha256": "51650d348820a64ca4d4233da035f804819d2231801b59373db4e1279a1985e0",
+      "runeglish_runes": 1385900
+    },
+    {
+      "file": "pg84_frankenstein.txt",
+      "gutenberg_id": 84,
+      "url": "https://www.gutenberg.org/ebooks/84",
+      "title": "Frankenstein; or, The modern Prometheus",
+      "bytes": 448885,
+      "sha256": "2b97b7f8aad508649481d8dd4f6b54f9b965ddb3ba634e9151c815f537b49e42",
+      "runeglish_runes": 311327
+    },
+    {
+      "file": "pg8800_divine_comedy.txt",
+      "gutenberg_id": 8800,
+      "url": "https://www.gutenberg.org/ebooks/8800",
+      "title": "The divine comedy",
+      "bytes": 656728,
+      "sha256": "3a7dd97b5fec82456c58237b33383a593480c2bfe088aeaaa4a519de2a10d39c",
+      "runeglish_runes": 432232
+    },
+    {
+      "file": "pg98_tale_two_cities.txt",
+      "gutenberg_id": 98,
+      "url": "https://www.gutenberg.org/ebooks/98",
+      "title": "A Tale of Two Cities",
+      "bytes": 807197,
+      "sha256": "d54c2b80d40a40b982cd88852c6180bb944d95acdb028af3d0e01a1750681784",
+      "runeglish_runes": 545205
+    }
+  ]
+}
